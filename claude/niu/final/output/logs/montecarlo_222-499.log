@@ -1,0 +1,1451 @@
+nohup: ignoring input
+dispositivo: cuda:0 | 26 parámetros libres | diseños (1, 2, 3) | Gillingham: True
+equilibrios verdaderos de /home/colaboradorx/Documents/Unobservable-Repair/claude/niu/final/output/modelo_tesis/teoria/R_LB
+verdad lista (21 s)
+  Gillingham [completa]: LL = -163187.51, convergió = True, 112 s
+rep 222 [diseño 1]: LL = -377362.01, convergió = True, 231 evals, 163 s
+rep 222 [diseño 2]: LL = -360300.09, convergió = True, 246 evals, 120 s
+rep 222 [diseño 3]: LL = -357144.24, convergió = True, 247 evals, 131 s
+rep 222 lista (502 s)
+  Gillingham [completa]: LL = -163435.84, convergió = True, 14 s
+rep 223 [diseño 1]: LL = -377709.40, convergió = True, 8 evals, 211 s
+rep 223 [diseño 2]: LL = -360684.82, convergió = True, 153 evals, 117 s
+rep 223 [diseño 3]: LL = -357398.30, convergió = True, 90 evals, 133 s
+rep 223 lista (469 s)
+  Gillingham [completa]: LL = -164101.27, convergió = True, 18 s
+rep 224 [diseño 1]: LL = -378989.86, convergió = True, 189 evals, 159 s
+rep 224 [diseño 2]: LL = -361966.67, convergió = True, 109 evals, 94 s
+rep 224 [diseño 3]: LL = -358599.27, convergió = True, 222 evals, 78 s
+rep 224 lista (338 s)
+  Gillingham [completa]: LL = -162371.51, convergió = True, 18 s
+rep 225 [diseño 1]: LL = -376671.14, convergió = True, 105 evals, 119 s
+rep 225 [diseño 2]: LL = -359334.65, convergió = True, 138 evals, 124 s
+rep 225 [diseño 3]: LL = -356028.91, convergió = True, 240 evals, 119 s
+rep 225 lista (370 s)
+  Gillingham [completa]: LL = -163393.30, convergió = True, 18 s
+rep 226 [diseño 1]: LL = -377254.91, convergió = True, 151 evals, 103 s
+rep 226 [diseño 2]: LL = -360096.28, convergió = True, 149 evals, 107 s
+rep 226 [diseño 3]: LL = -356792.39, convergió = True, 264 evals, 128 s
+rep 226 lista (348 s)
+[avance] 5/278 réplicas, 0.56 h transcurridas, ~30.74 h restantes (2026-11-22 22:00)
+  Gillingham [completa]: LL = -162858.94, convergió = True, 36 s
+rep 227 [diseño 1]: LL = -376878.51, convergió = True, 180 evals, 143 s
+rep 227 [diseño 2]: LL = -359467.29, convergió = True, 197 evals, 152 s
+rep 227 [diseño 3]: LL = -356190.06, convergió = True, 203 evals, 84 s
+rep 227 lista (387 s)
+rep 228 [diseño 1]: LL = -376499.63, convergió = True, 143 evals, 83 s
+  Gillingham [completa]: LL = -162675.80, convergió = True, 104 s
+rep 228 [diseño 2]: LL = -359381.63, convergió = True, 116 evals, 93 s
+rep 228 [diseño 3]: LL = -356097.04, convergió = True, 211 evals, 169 s
+rep 228 lista (357 s)
+  Gillingham [completa]: LL = -162429.17, convergió = True, 18 s
+rep 229 [diseño 1]: LL = -376089.11, convergió = True, 328 evals, 116 s
+rep 229 [diseño 2]: LL = -359118.91, convergió = True, 332 evals, 117 s
+rep 229 [diseño 3]: LL = -355925.82, convergió = True, 333 evals, 120 s
+rep 229 lista (361 s)
+  Gillingham [completa]: LL = -162669.85, convergió = True, 19 s
+rep 230 [diseño 1]: LL = -377353.78, convergió = True, 164 evals, 117 s
+rep 230 [diseño 2]: LL = -360222.64, convergió = True, 188 evals, 132 s
+rep 230 [diseño 3]: LL = -356870.35, convergió = True, 187 evals, 147 s
+rep 230 lista (404 s)
+  Gillingham [completa]: LL = -162639.51, convergió = True, 19 s
+rep 231 [diseño 1]: LL = -377183.40, convergió = True, 163 evals, 109 s
+rep 231 [diseño 2]: LL = -359678.36, convergió = True, 193 evals, 128 s
+rep 231 [diseño 3]: LL = -356440.83, convergió = True, 200 evals, 122 s
+rep 231 lista (366 s)
+[avance] 10/278 réplicas, 1.08 h transcurridas, ~29.04 h restantes (2026-11-22 22:31)
+  Gillingham [completa]: LL = -163707.21, convergió = True, 19 s
+rep 232 [diseño 1]: LL = -377917.24, convergió = True, 152 evals, 100 s
+rep 232 [diseño 2]: LL = -360790.02, convergió = True, 185 evals, 119 s
+rep 232 [diseño 3]: LL = -357527.26, convergió = True, 205 evals, 131 s
+rep 232 lista (357 s)
+  Gillingham [completa]: LL = -162994.29, convergió = True, 21 s
+rep 233 [diseño 1]: LL = -377923.93, convergió = True, 182 evals, 125 s
+rep 233 [diseño 2]: LL = -360663.97, convergió = True, 189 evals, 112 s
+rep 233 [diseño 3]: LL = -357457.46, convergió = True, 230 evals, 119 s
+rep 233 lista (364 s)
+  Gillingham [completa]: LL = -162842.08, convergió = True, 16 s
+rep 234 [diseño 1]: LL = -377522.87, convergió = True, 176 evals, 183 s
+rep 234 [diseño 2]: LL = -360065.01, convergió = True, 195 evals, 73 s
+rep 234 [diseño 3]: LL = -356719.69, convergió = True, 200 evals, 107 s
+rep 234 lista (372 s)
+  Gillingham [completa]: LL = -162689.03, convergió = True, 18 s
+rep 235 [diseño 1]: LL = -376304.94, convergió = True, 198 evals, 124 s
+rep 235 [diseño 2]: LL = -359273.36, convergió = True, 201 evals, 119 s
+rep 235 [diseño 3]: LL = -356209.05, convergió = True, 145 evals, 92 s
+rep 235 lista (343 s)
+  Gillingham [completa]: LL = -162483.91, convergió = True, 18 s
+rep 236 [diseño 1]: LL = -375950.95, convergió = True, 235 evals, 104 s
+rep 236 [diseño 2]: LL = -358691.94, convergió = True, 135 evals, 66 s
+rep 236 [diseño 3]: LL = -355581.07, convergió = False, 138 evals, 111 s
+rep 236 lista (288 s)
+[avance] 15/278 réplicas, 1.56 h transcurridas, ~27.40 h restantes (2026-11-22 23:00)
+  Gillingham [completa]: LL = -163849.13, convergió = True, 19 s
+rep 237 [diseño 1]: LL = -378743.50, convergió = True, 126 evals, 117 s
+rep 237 [diseño 2]: LL = -361319.34, convergió = True, 331 evals, 161 s
+rep 237 [diseño 3]: LL = -358115.42, convergió = True, 116 evals, 130 s
+rep 237 lista (416 s)
+  Gillingham [completa]: LL = -162495.11, convergió = True, 18 s
+rep 238 [diseño 1]: LL = -376966.83, convergió = True, 172 evals, 114 s
+rep 238 [diseño 2]: LL = -359469.01, convergió = True, 147 evals, 118 s
+rep 238 [diseño 3]: LL = -356216.19, convergió = True, 224 evals, 132 s
+rep 238 lista (372 s)
+  Gillingham [completa]: LL = -163688.58, convergió = True, 25 s
+rep 239 [diseño 1]: LL = -378169.75, convergió = True, 90 evals, 90 s
+rep 239 [diseño 2]: LL = -360780.11, convergió = True, 109 evals, 138 s
+rep 239 [diseño 3]: LL = -357664.10, convergió = True, 103 evals, 136 s
+rep 239 lista (373 s)
+  Gillingham [completa]: LL = -163157.22, convergió = True, 15 s
+rep 240 [diseño 1]: LL = -377794.21, convergió = True, 208 evals, 157 s
+rep 240 [diseño 2]: LL = -360444.29, convergió = True, 213 evals, 131 s
+rep 240 [diseño 3]: LL = -357249.38, convergió = True, 264 evals, 125 s
+rep 240 lista (422 s)
+  Gillingham [completa]: LL = -162922.01, convergió = False, 18 s
+rep 241 [diseño 1]: LL = -376844.13, convergió = True, 203 evals, 132 s
+rep 241 [diseño 2]: LL = -359430.62, convergió = True, 206 evals, 152 s
+rep 241 [diseño 3]: LL = -356178.50, convergió = True, 201 evals, 133 s
+rep 241 lista (425 s)
+[avance] 20/278 réplicas, 2.12 h transcurridas, ~27.35 h restantes (2026-11-22 23:33)
+  Gillingham [completa]: LL = -163294.57, convergió = True, 18 s
+rep 242 [diseño 1]: LL = -377575.93, convergió = True, 334 evals, 212 s
+rep 242 [diseño 2]: LL = -360497.04, convergió = True, 244 evals, 80 s
+rep 242 [diseño 3]: LL = -357198.05, convergió = True, 248 evals, 83 s
+rep 242 lista (382 s)
+  Gillingham [completa]: LL = -163145.23, convergió = True, 17 s
+rep 243 [diseño 1]: LL = -378265.62, convergió = True, 145 evals, 137 s
+rep 243 [diseño 2]: LL = -360898.26, convergió = True, 110 evals, 99 s
+rep 243 [diseño 3]: LL = -357796.78, convergió = True, 107 evals, 120 s
+rep 243 lista (364 s)
+  Gillingham [completa]: LL = -162635.68, convergió = True, 19 s
+rep 244 [diseño 1]: LL = -376942.67, convergió = True, 125 evals, 107 s
+rep 244 [diseño 2]: LL = -359586.52, convergió = True, 113 evals, 117 s
+rep 244 [diseño 3]: LL = -356392.42, convergió = True, 96 evals, 59 s
+rep 244 lista (290 s)
+  Gillingham [completa]: LL = -162540.18, convergió = True, 19 s
+rep 245 [diseño 1]: LL = -377062.22, convergió = True, 70 evals, 142 s
+rep 245 [diseño 2]: LL = -359717.09, convergió = True, 95 evals, 56 s
+rep 245 [diseño 3]: LL = -356612.21, convergió = True, 186 evals, 144 s
+rep 245 lista (350 s)
+  Gillingham [completa]: LL = -163714.73, convergió = True, 19 s
+rep 246 [diseño 1]: LL = -378564.00, convergió = True, 110 evals, 89 s
+rep 246 [diseño 2]: LL = -361491.75, convergió = True, 79 evals, 46 s
+rep 246 [diseño 3]: LL = -358326.12, convergió = True, 102 evals, 88 s
+rep 246 lista (231 s)
+[avance] 25/278 réplicas, 2.57 h transcurridas, ~26.01 h restantes (2026-11-23 00:00)
+  Gillingham [completa]: LL = -162940.07, convergió = True, 19 s
+rep 247 [diseño 1]: LL = -377760.63, convergió = True, 231 evals, 138 s
+rep 247 [diseño 2]: LL = -360326.42, convergió = True, 142 evals, 117 s
+rep 247 [diseño 3]: LL = -357034.75, convergió = True, 227 evals, 145 s
+rep 247 lista (408 s)
+  Gillingham [completa]: LL = -162903.09, convergió = True, 20 s
+rep 248 [diseño 1]: LL = -377723.59, convergió = True, 216 evals, 137 s
+rep 248 [diseño 2]: LL = -360462.33, convergió = True, 197 evals, 104 s
+rep 248 [diseño 3]: LL = -357366.30, convergió = True, 327 evals, 150 s
+rep 248 lista (399 s)
+  Gillingham [completa]: LL = -162817.04, convergió = True, 19 s
+rep 249 [diseño 1]: LL = -376060.36, convergió = True, 333 evals, 145 s
+rep 249 [diseño 2]: LL = -358867.41, convergió = True, 202 evals, 97 s
+rep 249 [diseño 3]: LL = -355639.97, convergió = True, 240 evals, 115 s
+rep 249 lista (367 s)
+  Gillingham [completa]: LL = -163600.10, convergió = True, 19 s
+rep 250 [diseño 1]: LL = -378184.03, convergió = True, 236 evals, 177 s
+rep 250 [diseño 2]: LL = -360757.59, convergió = True, 296 evals, 178 s
+rep 250 [diseño 3]: LL = -357664.43, convergió = True, 250 evals, 199 s
+rep 250 lista (563 s)
+  Gillingham [completa]: LL = -163017.09, convergió = True, 19 s
+rep 251 [diseño 1]: LL = -377599.61, convergió = True, 114 evals, 96 s
+rep 251 [diseño 2]: LL = -360225.14, convergió = True, 144 evals, 104 s
+rep 251 [diseño 3]: LL = -356922.06, convergió = True, 8 evals, 133 s
+rep 251 lista (343 s)
+[avance] 30/278 réplicas, 3.15 h transcurridas, ~26.02 h restantes (2026-11-23 00:35)
+  Gillingham [completa]: LL = -162890.95, convergió = True, 19 s
+rep 252 [diseño 1]: LL = -376979.22, convergió = True, 195 evals, 135 s
+rep 252 [diseño 2]: LL = -359675.77, convergió = True, 163 evals, 135 s
+rep 252 [diseño 3]: LL = -356502.59, convergió = True, 232 evals, 107 s
+rep 252 lista (386 s)
+  Gillingham [completa]: LL = -163212.25, convergió = True, 20 s
+rep 253 [diseño 1]: LL = -377827.07, convergió = True, 166 evals, 146 s
+rep 253 [diseño 2]: LL = -360489.21, convergió = True, 8 evals, 175 s
+rep 253 [diseño 3]: LL = -357253.53, convergió = True, 202 evals, 148 s
+rep 253 lista (477 s)
+  Gillingham [completa]: LL = -163086.18, convergió = True, 19 s
+rep 254 [diseño 1]: LL = -377127.66, convergió = True, 174 evals, 115 s
+rep 254 [diseño 2]: LL = -359758.63, convergió = True, 258 evals, 140 s
+rep 254 [diseño 3]: LL = -356412.54, convergió = True, 252 evals, 127 s
+rep 254 lista (389 s)
+  Gillingham [completa]: LL = -163566.65, convergió = True, 18 s
+rep 255 [diseño 1]: LL = -378582.96, convergió = True, 203 evals, 100 s
+rep 255 [diseño 2]: LL = -361493.22, convergió = True, 330 evals, 166 s
+rep 255 [diseño 3]: LL = -358280.24, convergió = True, 277 evals, 138 s
+rep 255 lista (412 s)
+  Gillingham [completa]: LL = -162856.78, convergió = True, 19 s
+rep 256 [diseño 1]: LL = -377232.45, convergió = True, 151 evals, 132 s
+rep 256 [diseño 2]: LL = -359904.48, convergió = True, 133 evals, 132 s
+rep 256 [diseño 3]: LL = -356651.73, convergió = True, 246 evals, 147 s
+rep 256 lista (419 s)
+[avance] 35/278 réplicas, 3.73 h transcurridas, ~25.87 h restantes (2026-11-23 01:09)
+  Gillingham [completa]: LL = -163428.53, convergió = True, 19 s
+rep 257 [diseño 1]: LL = -377904.59, convergió = True, 117 evals, 125 s
+rep 257 [diseño 2]: LL = -360758.03, convergió = True, 128 evals, 139 s
+rep 257 [diseño 3]: LL = -357529.59, convergió = True, 187 evals, 132 s
+rep 257 lista (405 s)
+  Gillingham [completa]: LL = -163103.24, convergió = True, 19 s
+rep 258 [diseño 1]: LL = -377473.93, convergió = True, 108 evals, 159 s
+rep 258 [diseño 2]: LL = -360128.79, convergió = True, 199 evals, 125 s
+rep 258 [diseño 3]: LL = -356885.95, convergió = True, 256 evals, 120 s
+rep 258 lista (413 s)
+  Gillingham [completa]: LL = -162809.02, convergió = True, 20 s
+rep 259 [diseño 1]: LL = -376601.65, convergió = True, 241 evals, 131 s
+rep 259 [diseño 2]: LL = -359625.74, convergió = True, 224 evals, 166 s
+rep 259 [diseño 3]: LL = -356329.62, convergió = True, 243 evals, 120 s
+rep 259 lista (426 s)
+  Gillingham [completa]: LL = -162524.79, convergió = True, 19 s
+rep 260 [diseño 1]: LL = -376727.30, convergió = True, 186 evals, 97 s
+rep 260 [diseño 2]: LL = -359346.60, convergió = True, 194 evals, 86 s
+rep 260 [diseño 3]: LL = -356027.66, convergió = True, 134 evals, 136 s
+rep 260 lista (326 s)
+  Gillingham [completa]: LL = -162509.43, convergió = True, 32 s
+rep 261 [diseño 1]: LL = -377083.91, convergió = True, 122 evals, 67 s
+rep 261 [diseño 2]: LL = -359650.95, convergió = True, 163 evals, 195 s
+rep 261 [diseño 3]: LL = -356326.78, convergió = True, 159 evals, 122 s
+rep 261 lista (391 s)
+[avance] 40/278 réplicas, 4.27 h transcurridas, ~25.41 h restantes (2026-11-23 01:42)
+  Gillingham [completa]: LL = -163166.51, convergió = True, 18 s
+rep 262 [diseño 1]: LL = -378000.67, convergió = True, 90 evals, 100 s
+rep 262 [diseño 2]: LL = -360829.44, convergió = True, 90 evals, 100 s
+rep 262 [diseño 3]: LL = -357524.35, convergió = True, 232 evals, 78 s
+rep 262 lista (286 s)
+  Gillingham [completa]: LL = -162869.27, convergió = True, 17 s
+rep 263 [diseño 1]: LL = -376624.13, convergió = True, 9 evals, 176 s
+rep 263 [diseño 2]: LL = -359189.23, convergió = True, 15 evals, 161 s
+rep 263 [diseño 3]: LL = -355933.06, convergió = True, 333 evals, 137 s
+rep 263 lista (482 s)
+  Gillingham [completa]: LL = -162512.28, convergió = True, 15 s
+rep 264 [diseño 1]: LL = -376770.13, convergió = True, 133 evals, 157 s
+rep 264 [diseño 2]: LL = -359531.93, convergió = True, 165 evals, 135 s
+rep 264 [diseño 3]: LL = -356286.74, convergió = True, 266 evals, 162 s
+rep 264 lista (462 s)
+  Gillingham [completa]: LL = -162999.32, convergió = True, 19 s
+rep 265 [diseño 1]: LL = -377316.73, convergió = True, 71 evals, 103 s
+rep 265 [diseño 2]: LL = -359979.52, convergió = True, 74 evals, 109 s
+rep 265 [diseño 3]: LL = -356707.02, convergió = True, 195 evals, 102 s
+rep 265 lista (323 s)
+  Gillingham [completa]: LL = -162858.10, convergió = True, 18 s
+rep 266 [diseño 1]: LL = -377320.77, convergió = True, 271 evals, 152 s
+rep 266 [diseño 2]: LL = -360116.09, convergió = True, 251 evals, 118 s
+rep 266 [diseño 3]: LL = -356892.28, convergió = True, 246 evals, 123 s
+rep 266 lista (401 s)
+[avance] 45/278 réplicas, 4.81 h transcurridas, ~24.92 h restantes (2026-11-23 02:15)
+  Gillingham [completa]: LL = -162488.85, convergió = True, 19 s
+rep 267 [diseño 1]: LL = -376371.13, convergió = True, 113 evals, 120 s
+rep 267 [diseño 2]: LL = -358970.31, convergió = True, 127 evals, 126 s
+rep 267 [diseño 3]: LL = -355747.05, convergió = True, 272 evals, 153 s
+rep 267 lista (407 s)
+  Gillingham [completa]: LL = -163259.19, convergió = True, 18 s
+rep 268 [diseño 1]: LL = -377767.41, convergió = True, 111 evals, 100 s
+rep 268 [diseño 2]: LL = -360529.23, convergió = True, 227 evals, 96 s
+rep 268 [diseño 3]: LL = -357226.09, convergió = True, 286 evals, 112 s
+rep 268 lista (317 s)
+  Gillingham [completa]: LL = -162975.90, convergió = True, 20 s
+rep 269 [diseño 1]: LL = -376813.45, convergió = True, 227 evals, 211 s
+rep 269 [diseño 2]: LL = -360011.08, convergió = True, 178 evals, 111 s
+rep 269 [diseño 3]: LL = -356829.22, convergió = True, 172 evals, 69 s
+rep 269 lista (399 s)
+  Gillingham [completa]: LL = -162719.52, convergió = True, 20 s
+rep 270 [diseño 1]: LL = -376550.40, convergió = True, 122 evals, 143 s
+rep 270 [diseño 2]: LL = -359409.45, convergió = True, 186 evals, 112 s
+rep 270 [diseño 3]: LL = -356171.17, convergió = True, 88 evals, 115 s
+rep 270 lista (378 s)
+  Gillingham [completa]: LL = -162505.82, convergió = True, 19 s
+rep 271 [diseño 1]: LL = -376304.54, convergió = True, 111 evals, 236 s
+rep 271 [diseño 2]: LL = -359164.71, convergió = True, 133 evals, 162 s
+rep 271 [diseño 3]: LL = -355977.29, convergió = True, 196 evals, 103 s
+rep 271 lista (509 s)
+[avance] 50/278 réplicas, 5.37 h transcurridas, ~24.50 h restantes (2026-11-23 02:48)
+rep 272 [diseño 1]: LL = -375767.47, convergió = True, 110 evals, 170 s
+  Gillingham [completa]: LL = -161726.86, convergió = False, 177 s
+rep 272 [diseño 2]: LL = -358730.64, convergió = True, 101 evals, 92 s
+rep 272 [diseño 3]: LL = -355640.02, convergió = True, 106 evals, 112 s
+rep 272 lista (386 s)
+rep 273 [diseño 1]: LL = -377614.86, convergió = True, 302 evals, 171 s
+  Gillingham [completa]: LL = -162998.42, convergió = True, 174 s
+rep 273 [diseño 2]: LL = -360250.30, convergió = True, 328 evals, 198 s
+rep 273 [diseño 3]: LL = -356920.38, convergió = True, 258 evals, 141 s
+rep 273 lista (522 s)
+  Gillingham [completa]: LL = -163264.61, convergió = True, 19 s
+rep 274 [diseño 1]: LL = -377243.28, convergió = True, 243 evals, 136 s
+rep 274 [diseño 2]: LL = -360101.63, convergió = True, 183 evals, 130 s
+rep 274 [diseño 3]: LL = -356989.14, convergió = True, 269 evals, 160 s
+rep 274 lista (434 s)
+  Gillingham [completa]: LL = -162709.52, convergió = True, 19 s
+rep 275 [diseño 1]: LL = -377852.82, convergió = True, 268 evals, 155 s
+rep 275 [diseño 2]: LL = -360388.73, convergió = True, 9 evals, 209 s
+rep 275 [diseño 3]: LL = -357064.73, convergió = True, 230 evals, 152 s
+rep 275 lista (525 s)
+  Gillingham [completa]: LL = -163469.13, convergió = True, 18 s
+rep 276 [diseño 1]: LL = -377819.25, convergió = True, 330 evals, 93 s
+rep 276 [diseño 2]: LL = -360510.06, convergió = True, 269 evals, 236 s
+rep 276 [diseño 3]: LL = -357272.01, convergió = True, 268 evals, 106 s
+rep 276 lista (443 s)
+[avance] 55/278 réplicas, 6.01 h transcurridas, ~24.38 h restantes (2026-11-23 03:27)
+  Gillingham [completa]: LL = -161887.13, convergió = True, 19 s
+rep 277 [diseño 1]: LL = -376354.99, convergió = True, 152 evals, 119 s
+rep 277 [diseño 2]: LL = -359042.28, convergió = True, 166 evals, 111 s
+rep 277 [diseño 3]: LL = -355910.06, convergió = True, 8 evals, 184 s
+rep 277 lista (422 s)
+  Gillingham [completa]: LL = -163284.64, convergió = True, 18 s
+rep 278 [diseño 1]: LL = -378201.17, convergió = True, 190 evals, 128 s
+rep 278 [diseño 2]: LL = -360820.21, convergió = True, 214 evals, 125 s
+rep 278 [diseño 3]: LL = -357556.60, convergió = True, 208 evals, 108 s
+rep 278 lista (369 s)
+  Gillingham [completa]: LL = -162497.98, convergió = True, 19 s
+rep 279 [diseño 1]: LL = -377248.74, convergió = True, 85 evals, 150 s
+rep 279 [diseño 2]: LL = -359822.67, convergió = True, 56 evals, 148 s
+rep 279 [diseño 3]: LL = -356436.50, convergió = True, 166 evals, 199 s
+rep 279 lista (505 s)
+  Gillingham [completa]: LL = -163009.09, convergió = True, 17 s
+rep 280 [diseño 1]: LL = -378177.98, convergió = True, 159 evals, 123 s
+rep 280 [diseño 2]: LL = -360726.50, convergió = True, 96 evals, 90 s
+rep 280 [diseño 3]: LL = -357491.45, convergió = True, 198 evals, 140 s
+rep 280 lista (362 s)
+rep 281 [diseño 1]: LL = -377596.51, convergió = True, 194 evals, 162 s
+  Gillingham [completa]: LL = -162932.32, convergió = True, 247 s
+rep 281 [diseño 2]: LL = -360445.80, convergió = True, 220 evals, 214 s
+rep 281 [diseño 3]: LL = -357262.54, convergió = True, 209 evals, 145 s
+rep 281 lista (539 s)
+[avance] 60/278 réplicas, 6.62 h transcurridas, ~24.07 h restantes (2026-11-23 04:03)
+  Gillingham [completa]: LL = -163028.40, convergió = True, 17 s
+rep 282 [diseño 1]: LL = -376633.77, convergió = True, 182 evals, 123 s
+rep 282 [diseño 2]: LL = -359503.00, convergió = True, 254 evals, 133 s
+rep 282 [diseño 3]: LL = -356276.10, convergió = True, 259 evals, 125 s
+rep 282 lista (391 s)
+  Gillingham [completa]: LL = -162634.90, convergió = True, 19 s
+rep 283 [diseño 1]: LL = -376650.42, convergió = True, 250 evals, 144 s
+rep 283 [diseño 2]: LL = -359106.13, convergió = True, 324 evals, 114 s
+rep 283 [diseño 3]: LL = -355749.43, convergió = True, 327 evals, 156 s
+rep 283 lista (423 s)
+  Gillingham [completa]: LL = -162939.73, convergió = True, 18 s
+rep 284 [diseño 1]: LL = -377106.68, convergió = True, 154 evals, 146 s
+rep 284 [diseño 2]: LL = -360113.81, convergió = True, 116 evals, 167 s
+rep 284 [diseño 3]: LL = -357073.17, convergió = True, 114 evals, 79 s
+rep 284 lista (401 s)
+  Gillingham [completa]: LL = -162706.37, convergió = True, 20 s
+rep 285 [diseño 1]: LL = -376787.64, convergió = True, 323 evals, 134 s
+rep 285 [diseño 2]: LL = -359469.42, convergió = True, 324 evals, 151 s
+rep 285 [diseño 3]: LL = -356215.61, convergió = True, 327 evals, 165 s
+rep 285 lista (458 s)
+  Gillingham [completa]: LL = -162347.00, convergió = True, 19 s
+rep 286 [diseño 1]: LL = -376499.88, convergió = True, 168 evals, 153 s
+rep 286 [diseño 2]: LL = -359314.33, convergió = True, 205 evals, 147 s
+rep 286 [diseño 3]: LL = -356237.28, convergió = True, 238 evals, 134 s
+rep 286 lista (442 s)
+[avance] 65/278 réplicas, 7.21 h transcurridas, ~23.63 h restantes (2026-11-23 04:39)
+  Gillingham [completa]: LL = -163371.68, convergió = True, 21 s
+rep 287 [diseño 1]: LL = -377738.84, convergió = True, 98 evals, 113 s
+rep 287 [diseño 2]: LL = -360495.64, convergió = True, 88 evals, 104 s
+rep 287 [diseño 3]: LL = -357304.23, convergió = True, 107 evals, 83 s
+rep 287 lista (308 s)
+  Gillingham [completa]: LL = -162403.82, convergió = True, 18 s
+rep 288 [diseño 1]: LL = -376987.76, convergió = True, 185 evals, 136 s
+rep 288 [diseño 2]: LL = -359779.73, convergió = True, 202 evals, 102 s
+rep 288 [diseño 3]: LL = -356668.56, convergió = True, 247 evals, 90 s
+rep 288 lista (337 s)
+  Gillingham [completa]: LL = -162866.14, convergió = True, 14 s
+rep 289 [diseño 1]: LL = -377105.34, convergió = True, 249 evals, 89 s
+rep 289 [diseño 2]: LL = -359779.16, convergió = True, 175 evals, 111 s
+rep 289 [diseño 3]: LL = -356424.27, convergió = True, 247 evals, 157 s
+rep 289 lista (368 s)
+rep 290 [diseño 1]: LL = -377958.57, convergió = True, 258 evals, 97 s
+  Gillingham [completa]: LL = -163162.93, convergió = True, 184 s
+rep 290 [diseño 2]: LL = -360635.36, convergió = True, 198 evals, 127 s
+rep 290 [diseño 3]: LL = -357500.62, convergió = True, 226 evals, 122 s
+rep 290 lista (357 s)
+  Gillingham [completa]: LL = -163295.96, convergió = True, 19 s
+rep 291 [diseño 1]: LL = -377669.95, convergió = True, 195 evals, 144 s
+rep 291 [diseño 2]: LL = -360241.87, convergió = True, 280 evals, 113 s
+rep 291 [diseño 3]: LL = -357046.76, convergió = True, 252 evals, 123 s
+rep 291 lista (388 s)
+[avance] 70/278 réplicas, 7.70 h transcurridas, ~22.88 h restantes (2026-11-23 05:08)
+  Gillingham [completa]: LL = -162104.68, convergió = True, 21 s
+rep 292 [diseño 1]: LL = -376020.06, convergió = True, 248 evals, 114 s
+rep 292 [diseño 2]: LL = -358910.60, convergió = True, 326 evals, 128 s
+rep 292 [diseño 3]: LL = -355734.65, convergió = True, 328 evals, 141 s
+rep 292 lista (395 s)
+  Gillingham [completa]: LL = -162863.91, convergió = False, 17 s
+rep 293 [diseño 1]: LL = -377018.13, convergió = True, 165 evals, 106 s
+rep 293 [diseño 2]: LL = -359827.70, convergió = True, 195 evals, 119 s
+rep 293 [diseño 3]: LL = -356629.75, convergió = True, 205 evals, 217 s
+rep 293 lista (451 s)
+  Gillingham [completa]: LL = -162578.80, convergió = True, 19 s
+rep 294 [diseño 1]: LL = -377490.47, convergió = True, 157 evals, 126 s
+rep 294 [diseño 2]: LL = -360162.70, convergió = True, 206 evals, 114 s
+rep 294 [diseño 3]: LL = -356920.20, convergió = True, 243 evals, 122 s
+rep 294 lista (371 s)
+  Gillingham [completa]: LL = -163021.56, convergió = True, 19 s
+rep 295 [diseño 1]: LL = -377608.24, convergió = True, 159 evals, 127 s
+rep 295 [diseño 2]: LL = -360219.96, convergió = True, 8 evals, 132 s
+rep 295 [diseño 3]: LL = -357069.19, convergió = True, 246 evals, 136 s
+rep 295 lista (405 s)
+  Gillingham [completa]: LL = -163595.76, convergió = True, 18 s
+rep 296 [diseño 1]: LL = -378120.83, convergió = True, 114 evals, 142 s
+rep 296 [diseño 2]: LL = -360893.88, convergió = True, 169 evals, 178 s
+rep 296 [diseño 3]: LL = -357561.23, convergió = True, 187 evals, 86 s
+rep 296 lista (416 s)
+[avance] 75/278 réplicas, 8.27 h transcurridas, ~22.37 h restantes (2026-11-23 05:42)
+  Gillingham [completa]: LL = -162199.71, convergió = True, 19 s
+rep 297 [diseño 1]: LL = -376002.69, convergió = True, 132 evals, 172 s
+rep 297 [diseño 2]: LL = -358908.67, convergió = True, 236 evals, 140 s
+rep 297 [diseño 3]: LL = -355693.23, convergió = True, 121 evals, 117 s
+rep 297 lista (437 s)
+  Gillingham [completa]: LL = -162961.01, convergió = True, 19 s
+rep 298 [diseño 1]: LL = -376986.97, convergió = True, 119 evals, 84 s
+rep 298 [diseño 2]: LL = -359676.85, convergió = True, 149 evals, 202 s
+rep 298 [diseño 3]: LL = -356473.79, convergió = True, 150 evals, 112 s
+rep 298 lista (406 s)
+  Gillingham [completa]: LL = -162753.28, convergió = True, 17 s
+rep 299 [diseño 1]: LL = -376773.25, convergió = True, 173 evals, 109 s
+rep 299 [diseño 2]: LL = -359634.41, convergió = True, 223 evals, 113 s
+rep 299 [diseño 3]: LL = -356459.08, convergió = True, 154 evals, 108 s
+rep 299 lista (339 s)
+  Gillingham [completa]: LL = -163280.18, convergió = True, 17 s
+rep 300 [diseño 1]: LL = -377288.47, convergió = True, 159 evals, 103 s
+rep 300 [diseño 2]: LL = -360123.45, convergió = True, 171 evals, 115 s
+rep 300 [diseño 3]: LL = -356890.22, convergió = True, 246 evals, 80 s
+rep 300 lista (306 s)
+  Gillingham [completa]: LL = -163240.32, convergió = True, 17 s
+rep 301 [diseño 1]: LL = -377857.90, convergió = True, 121 evals, 189 s
+rep 301 [diseño 2]: LL = -360498.61, convergió = True, 102 evals, 96 s
+rep 301 [diseño 3]: LL = -357208.97, convergió = True, 133 evals, 139 s
+rep 301 lista (432 s)
+[avance] 80/278 réplicas, 8.80 h transcurridas, ~21.78 h restantes (2026-11-23 06:14)
+  Gillingham [completa]: LL = -163615.67, convergió = True, 21 s
+rep 302 [diseño 1]: LL = -377984.04, convergió = True, 162 evals, 92 s
+rep 302 [diseño 2]: LL = -360693.34, convergió = True, 100 evals, 81 s
+rep 302 [diseño 3]: LL = -357315.87, convergió = True, 222 evals, 92 s
+rep 302 lista (274 s)
+  Gillingham [completa]: LL = -162538.76, convergió = True, 20 s
+rep 303 [diseño 1]: LL = -376630.28, convergió = True, 327 evals, 123 s
+rep 303 [diseño 2]: LL = -359439.55, convergió = True, 328 evals, 142 s
+rep 303 [diseño 3]: LL = -356100.45, convergió = True, 332 evals, 121 s
+rep 303 lista (394 s)
+  Gillingham [completa]: LL = -163640.16, convergió = True, 19 s
+rep 304 [diseño 1]: LL = -378261.17, convergió = True, 291 evals, 158 s
+rep 304 [diseño 2]: LL = -360969.69, convergió = True, 252 evals, 137 s
+rep 304 [diseño 3]: LL = -357692.79, convergió = True, 273 evals, 139 s
+rep 304 lista (443 s)
+  Gillingham [completa]: LL = -162492.65, convergió = True, 14 s
+rep 305 [diseño 1]: LL = -377018.67, convergió = True, 8 evals, 189 s
+rep 305 [diseño 2]: LL = -359493.41, convergió = True, 231 evals, 168 s
+rep 305 [diseño 3]: LL = -356424.76, convergió = True, 224 evals, 237 s
+rep 305 lista (602 s)
+  Gillingham [completa]: LL = -162448.23, convergió = True, 18 s
+rep 306 [diseño 1]: LL = -376416.09, convergió = True, 189 evals, 123 s
+rep 306 [diseño 2]: LL = -358920.55, convergió = True, 120 evals, 107 s
+rep 306 [diseño 3]: LL = -355616.60, convergió = True, 197 evals, 123 s
+rep 306 lista (361 s)
+[avance] 85/278 réplicas, 9.38 h transcurridas, ~21.29 h restantes (2026-11-23 06:48)
+  Gillingham [completa]: LL = -163607.38, convergió = True, 18 s
+rep 307 [diseño 1]: LL = -378284.63, convergió = True, 117 evals, 129 s
+rep 307 [diseño 2]: LL = -360865.92, convergió = True, 11 evals, 182 s
+rep 307 [diseño 3]: LL = -357574.29, convergió = True, 170 evals, 172 s
+rep 307 lista (491 s)
+  Gillingham [completa]: LL = -162891.59, convergió = True, 20 s
+rep 308 [diseño 1]: LL = -376974.88, convergió = True, 135 evals, 134 s
+rep 308 [diseño 2]: LL = -359629.88, convergió = True, 140 evals, 109 s
+rep 308 [diseño 3]: LL = -356347.25, convergió = True, 8 evals, 158 s
+rep 308 lista (410 s)
+  Gillingham [completa]: LL = -163413.27, convergió = True, 18 s
+rep 309 [diseño 1]: LL = -378054.48, convergió = True, 140 evals, 100 s
+rep 309 [diseño 2]: LL = -360847.07, convergió = True, 110 evals, 64 s
+rep 309 [diseño 3]: LL = -357665.72, convergió = True, 185 evals, 122 s
+rep 309 lista (294 s)
+  Gillingham [completa]: LL = -163137.04, convergió = True, 18 s
+rep 310 [diseño 1]: LL = -377100.59, convergió = True, 197 evals, 110 s
+rep 310 [diseño 2]: LL = -359853.37, convergió = True, 126 evals, 111 s
+rep 310 [diseño 3]: LL = -356780.37, convergió = True, 8 evals, 140 s
+rep 310 lista (370 s)
+rep 311 [diseño 1]: LL = -378399.04, convergió = True, 330 evals, 180 s
+  Gillingham [completa]: LL = -163544.60, convergió = True, 205 s
+rep 311 [diseño 2]: LL = -361338.06, convergió = True, 211 evals, 127 s
+rep 311 [diseño 3]: LL = -358165.71, convergió = True, 237 evals, 126 s
+rep 311 lista (445 s)
+[avance] 90/278 réplicas, 9.93 h transcurridas, ~20.75 h restantes (2026-11-23 07:22)
+rep 312 [diseño 1]: LL = -377242.41, convergió = True, 112 evals, 104 s
+  Gillingham [completa]: LL = -163322.92, convergió = True, 239 s
+rep 312 [diseño 2]: LL = -359963.67, convergió = True, 208 evals, 142 s
+rep 312 [diseño 3]: LL = -356788.63, convergió = True, 228 evals, 165 s
+rep 312 lista (423 s)
+  Gillingham [completa]: LL = -163256.94, convergió = True, 19 s
+rep 313 [diseño 1]: LL = -378076.17, convergió = True, 155 evals, 138 s
+rep 313 [diseño 2]: LL = -360701.59, convergió = True, 176 evals, 142 s
+rep 313 [diseño 3]: LL = -357447.27, convergió = True, 202 evals, 135 s
+rep 313 lista (425 s)
+  Gillingham [completa]: LL = -163360.71, convergió = True, 19 s
+rep 314 [diseño 1]: LL = -377663.34, convergió = True, 104 evals, 93 s
+rep 314 [diseño 2]: LL = -360424.28, convergió = True, 119 evals, 123 s
+rep 314 [diseño 3]: LL = -357221.41, convergió = True, 143 evals, 106 s
+rep 314 lista (330 s)
+rep 315 [diseño 1]: LL = -377225.43, convergió = True, 127 evals, 114 s
+rep 315 [diseño 2]: LL = -359705.01, convergió = True, 264 evals, 146 s
+  Gillingham [completa]: LL = -162346.15, convergió = True, 337 s
+rep 315 [diseño 3]: LL = -356336.63, convergió = True, 133 evals, 138 s
+rep 315 lista (415 s)
+rep 316 [diseño 1]: LL = -377128.20, convergió = True, 83 evals, 59 s
+  Gillingham [completa]: LL = -162813.88, convergió = True, 61 s
+rep 316 [diseño 2]: LL = -360059.15, convergió = True, 173 evals, 114 s
+rep 316 [diseño 3]: LL = -356841.02, convergió = True, 166 evals, 136 s
+rep 316 lista (321 s)
+[avance] 95/278 réplicas, 10.47 h transcurridas, ~20.16 h restantes (2026-11-23 07:54)
+  Gillingham [completa]: LL = -162735.05, convergió = True, 19 s
+rep 317 [diseño 1]: LL = -376899.13, convergió = True, 244 evals, 169 s
+rep 317 [diseño 2]: LL = -359885.76, convergió = True, 260 evals, 159 s
+rep 317 [diseño 3]: LL = -356625.00, convergió = True, 327 evals, 111 s
+rep 317 lista (447 s)
+rep 318 [diseño 1]: LL = -377364.06, convergió = True, 177 evals, 172 s
+  Gillingham [completa]: LL = -162985.52, convergió = True, 266 s
+rep 318 [diseño 2]: LL = -360181.03, convergió = True, 145 evals, 101 s
+rep 318 [diseño 3]: LL = -357004.77, convergió = True, 168 evals, 90 s
+rep 318 lista (375 s)
+  Gillingham [completa]: LL = -162619.36, convergió = True, 19 s
+rep 319 [diseño 1]: LL = -376693.79, convergió = True, 215 evals, 152 s
+rep 319 [diseño 2]: LL = -359509.51, convergió = True, 336 evals, 140 s
+rep 319 [diseño 3]: LL = -356177.28, convergió = True, 263 evals, 145 s
+rep 319 lista (446 s)
+  Gillingham [completa]: LL = -163252.43, convergió = True, 19 s
+rep 320 [diseño 1]: LL = -377422.10, convergió = True, 288 evals, 141 s
+rep 320 [diseño 2]: LL = -360353.78, convergió = True, 212 evals, 94 s
+rep 320 [diseño 3]: LL = -357127.95, convergió = True, 232 evals, 209 s
+rep 320 lista (453 s)
+  Gillingham [completa]: LL = -163056.28, convergió = False, 21 s
+rep 321 [diseño 1]: LL = -377645.86, convergió = True, 148 evals, 118 s
+rep 321 [diseño 2]: LL = -360284.66, convergió = True, 166 evals, 120 s
+rep 321 [diseño 3]: LL = -357062.42, convergió = True, 241 evals, 136 s
+rep 321 lista (382 s)
+[avance] 100/278 réplicas, 11.05 h transcurridas, ~19.67 h restantes (2026-11-23 08:29)
+  Gillingham [completa]: LL = -163918.71, convergió = True, 18 s
+rep 322 [diseño 1]: LL = -379028.98, convergió = True, 168 evals, 117 s
+rep 322 [diseño 2]: LL = -361748.85, convergió = True, 112 evals, 100 s
+rep 322 [diseño 3]: LL = -358497.81, convergió = True, 287 evals, 145 s
+rep 322 lista (371 s)
+  Gillingham [completa]: LL = -162886.80, convergió = True, 18 s
+rep 323 [diseño 1]: LL = -377295.61, convergió = True, 137 evals, 101 s
+rep 323 [diseño 2]: LL = -359943.62, convergió = True, 98 evals, 96 s
+rep 323 [diseño 3]: LL = -356581.23, convergió = True, 91 evals, 93 s
+rep 323 lista (298 s)
+  Gillingham [completa]: LL = -163511.48, convergió = True, 18 s
+rep 324 [diseño 1]: LL = -378264.45, convergió = True, 289 evals, 120 s
+rep 324 [diseño 2]: LL = -360938.34, convergió = True, 198 evals, 123 s
+rep 324 [diseño 3]: LL = -357745.33, convergió = True, 208 evals, 134 s
+rep 324 lista (388 s)
+  Gillingham [completa]: LL = -162925.54, convergió = True, 19 s
+rep 325 [diseño 1]: LL = -377725.76, convergió = True, 333 evals, 195 s
+rep 325 [diseño 2]: LL = -360359.23, convergió = True, 323 evals, 135 s
+rep 325 [diseño 3]: LL = -357079.92, convergió = True, 211 evals, 126 s
+rep 325 lista (465 s)
+  Gillingham [completa]: LL = -163223.35, convergió = True, 118 s
+rep 326 [diseño 1]: LL = -377424.20, convergió = True, 326 evals, 140 s
+rep 326 [diseño 2]: LL = -360137.84, convergió = True, 282 evals, 115 s
+rep 326 [diseño 3]: LL = -357090.52, convergió = True, 256 evals, 116 s
+rep 326 lista (380 s)
+[avance] 105/278 réplicas, 11.58 h transcurridas, ~19.08 h restantes (2026-11-23 09:01)
+  Gillingham [completa]: LL = -163239.18, convergió = True, 19 s
+rep 327 [diseño 1]: LL = -378019.68, convergió = True, 94 evals, 82 s
+rep 327 [diseño 2]: LL = -360715.15, convergió = True, 90 evals, 174 s
+rep 327 [diseño 3]: LL = -357411.45, convergió = True, 82 evals, 132 s
+rep 327 lista (397 s)
+  Gillingham [completa]: LL = -163046.15, convergió = True, 18 s
+rep 328 [diseño 1]: LL = -378233.91, convergió = True, 167 evals, 128 s
+rep 328 [diseño 2]: LL = -360833.16, convergió = True, 207 evals, 130 s
+rep 328 [diseño 3]: LL = -357678.08, convergió = True, 249 evals, 156 s
+rep 328 lista (424 s)
+  Gillingham [completa]: LL = -163647.35, convergió = True, 19 s
+rep 329 [diseño 1]: LL = -377801.63, convergió = True, 198 evals, 114 s
+rep 329 [diseño 2]: LL = -360705.45, convergió = True, 222 evals, 115 s
+rep 329 [diseño 3]: LL = -357359.90, convergió = True, 225 evals, 120 s
+rep 329 lista (358 s)
+  Gillingham [completa]: LL = -163162.89, convergió = True, 19 s
+rep 330 [diseño 1]: LL = -377637.53, convergió = True, 173 evals, 119 s
+rep 330 [diseño 2]: LL = -360660.38, convergió = True, 125 evals, 96 s
+rep 330 [diseño 3]: LL = -357350.09, convergió = True, 82 evals, 101 s
+rep 330 lista (324 s)
+  Gillingham [completa]: LL = -163294.76, convergió = True, 19 s
+rep 331 [diseño 1]: LL = -377357.56, convergió = True, 239 evals, 139 s
+rep 331 [diseño 2]: LL = -360100.67, convergió = True, 205 evals, 136 s
+rep 331 [diseño 3]: LL = -356894.51, convergió = True, 8 evals, 150 s
+rep 331 lista (434 s)
+[avance] 110/278 réplicas, 12.12 h transcurridas, ~18.51 h restantes (2026-11-23 09:33)
+  Gillingham [completa]: LL = -162777.13, convergió = True, 49 s
+rep 332 [diseño 1]: LL = -377215.37, convergió = True, 234 evals, 134 s
+rep 332 [diseño 2]: LL = -359748.97, convergió = True, 258 evals, 122 s
+rep 332 [diseño 3]: LL = -356344.94, convergió = True, 263 evals, 148 s
+rep 332 lista (412 s)
+  Gillingham [completa]: LL = -162723.12, convergió = True, 17 s
+rep 333 [diseño 1]: LL = -377352.73, convergió = True, 228 evals, 130 s
+rep 333 [diseño 2]: LL = -360022.20, convergió = True, 188 evals, 137 s
+rep 333 [diseño 3]: LL = -356859.72, convergió = True, 262 evals, 135 s
+rep 333 lista (412 s)
+  Gillingham [completa]: LL = -163042.16, convergió = True, 19 s
+rep 334 [diseño 1]: LL = -377025.82, convergió = True, 153 evals, 133 s
+rep 334 [diseño 2]: LL = -359765.02, convergió = True, 180 evals, 116 s
+rep 334 [diseño 3]: LL = -356424.38, convergió = True, 208 evals, 112 s
+rep 334 lista (372 s)
+  Gillingham [completa]: LL = -163331.12, convergió = True, 19 s
+rep 335 [diseño 1]: LL = -377600.50, convergió = True, 243 evals, 126 s
+rep 335 [diseño 2]: LL = -360231.15, convergió = True, 232 evals, 68 s
+rep 335 [diseño 3]: LL = -356987.45, convergió = True, 228 evals, 199 s
+rep 335 lista (403 s)
+  Gillingham [completa]: LL = -163002.70, convergió = True, 18 s
+rep 336 [diseño 1]: LL = -377505.96, convergió = True, 121 evals, 126 s
+rep 336 [diseño 2]: LL = -360333.78, convergió = True, 329 evals, 136 s
+rep 336 [diseño 3]: LL = -357135.58, convergió = True, 93 evals, 109 s
+rep 336 lista (381 s)
+[avance] 115/278 réplicas, 12.67 h transcurridas, ~17.95 h restantes (2026-11-23 10:06)
+  Gillingham [completa]: LL = -163265.30, convergió = True, 19 s
+rep 337 [diseño 1]: LL = -377814.16, convergió = True, 8 evals, 139 s
+rep 337 [diseño 2]: LL = -360536.24, convergió = True, 185 evals, 142 s
+rep 337 [diseño 3]: LL = -357224.65, convergió = True, 175 evals, 135 s
+rep 337 lista (426 s)
+  Gillingham [completa]: LL = -163723.26, convergió = True, 20 s
+rep 338 [diseño 1]: LL = -378486.73, convergió = True, 122 evals, 109 s
+rep 338 [diseño 2]: LL = -361221.93, convergió = True, 115 evals, 124 s
+rep 338 [diseño 3]: LL = -358044.28, convergió = False, 146 evals, 118 s
+rep 338 lista (362 s)
+  Gillingham [completa]: LL = -163037.86, convergió = True, 20 s
+rep 339 [diseño 1]: LL = -377076.15, convergió = True, 118 evals, 117 s
+rep 339 [diseño 2]: LL = -359883.11, convergió = True, 135 evals, 110 s
+rep 339 [diseño 3]: LL = -356582.04, convergió = True, 166 evals, 127 s
+rep 339 lista (365 s)
+  Gillingham [completa]: LL = -162954.13, convergió = True, 18 s
+rep 340 [diseño 1]: LL = -377690.93, convergió = True, 217 evals, 110 s
+rep 340 [diseño 2]: LL = -360359.16, convergió = True, 179 evals, 113 s
+rep 340 [diseño 3]: LL = -357139.07, convergió = True, 234 evals, 113 s
+rep 340 lista (346 s)
+  Gillingham [completa]: LL = -162937.89, convergió = True, 17 s
+rep 341 [diseño 1]: LL = -376966.86, convergió = True, 7 evals, 170 s
+rep 341 [diseño 2]: LL = -359649.41, convergió = True, 8 evals, 126 s
+rep 341 [diseño 3]: LL = -356517.99, convergió = True, 8 evals, 138 s
+rep 341 lista (443 s)
+[avance] 120/278 réplicas, 13.21 h transcurridas, ~17.39 h restantes (2026-11-23 10:38)
+  Gillingham [completa]: LL = -161873.36, convergió = True, 19 s
+rep 342 [diseño 1]: LL = -376561.54, convergió = True, 179 evals, 107 s
+rep 342 [diseño 2]: LL = -359202.38, convergió = True, 195 evals, 113 s
+rep 342 [diseño 3]: LL = -355909.15, convergió = True, 214 evals, 151 s
+rep 342 lista (379 s)
+  Gillingham [completa]: LL = -163527.92, convergió = True, 19 s
+rep 343 [diseño 1]: LL = -378079.98, convergió = True, 272 evals, 142 s
+rep 343 [diseño 2]: LL = -360901.71, convergió = True, 162 evals, 135 s
+rep 343 [diseño 3]: LL = -357711.56, convergió = True, 264 evals, 141 s
+rep 343 lista (426 s)
+rep 344 [diseño 1]: LL = -377801.87, convergió = True, 188 evals, 117 s
+rep 344 [diseño 2]: LL = -360458.80, convergió = True, 173 evals, 242 s
+  Gillingham [completa]: LL = -162747.36, convergió = False, 416 s
+rep 344 [diseño 3]: LL = -357320.46, convergió = True, 195 evals, 234 s
+rep 344 lista (608 s)
+  Gillingham [completa]: LL = -163234.27, convergió = True, 20 s
+rep 345 [diseño 1]: LL = -377314.74, convergió = True, 226 evals, 120 s
+rep 345 [diseño 2]: LL = -360176.13, convergió = True, 228 evals, 115 s
+rep 345 [diseño 3]: LL = -356764.06, convergió = True, 212 evals, 107 s
+rep 345 lista (353 s)
+  Gillingham [completa]: LL = -162809.49, convergió = True, 19 s
+rep 346 [diseño 1]: LL = -377014.57, convergió = True, 88 evals, 134 s
+rep 346 [diseño 2]: LL = -359677.55, convergió = True, 102 evals, 118 s
+rep 346 [diseño 3]: LL = -356509.97, convergió = True, 103 evals, 82 s
+rep 346 lista (344 s)
+[avance] 125/278 réplicas, 13.79 h transcurridas, ~16.88 h restantes (2026-11-23 11:13)
+  Gillingham [completa]: LL = -163334.56, convergió = True, 19 s
+rep 347 [diseño 1]: LL = -377149.78, convergió = True, 73 evals, 133 s
+rep 347 [diseño 2]: LL = -360043.04, convergió = True, 128 evals, 136 s
+rep 347 [diseño 3]: LL = -356921.66, convergió = True, 222 evals, 133 s
+rep 347 lista (411 s)
+  Gillingham [completa]: LL = -163841.15, convergió = True, 38 s
+rep 348 [diseño 1]: LL = -378398.07, convergió = True, 291 evals, 140 s
+rep 348 [diseño 2]: LL = -361148.10, convergió = True, 295 evals, 134 s
+rep 348 [diseño 3]: LL = -357976.06, convergió = True, 267 evals, 139 s
+rep 348 lista (422 s)
+  Gillingham [completa]: LL = -162595.31, convergió = True, 19 s
+rep 349 [diseño 1]: LL = -376964.49, convergió = True, 180 evals, 114 s
+rep 349 [diseño 2]: LL = -359710.04, convergió = True, 190 evals, 128 s
+rep 349 [diseño 3]: LL = -356478.26, convergió = True, 234 evals, 142 s
+rep 349 lista (394 s)
+  Gillingham [completa]: LL = -163246.32, convergió = True, 19 s
+rep 350 [diseño 1]: LL = -377705.57, convergió = True, 139 evals, 128 s
+rep 350 [diseño 2]: LL = -360398.59, convergió = True, 201 evals, 126 s
+rep 350 [diseño 3]: LL = -357193.13, convergió = True, 185 evals, 122 s
+rep 350 lista (384 s)
+  Gillingham [completa]: LL = -162865.77, convergió = True, 19 s
+rep 351 [diseño 1]: LL = -377341.04, convergió = True, 182 evals, 101 s
+rep 351 [diseño 2]: LL = -359947.23, convergió = True, 185 evals, 63 s
+rep 351 [diseño 3]: LL = -356754.47, convergió = True, 132 evals, 90 s
+rep 351 lista (262 s)
+[avance] 130/278 réplicas, 14.31 h transcurridas, ~16.29 h restantes (2026-11-23 11:45)
+  Gillingham [completa]: LL = -162803.67, convergió = True, 18 s
+rep 352 [diseño 1]: LL = -377106.88, convergió = True, 129 evals, 65 s
+rep 352 [diseño 2]: LL = -359847.93, convergió = True, 190 evals, 123 s
+rep 352 [diseño 3]: LL = -356737.64, convergió = True, 102 evals, 60 s
+rep 352 lista (257 s)
+  Gillingham [completa]: LL = -163308.19, convergió = True, 19 s
+rep 353 [diseño 1]: LL = -377197.39, convergió = True, 133 evals, 118 s
+rep 353 [diseño 2]: LL = -360159.85, convergió = True, 144 evals, 109 s
+rep 353 [diseño 3]: LL = -356763.95, convergió = True, 104 evals, 105 s
+rep 353 lista (341 s)
+  Gillingham [completa]: LL = -163165.81, convergió = True, 19 s
+rep 354 [diseño 1]: LL = -377834.95, convergió = True, 236 evals, 137 s
+rep 354 [diseño 2]: LL = -360467.28, convergió = True, 331 evals, 130 s
+rep 354 [diseño 3]: LL = -357240.35, convergió = True, 247 evals, 169 s
+rep 354 lista (444 s)
+  Gillingham [completa]: LL = -163145.02, convergió = True, 19 s
+rep 355 [diseño 1]: LL = -377338.94, convergió = True, 321 evals, 175 s
+rep 355 [diseño 2]: LL = -360127.98, convergió = True, 334 evals, 147 s
+rep 355 [diseño 3]: LL = -356879.33, convergió = True, 228 evals, 150 s
+rep 355 lista (480 s)
+  Gillingham [completa]: LL = -162741.10, convergió = True, 19 s
+rep 356 [diseño 1]: LL = -376900.72, convergió = True, 135 evals, 103 s
+rep 356 [diseño 2]: LL = -359820.56, convergió = True, 159 evals, 111 s
+rep 356 [diseño 3]: LL = -356589.78, convergió = True, 159 evals, 124 s
+rep 356 lista (347 s)
+[avance] 135/278 réplicas, 14.83 h transcurridas, ~15.71 h restantes (2026-11-23 12:16)
+  Gillingham [completa]: LL = -163550.03, convergió = True, 19 s
+rep 357 [diseño 1]: LL = -378172.83, convergió = True, 139 evals, 102 s
+rep 357 [diseño 2]: LL = -360907.70, convergió = True, 191 evals, 129 s
+rep 357 [diseño 3]: LL = -357710.77, convergió = True, 180 evals, 85 s
+rep 357 lista (324 s)
+  Gillingham [completa]: LL = -162297.76, convergió = True, 18 s
+rep 358 [diseño 1]: LL = -376226.87, convergió = True, 201 evals, 93 s
+rep 358 [diseño 2]: LL = -358917.77, convergió = True, 205 evals, 131 s
+rep 358 [diseño 3]: LL = -355593.12, convergió = True, 262 evals, 107 s
+rep 358 lista (340 s)
+rep 359 [diseño 1]: LL = -378442.59, convergió = True, 215 evals, 135 s
+rep 359 [diseño 2]: LL = -361170.34, convergió = True, 226 evals, 114 s
+  Gillingham [completa]: LL = -163724.45, convergió = True, 281 s
+rep 359 [diseño 3]: LL = -357872.95, convergió = True, 243 evals, 105 s
+rep 359 lista (369 s)
+  Gillingham [completa]: LL = -162625.96, convergió = True, 19 s
+rep 360 [diseño 1]: LL = -376492.62, convergió = True, 330 evals, 147 s
+rep 360 [diseño 2]: LL = -359357.77, convergió = True, 331 evals, 139 s
+rep 360 [diseño 3]: LL = -356200.08, convergió = True, 328 evals, 134 s
+rep 360 lista (428 s)
+rep 361 [diseño 1]: LL = -377356.18, convergió = True, 205 evals, 120 s
+  Gillingham [completa]: LL = -162827.86, convergió = True, 159 s
+rep 361 [diseño 2]: LL = -360038.80, convergió = True, 268 evals, 144 s
+rep 361 [diseño 3]: LL = -356798.34, convergió = True, 247 evals, 132 s
+rep 361 lista (408 s)
+[avance] 140/278 réplicas, 15.35 h transcurridas, ~15.13 h restantes (2026-11-23 12:47)
+  Gillingham [completa]: LL = -162637.85, convergió = True, 22 s
+rep 362 [diseño 1]: LL = -377079.23, convergió = True, 161 evals, 104 s
+rep 362 [diseño 2]: LL = -359676.64, convergió = True, 191 evals, 111 s
+rep 362 [diseño 3]: LL = -356529.07, convergió = True, 170 evals, 106 s
+rep 362 lista (329 s)
+  Gillingham [completa]: LL = -163524.96, convergió = True, 19 s
+rep 363 [diseño 1]: LL = -378140.36, convergió = True, 152 evals, 118 s
+rep 363 [diseño 2]: LL = -360723.12, convergió = True, 124 evals, 113 s
+rep 363 [diseño 3]: LL = -357466.56, convergió = True, 8 evals, 175 s
+rep 363 lista (416 s)
+  Gillingham [completa]: LL = -163536.84, convergió = False, 20 s
+rep 364 [diseño 1]: LL = -378574.57, convergió = True, 100 evals, 119 s
+rep 364 [diseño 2]: LL = -361410.36, convergió = True, 188 evals, 138 s
+rep 364 [diseño 3]: LL = -358241.29, convergió = True, 7 evals, 168 s
+rep 364 lista (434 s)
+  Gillingham [completa]: LL = -163464.31, convergió = True, 20 s
+rep 365 [diseño 1]: LL = -377815.02, convergió = True, 248 evals, 146 s
+rep 365 [diseño 2]: LL = -360589.13, convergió = True, 205 evals, 130 s
+rep 365 [diseño 3]: LL = -357283.83, convergió = True, 193 evals, 130 s
+rep 365 lista (414 s)
+  Gillingham [completa]: LL = -163000.26, convergió = True, 19 s
+rep 366 [diseño 1]: LL = -376994.34, convergió = True, 132 evals, 123 s
+rep 366 [diseño 2]: LL = -359796.53, convergió = True, 121 evals, 120 s
+rep 366 [diseño 3]: LL = -356506.18, convergió = True, 280 evals, 145 s
+rep 366 lista (397 s)
+[avance] 145/278 réplicas, 15.90 h transcurridas, ~14.59 h restantes (2026-11-23 13:20)
+  Gillingham [completa]: LL = -162402.80, convergió = True, 19 s
+rep 367 [diseño 1]: LL = -376621.53, convergió = False, 239 evals, 189 s
+rep 367 [diseño 2]: LL = -359161.71, convergió = True, 159 evals, 151 s
+rep 367 [diseño 3]: LL = -355822.71, convergió = True, 146 evals, 113 s
+rep 367 lista (461 s)
+  Gillingham [completa]: LL = -163131.91, convergió = True, 21 s
+rep 368 [diseño 1]: LL = -377420.90, convergió = True, 128 evals, 78 s
+rep 368 [diseño 2]: LL = -360208.60, convergió = True, 225 evals, 80 s
+rep 368 [diseño 3]: LL = -356973.05, convergió = True, 184 evals, 149 s
+rep 368 lista (317 s)
+  Gillingham [completa]: LL = -163021.39, convergió = True, 19 s
+rep 369 [diseño 1]: LL = -377767.49, convergió = True, 245 evals, 161 s
+rep 369 [diseño 2]: LL = -360397.58, convergió = True, 224 evals, 139 s
+rep 369 [diseño 3]: LL = -357267.92, convergió = True, 238 evals, 163 s
+rep 369 lista (474 s)
+  Gillingham [completa]: LL = -162778.81, convergió = True, 22 s
+rep 370 [diseño 1]: LL = -376696.34, convergió = True, 201 evals, 136 s
+rep 370 [diseño 2]: LL = -359359.98, convergió = True, 188 evals, 132 s
+rep 370 [diseño 3]: LL = -356025.68, convergió = True, 116 evals, 124 s
+rep 370 lista (401 s)
+  Gillingham [completa]: LL = -162313.38, convergió = True, 19 s
+rep 371 [diseño 1]: LL = -376807.83, convergió = True, 177 evals, 117 s
+rep 371 [diseño 2]: LL = -359664.58, convergió = True, 163 evals, 123 s
+rep 371 [diseño 3]: LL = -356333.66, convergió = True, 109 evals, 102 s
+rep 371 lista (351 s)
+[avance] 150/278 réplicas, 16.46 h transcurridas, ~14.05 h restantes (2026-11-23 13:53)
+  Gillingham [completa]: LL = -163685.45, convergió = True, 18 s
+rep 372 [diseño 1]: LL = -377651.03, convergió = True, 84 evals, 115 s
+rep 372 [diseño 2]: LL = -360559.70, convergió = True, 102 evals, 89 s
+rep 372 [diseño 3]: LL = -357259.22, convergió = True, 116 evals, 95 s
+rep 372 lista (309 s)
+  Gillingham [completa]: LL = -163439.21, convergió = True, 19 s
+rep 373 [diseño 1]: LL = -377575.86, convergió = True, 209 evals, 132 s
+rep 373 [diseño 2]: LL = -360392.54, convergió = True, 185 evals, 113 s
+rep 373 [diseño 3]: LL = -357129.69, convergió = True, 286 evals, 157 s
+rep 373 lista (411 s)
+  Gillingham [completa]: LL = -163025.40, convergió = True, 20 s
+rep 374 [diseño 1]: LL = -377499.81, convergió = True, 208 evals, 125 s
+rep 374 [diseño 2]: LL = -360226.44, convergió = True, 332 evals, 151 s
+rep 374 [diseño 3]: LL = -357002.51, convergió = True, 227 evals, 78 s
+rep 374 lista (363 s)
+  Gillingham [completa]: LL = -162111.92, convergió = True, 19 s
+rep 375 [diseño 1]: LL = -376952.27, convergió = True, 211 evals, 143 s
+rep 375 [diseño 2]: LL = -359601.11, convergió = True, 201 evals, 128 s
+rep 375 [diseño 3]: LL = -356384.26, convergió = True, 241 evals, 122 s
+rep 375 lista (402 s)
+  Gillingham [completa]: LL = -163407.25, convergió = True, 19 s
+rep 376 [diseño 1]: LL = -378029.58, convergió = True, 69 evals, 94 s
+rep 376 [diseño 2]: LL = -360549.94, convergió = True, 98 evals, 128 s
+rep 376 [diseño 3]: LL = -357406.07, convergió = True, 201 evals, 163 s
+rep 376 lista (394 s)
+[avance] 155/278 réplicas, 16.98 h transcurridas, ~13.48 h restantes (2026-11-23 14:25)
+  Gillingham [completa]: LL = -163901.42, convergió = True, 19 s
+rep 377 [diseño 1]: LL = -378812.12, convergió = True, 148 evals, 122 s
+rep 377 [diseño 2]: LL = -361364.27, convergió = True, 176 evals, 122 s
+rep 377 [diseño 3]: LL = -358016.29, convergió = True, 239 evals, 140 s
+rep 377 lista (393 s)
+rep 378 [diseño 1]: LL = -376818.63, convergió = True, 333 evals, 141 s
+  Gillingham [completa]: LL = -162378.50, convergió = True, 159 s
+rep 378 [diseño 2]: LL = -359416.77, convergió = True, 174 evals, 118 s
+rep 378 [diseño 3]: LL = -356274.98, convergió = True, 335 evals, 139 s
+rep 378 lista (413 s)
+  Gillingham [completa]: LL = -163320.67, convergió = True, 20 s
+rep 379 [diseño 1]: LL = -378791.58, convergió = True, 156 evals, 100 s
+rep 379 [diseño 2]: LL = -361360.58, convergió = True, 125 evals, 117 s
+rep 379 [diseño 3]: LL = -358162.89, convergió = True, 113 evals, 112 s
+rep 379 lista (339 s)
+  Gillingham [completa]: LL = -163432.45, convergió = True, 19 s
+rep 380 [diseño 1]: LL = -378078.73, convergió = True, 188 evals, 96 s
+rep 380 [diseño 2]: LL = -360556.42, convergió = True, 74 evals, 56 s
+rep 380 [diseño 3]: LL = -357395.96, convergió = True, 102 evals, 105 s
+rep 380 lista (267 s)
+  Gillingham [completa]: LL = -163655.73, convergió = True, 21 s
+rep 381 [diseño 1]: LL = -378457.14, convergió = True, 180 evals, 115 s
+rep 381 [diseño 2]: LL = -361383.94, convergió = True, 195 evals, 156 s
+rep 381 [diseño 3]: LL = -358060.32, convergió = True, 114 evals, 141 s
+rep 381 lista (420 s)
+[avance] 160/278 réplicas, 17.49 h transcurridas, ~12.90 h restantes (2026-11-23 14:55)
+  Gillingham [completa]: LL = -163142.76, convergió = True, 19 s
+rep 382 [diseño 1]: LL = -377175.67, convergió = True, 115 evals, 113 s
+rep 382 [diseño 2]: LL = -359929.07, convergió = True, 178 evals, 110 s
+rep 382 [diseño 3]: LL = -356606.45, convergió = True, 200 evals, 124 s
+rep 382 lista (355 s)
+  Gillingham [completa]: LL = -163167.42, convergió = True, 19 s
+rep 383 [diseño 1]: LL = -377923.61, convergió = True, 198 evals, 127 s
+rep 383 [diseño 2]: LL = -360560.19, convergió = True, 297 evals, 102 s
+rep 383 [diseño 3]: LL = -357386.26, convergió = True, 271 evals, 129 s
+rep 383 lista (369 s)
+  Gillingham [completa]: LL = -162159.65, convergió = True, 21 s
+rep 384 [diseño 1]: LL = -376189.48, convergió = True, 268 evals, 125 s
+rep 384 [diseño 2]: LL = -358994.96, convergió = True, 216 evals, 154 s
+rep 384 [diseño 3]: LL = -355880.83, convergió = True, 210 evals, 135 s
+rep 384 lista (422 s)
+  Gillingham [completa]: LL = -163249.72, convergió = True, 19 s
+rep 385 [diseño 1]: LL = -377014.52, convergió = True, 8 evals, 127 s
+rep 385 [diseño 2]: LL = -359912.71, convergió = True, 224 evals, 202 s
+rep 385 [diseño 3]: LL = -356771.60, convergió = True, 229 evals, 126 s
+rep 385 lista (464 s)
+  Gillingham [completa]: LL = -163128.41, convergió = True, 15 s
+rep 386 [diseño 1]: LL = -377420.12, convergió = True, 137 evals, 122 s
+rep 386 [diseño 2]: LL = -360096.88, convergió = True, 197 evals, 136 s
+rep 386 [diseño 3]: LL = -356855.84, convergió = True, 185 evals, 135 s
+rep 386 lista (402 s)
+[avance] 165/278 réplicas, 18.05 h transcurridas, ~12.36 h restantes (2026-11-23 15:29)
+  Gillingham [completa]: LL = -162988.97, convergió = True, 74 s
+rep 387 [diseño 1]: LL = -377564.58, convergió = True, 204 evals, 179 s
+rep 387 [diseño 2]: LL = -360389.41, convergió = True, 185 evals, 207 s
+rep 387 [diseño 3]: LL = -357166.08, convergió = True, 175 evals, 180 s
+rep 387 lista (575 s)
+  Gillingham [completa]: LL = -163140.88, convergió = True, 19 s
+rep 388 [diseño 1]: LL = -376909.52, convergió = True, 202 evals, 113 s
+rep 388 [diseño 2]: LL = -359739.49, convergió = True, 166 evals, 70 s
+rep 388 [diseño 3]: LL = -356435.71, convergió = True, 212 evals, 132 s
+rep 388 lista (327 s)
+  Gillingham [completa]: LL = -162585.94, convergió = True, 19 s
+rep 389 [diseño 1]: LL = -376512.11, convergió = True, 237 evals, 171 s
+rep 389 [diseño 2]: LL = -359263.58, convergió = True, 146 evals, 141 s
+rep 389 [diseño 3]: LL = -356036.14, convergió = True, 254 evals, 163 s
+rep 389 lista (487 s)
+  Gillingham [completa]: LL = -161618.09, convergió = True, 20 s
+rep 390 [diseño 1]: LL = -375838.60, convergió = True, 118 evals, 143 s
+rep 390 [diseño 2]: LL = -358316.11, convergió = True, 140 evals, 157 s
+rep 390 [diseño 3]: LL = -355266.77, convergió = True, 202 evals, 198 s
+rep 390 lista (509 s)
+  Gillingham [completa]: LL = -163151.18, convergió = True, 19 s
+rep 391 [diseño 1]: LL = -378708.49, convergió = True, 124 evals, 166 s
+rep 391 [diseño 2]: LL = -361404.71, convergió = True, 189 evals, 137 s
+rep 391 [diseño 3]: LL = -358266.64, convergió = True, 122 evals, 121 s
+rep 391 lista (433 s)
+[avance] 170/278 réplicas, 18.70 h transcurridas, ~11.88 h restantes (2026-11-23 16:08)
+  Gillingham [completa]: LL = -162692.64, convergió = True, 19 s
+rep 392 [diseño 1]: LL = -377392.72, convergió = True, 199 evals, 119 s
+rep 392 [diseño 2]: LL = -359851.01, convergió = True, 178 evals, 105 s
+rep 392 [diseño 3]: LL = -356587.08, convergió = True, 221 evals, 136 s
+rep 392 lista (370 s)
+  Gillingham [completa]: LL = -163126.35, convergió = True, 19 s
+rep 393 [diseño 1]: LL = -377681.82, convergió = True, 159 evals, 92 s
+rep 393 [diseño 2]: LL = -360535.46, convergió = True, 198 evals, 107 s
+rep 393 [diseño 3]: LL = -357369.67, convergió = True, 142 evals, 187 s
+rep 393 lista (397 s)
+  Gillingham [completa]: LL = -163431.27, convergió = True, 20 s
+rep 394 [diseño 1]: LL = -378178.52, convergió = True, 150 evals, 178 s
+rep 394 [diseño 2]: LL = -360916.45, convergió = True, 73 evals, 201 s
+rep 394 [diseño 3]: LL = -357593.18, convergió = True, 187 evals, 211 s
+rep 394 lista (601 s)
+  Gillingham [completa]: LL = -161666.28, convergió = True, 19 s
+rep 395 [diseño 1]: LL = -375917.29, convergió = True, 122 evals, 103 s
+rep 395 [diseño 2]: LL = -358543.91, convergió = True, 188 evals, 124 s
+rep 395 [diseño 3]: LL = -355428.41, convergió = True, 128 evals, 108 s
+rep 395 lista (343 s)
+  Gillingham [completa]: LL = -162876.50, convergió = True, 19 s
+rep 396 [diseño 1]: LL = -378021.54, convergió = True, 161 evals, 142 s
+rep 396 [diseño 2]: LL = -360611.63, convergió = True, 168 evals, 149 s
+rep 396 [diseño 3]: LL = -357378.31, convergió = True, 265 evals, 154 s
+rep 396 lista (454 s)
+[avance] 175/278 réplicas, 19.30 h transcurridas, ~11.36 h restantes (2026-11-23 16:44)
+  Gillingham [completa]: LL = -162654.52, convergió = True, 19 s
+rep 397 [diseño 1]: LL = -377206.39, convergió = True, 8 evals, 128 s
+rep 397 [diseño 2]: LL = -359855.32, convergió = True, 8 evals, 147 s
+rep 397 [diseño 3]: LL = -356667.25, convergió = True, 8 evals, 116 s
+rep 397 lista (399 s)
+  Gillingham [completa]: LL = -163462.42, convergió = True, 20 s
+rep 398 [diseño 1]: LL = -378412.80, convergió = True, 193 evals, 122 s
+rep 398 [diseño 2]: LL = -361150.48, convergió = True, 326 evals, 136 s
+rep 398 [diseño 3]: LL = -357780.78, convergió = True, 252 evals, 114 s
+rep 398 lista (382 s)
+rep 399 [diseño 1]: LL = -377303.34, convergió = True, 123 evals, 121 s
+rep 399 [diseño 2]: LL = -360235.68, convergió = True, 194 evals, 141 s
+  Gillingham [completa]: LL = -163003.48, convergió = True, 287 s
+rep 399 [diseño 3]: LL = -356831.96, convergió = True, 323 evals, 160 s
+rep 399 lista (437 s)
+rep 400 [diseño 1]: LL = -376345.59, convergió = True, 325 evals, 127 s
+  Gillingham [completa]: LL = -162539.66, convergió = True, 268 s
+rep 400 [diseño 2]: LL = -359198.41, convergió = True, 331 evals, 159 s
+rep 400 [diseño 3]: LL = -355963.28, convergió = True, 239 evals, 192 s
+rep 400 lista (490 s)
+  Gillingham [completa]: LL = -163490.52, convergió = True, 19 s
+rep 401 [diseño 1]: LL = -377291.08, convergió = True, 116 evals, 120 s
+rep 401 [diseño 2]: LL = -360031.82, convergió = True, 146 evals, 65 s
+rep 401 [diseño 3]: LL = -356656.86, convergió = True, 82 evals, 47 s
+rep 401 lista (241 s)
+[avance] 180/278 réplicas, 19.84 h transcurridas, ~10.80 h restantes (2026-11-23 17:16)
+  Gillingham [completa]: LL = -162440.69, convergió = True, 20 s
+rep 402 [diseño 1]: LL = -376393.74, convergió = True, 172 evals, 96 s
+rep 402 [diseño 2]: LL = -359211.51, convergió = True, 100 evals, 59 s
+rep 402 [diseño 3]: LL = -356013.53, convergió = True, 230 evals, 115 s
+rep 402 lista (282 s)
+  Gillingham [completa]: LL = -162272.64, convergió = False, 19 s
+rep 403 [diseño 1]: LL = -377057.40, convergió = True, 103 evals, 68 s
+rep 403 [diseño 2]: LL = -359593.86, convergió = True, 120 evals, 153 s
+rep 403 [diseño 3]: LL = -356410.45, convergió = True, 8 evals, 170 s
+rep 403 lista (400 s)
+  Gillingham [completa]: LL = -162769.87, convergió = True, 18 s
+rep 404 [diseño 1]: LL = -377313.19, convergió = True, 218 evals, 79 s
+rep 404 [diseño 2]: LL = -359881.18, convergió = True, 171 evals, 92 s
+rep 404 [diseño 3]: LL = -356760.35, convergió = True, 206 evals, 155 s
+rep 404 lista (335 s)
+  Gillingham [completa]: LL = -163600.17, convergió = True, 18 s
+rep 405 [diseño 1]: LL = -377516.02, convergió = True, 174 evals, 94 s
+rep 405 [diseño 2]: LL = -360349.71, convergió = True, 186 evals, 106 s
+rep 405 [diseño 3]: LL = -357004.92, convergió = True, 105 evals, 195 s
+rep 405 lista (404 s)
+  Gillingham [completa]: LL = -162491.04, convergió = True, 22 s
+rep 406 [diseño 1]: LL = -376968.00, convergió = True, 126 evals, 131 s
+rep 406 [diseño 2]: LL = -359682.72, convergió = True, 230 evals, 132 s
+rep 406 [diseño 3]: LL = -356526.47, convergió = True, 98 evals, 103 s
+rep 406 lista (375 s)
+[avance] 185/278 réplicas, 20.34 h transcurridas, ~10.22 h restantes (2026-11-23 17:46)
+rep 407 [diseño 1]: LL = -377404.07, convergió = True, 112 evals, 76 s
+  Gillingham [completa]: LL = -163062.02, convergió = True, 178 s
+rep 407 [diseño 2]: LL = -360061.43, convergió = True, 240 evals, 148 s
+rep 407 [diseño 3]: LL = -356795.09, convergió = True, 235 evals, 131 s
+rep 407 lista (369 s)
+  Gillingham [completa]: LL = -163396.32, convergió = True, 19 s
+rep 408 [diseño 1]: LL = -377871.27, convergió = True, 239 evals, 168 s
+rep 408 [diseño 2]: LL = -360683.46, convergió = True, 285 evals, 182 s
+rep 408 [diseño 3]: LL = -357479.99, convergió = True, 293 evals, 93 s
+rep 408 lista (451 s)
+rep 409 [diseño 1]: LL = -376773.43, convergió = True, 197 evals, 120 s
+  Gillingham [completa]: LL = -162614.87, convergió = True, 139 s
+rep 409 [diseño 2]: LL = -359524.39, convergió = True, 68 evals, 47 s
+rep 409 [diseño 3]: LL = -356237.60, convergió = True, 83 evals, 95 s
+rep 409 lista (274 s)
+  Gillingham [completa]: LL = -162934.54, convergió = True, 19 s
+rep 410 [diseño 1]: LL = -377540.71, convergió = True, 197 evals, 138 s
+rep 410 [diseño 2]: LL = -360338.37, convergió = True, 275 evals, 141 s
+rep 410 [diseño 3]: LL = -357096.52, convergió = True, 326 evals, 170 s
+rep 410 lista (458 s)
+  Gillingham [completa]: LL = -163772.45, convergió = True, 18 s
+rep 411 [diseño 1]: LL = -379133.33, convergió = True, 166 evals, 100 s
+rep 411 [diseño 2]: LL = -361908.24, convergió = True, 330 evals, 148 s
+rep 411 [diseño 3]: LL = -358546.83, convergió = True, 276 evals, 134 s
+rep 411 lista (394 s)
+[avance] 190/278 réplicas, 20.88 h transcurridas, ~9.67 h restantes (2026-11-23 18:19)
+  Gillingham [completa]: LL = -162876.93, convergió = True, 19 s
+rep 412 [diseño 1]: LL = -377491.79, convergió = True, 199 evals, 116 s
+rep 412 [diseño 2]: LL = -360110.64, convergió = True, 179 evals, 108 s
+rep 412 [diseño 3]: LL = -356823.50, convergió = True, 222 evals, 119 s
+rep 412 lista (354 s)
+  Gillingham [completa]: LL = -162504.35, convergió = True, 20 s
+rep 413 [diseño 1]: LL = -376957.14, convergió = True, 197 evals, 132 s
+rep 413 [diseño 2]: LL = -359812.49, convergió = True, 157 evals, 107 s
+rep 413 [diseño 3]: LL = -356546.07, convergió = True, 108 evals, 98 s
+rep 413 lista (345 s)
+  Gillingham [completa]: LL = -163608.50, convergió = True, 18 s
+rep 414 [diseño 1]: LL = -378471.59, convergió = True, 276 evals, 87 s
+rep 414 [diseño 2]: LL = -361147.54, convergió = True, 198 evals, 101 s
+rep 414 [diseño 3]: LL = -357838.48, convergió = True, 222 evals, 131 s
+rep 414 lista (329 s)
+  Gillingham [completa]: LL = -163190.11, convergió = True, 19 s
+rep 415 [diseño 1]: LL = -377064.15, convergió = True, 133 evals, 132 s
+rep 415 [diseño 2]: LL = -359966.54, convergió = True, 187 evals, 149 s
+rep 415 [diseño 3]: LL = -356643.50, convergió = True, 103 evals, 80 s
+rep 415 lista (370 s)
+  Gillingham [completa]: LL = -162874.43, convergió = True, 18 s
+rep 416 [diseño 1]: LL = -376864.72, convergió = True, 127 evals, 152 s
+rep 416 [diseño 2]: LL = -359759.07, convergió = True, 177 evals, 146 s
+rep 416 [diseño 3]: LL = -356567.83, convergió = True, 127 evals, 155 s
+rep 416 lista (463 s)
+[avance] 195/278 réplicas, 21.39 h transcurridas, ~9.11 h restantes (2026-11-23 18:50)
+  Gillingham [completa]: LL = -163377.97, convergió = True, 19 s
+rep 417 [diseño 1]: LL = -377735.31, convergió = True, 161 evals, 75 s
+rep 417 [diseño 2]: LL = -360495.96, convergió = True, 172 evals, 102 s
+rep 417 [diseño 3]: LL = -357270.52, convergió = True, 184 evals, 99 s
+rep 417 lista (286 s)
+  Gillingham [completa]: LL = -162668.50, convergió = True, 19 s
+rep 418 [diseño 1]: LL = -377877.52, convergió = True, 197 evals, 131 s
+rep 418 [diseño 2]: LL = -360466.15, convergió = True, 207 evals, 117 s
+rep 418 [diseño 3]: LL = -357329.21, convergió = True, 234 evals, 121 s
+rep 418 lista (379 s)
+  Gillingham [completa]: LL = -162297.87, convergió = True, 18 s
+rep 419 [diseño 1]: LL = -375881.17, convergió = True, 234 evals, 135 s
+rep 419 [diseño 2]: LL = -358819.47, convergió = True, 179 evals, 131 s
+rep 419 [diseño 3]: LL = -355579.84, convergió = True, 298 evals, 185 s
+rep 419 lista (461 s)
+  Gillingham [completa]: LL = -162910.11, convergió = True, 19 s
+rep 420 [diseño 1]: LL = -377490.90, convergió = True, 329 evals, 125 s
+rep 420 [diseño 2]: LL = -360167.37, convergió = True, 330 evals, 128 s
+rep 420 [diseño 3]: LL = -356976.22, convergió = True, 153 evals, 102 s
+rep 420 lista (363 s)
+  Gillingham [completa]: LL = -163066.78, convergió = True, 17 s
+rep 421 [diseño 1]: LL = -377151.05, convergió = True, 203 evals, 91 s
+rep 421 [diseño 2]: LL = -359869.74, convergió = True, 262 evals, 83 s
+rep 421 [diseño 3]: LL = -356565.70, convergió = True, 205 evals, 153 s
+rep 421 lista (337 s)
+[avance] 200/278 réplicas, 21.90 h transcurridas, ~8.54 h restantes (2026-11-23 19:20)
+rep 422 [diseño 1]: LL = -376817.82, convergió = True, 246 evals, 164 s
+  Gillingham [completa]: LL = -162719.86, convergió = True, 182 s
+rep 422 [diseño 2]: LL = -359319.60, convergió = True, 197 evals, 113 s
+rep 422 [diseño 3]: LL = -356009.20, convergió = True, 265 evals, 124 s
+rep 422 lista (414 s)
+  Gillingham [completa]: LL = -162733.13, convergió = True, 20 s
+rep 423 [diseño 1]: LL = -376653.56, convergió = True, 145 evals, 97 s
+rep 423 [diseño 2]: LL = -359460.12, convergió = True, 178 evals, 120 s
+rep 423 [diseño 3]: LL = -356348.95, convergió = True, 200 evals, 140 s
+rep 423 lista (365 s)
+  Gillingham [completa]: LL = -162844.44, convergió = True, 19 s
+rep 424 [diseño 1]: LL = -376293.40, convergió = True, 241 evals, 124 s
+rep 424 [diseño 2]: LL = -359064.94, convergió = True, 308 evals, 121 s
+rep 424 [diseño 3]: LL = -355996.71, convergió = True, 329 evals, 236 s
+rep 424 lista (489 s)
+rep 425 [diseño 1]: LL = -377078.05, convergió = True, 165 evals, 114 s
+  Gillingham [completa]: LL = -162904.46, convergió = True, 205 s
+rep 425 [diseño 2]: LL = -359957.36, convergió = True, 197 evals, 133 s
+rep 425 [diseño 3]: LL = -356660.49, convergió = True, 200 evals, 99 s
+rep 425 lista (359 s)
+  Gillingham [completa]: LL = -162583.62, convergió = True, 18 s
+rep 426 [diseño 1]: LL = -376946.10, convergió = True, 156 evals, 91 s
+rep 426 [diseño 2]: LL = -359526.07, convergió = True, 155 evals, 117 s
+rep 426 [diseño 3]: LL = -356389.91, convergió = True, 203 evals, 212 s
+rep 426 lista (432 s)
+[avance] 205/278 réplicas, 22.47 h transcurridas, ~8.00 h restantes (2026-11-23 19:54)
+  Gillingham [completa]: LL = -162497.90, convergió = True, 19 s
+rep 427 [diseño 1]: LL = -376421.24, convergió = True, 301 evals, 116 s
+rep 427 [diseño 2]: LL = -359242.10, convergió = True, 8 evals, 188 s
+rep 427 [diseño 3]: LL = -355896.79, convergió = True, 254 evals, 159 s
+rep 427 lista (472 s)
+  Gillingham [completa]: LL = -162956.06, convergió = True, 18 s
+rep 428 [diseño 1]: LL = -377084.03, convergió = True, 125 evals, 111 s
+rep 428 [diseño 2]: LL = -359881.06, convergió = True, 149 evals, 122 s
+rep 428 [diseño 3]: LL = -356704.21, convergió = True, 267 evals, 138 s
+rep 428 lista (380 s)
+  Gillingham [completa]: LL = -162916.31, convergió = True, 19 s
+rep 429 [diseño 1]: LL = -377224.70, convergió = True, 172 evals, 151 s
+rep 429 [diseño 2]: LL = -359998.20, convergió = True, 123 evals, 161 s
+rep 429 [diseño 3]: LL = -356845.54, convergió = True, 124 evals, 137 s
+rep 429 lista (458 s)
+  Gillingham [completa]: LL = -163254.05, convergió = True, 19 s
+rep 430 [diseño 1]: LL = -377648.24, convergió = True, 142 evals, 126 s
+rep 430 [diseño 2]: LL = -360253.10, convergió = True, 126 evals, 63 s
+rep 430 [diseño 3]: LL = -356874.07, convergió = True, 152 evals, 89 s
+rep 430 lista (287 s)
+  Gillingham [completa]: LL = -163006.88, convergió = True, 18 s
+rep 431 [diseño 1]: LL = -377151.92, convergió = True, 117 evals, 127 s
+rep 431 [diseño 2]: LL = -360052.61, convergió = True, 101 evals, 64 s
+rep 431 [diseño 3]: LL = -356823.69, convergió = True, 114 evals, 129 s
+rep 431 lista (329 s)
+[avance] 210/278 réplicas, 23.01 h transcurridas, ~7.45 h restantes (2026-11-23 20:26)
+  Gillingham [completa]: LL = -162717.66, convergió = True, 12 s
+rep 432 [diseño 1]: LL = -377348.94, convergió = True, 335 evals, 194 s
+rep 432 [diseño 2]: LL = -360222.74, convergió = True, 136 evals, 73 s
+rep 432 [diseño 3]: LL = -356905.33, convergió = True, 149 evals, 83 s
+rep 432 lista (359 s)
+  Gillingham [completa]: LL = -162509.58, convergió = True, 19 s
+rep 433 [diseño 1]: LL = -376110.04, convergió = True, 334 evals, 156 s
+rep 433 [diseño 2]: LL = -358882.67, convergió = True, 327 evals, 131 s
+rep 433 [diseño 3]: LL = -355775.19, convergió = True, 224 evals, 103 s
+rep 433 lista (399 s)
+  Gillingham [completa]: LL = -162786.85, convergió = False, 20 s
+rep 434 [diseño 1]: LL = -376236.50, convergió = True, 180 evals, 119 s
+rep 434 [diseño 2]: LL = -359010.07, convergió = True, 139 evals, 105 s
+rep 434 [diseño 3]: LL = -355883.60, convergió = True, 132 evals, 118 s
+rep 434 lista (351 s)
+  Gillingham [completa]: LL = -162741.82, convergió = True, 18 s
+rep 435 [diseño 1]: LL = -376466.89, convergió = True, 112 evals, 107 s
+rep 435 [diseño 2]: LL = -359550.43, convergió = True, 253 evals, 126 s
+rep 435 [diseño 3]: LL = -356367.83, convergió = True, 329 evals, 154 s
+rep 435 lista (398 s)
+  Gillingham [completa]: LL = -163340.38, convergió = True, 19 s
+rep 436 [diseño 1]: LL = -377359.04, convergió = True, 230 evals, 155 s
+rep 436 [diseño 2]: LL = -360098.98, convergió = True, 273 evals, 124 s
+rep 436 [diseño 3]: LL = -356775.59, convergió = True, 235 evals, 160 s
+rep 436 lista (448 s)
+[avance] 215/278 réplicas, 23.55 h transcurridas, ~6.90 h restantes (2026-11-23 20:59)
+  Gillingham [completa]: LL = -163305.32, convergió = True, 18 s
+rep 437 [diseño 1]: LL = -377571.96, convergió = True, 135 evals, 87 s
+rep 437 [diseño 2]: LL = -360336.91, convergió = True, 149 evals, 124 s
+rep 437 [diseño 3]: LL = -357142.28, convergió = True, 108 evals, 117 s
+rep 437 lista (337 s)
+  Gillingham [completa]: LL = -162258.83, convergió = True, 20 s
+rep 438 [diseño 1]: LL = -375866.75, convergió = True, 210 evals, 113 s
+rep 438 [diseño 2]: LL = -358503.89, convergió = True, 211 evals, 131 s
+rep 438 [diseño 3]: LL = -355282.11, convergió = True, 237 evals, 126 s
+rep 438 lista (380 s)
+  Gillingham [completa]: LL = -162816.78, convergió = True, 21 s
+rep 439 [diseño 1]: LL = -376971.06, convergió = True, 249 evals, 163 s
+rep 439 [diseño 2]: LL = -359560.29, convergió = True, 248 evals, 144 s
+rep 439 [diseño 3]: LL = -356319.36, convergió = True, 243 evals, 152 s
+rep 439 lista (468 s)
+  Gillingham [completa]: LL = -162124.07, convergió = True, 19 s
+rep 440 [diseño 1]: LL = -376020.13, convergió = True, 331 evals, 123 s
+rep 440 [diseño 2]: LL = -358752.24, convergió = True, 330 evals, 160 s
+rep 440 [diseño 3]: LL = -355567.96, convergió = True, 115 evals, 182 s
+rep 440 lista (474 s)
+  Gillingham [completa]: LL = -163406.96, convergió = True, 18 s
+rep 441 [diseño 1]: LL = -377659.04, convergió = True, 164 evals, 120 s
+rep 441 [diseño 2]: LL = -360574.69, convergió = True, 159 evals, 146 s
+rep 441 [diseño 3]: LL = -357255.00, convergió = True, 189 evals, 141 s
+rep 441 lista (417 s)
+[avance] 220/278 réplicas, 24.13 h transcurridas, ~6.36 h restantes (2026-11-23 21:34)
+  Gillingham [completa]: LL = -162528.99, convergió = True, 19 s
+rep 442 [diseño 1]: LL = -376523.31, convergió = True, 134 evals, 118 s
+rep 442 [diseño 2]: LL = -359241.20, convergió = True, 145 evals, 84 s
+rep 442 [diseño 3]: LL = -355916.53, convergió = True, 179 evals, 105 s
+rep 442 lista (315 s)
+rep 443 [diseño 1]: LL = -376075.91, convergió = True, 271 evals, 147 s
+  Gillingham [completa]: LL = -162557.69, convergió = True, 274 s
+rep 443 [diseño 2]: LL = -358819.66, convergió = True, 329 evals, 179 s
+rep 443 [diseño 3]: LL = -355740.94, convergió = True, 276 evals, 127 s
+rep 443 lista (465 s)
+  Gillingham [completa]: LL = -162943.76, convergió = False, 94 s
+rep 444 [diseño 1]: LL = -377128.08, convergió = True, 69 evals, 118 s
+rep 444 [diseño 2]: LL = -360042.67, convergió = True, 8 evals, 182 s
+rep 444 [diseño 3]: LL = -356791.36, convergió = True, 245 evals, 117 s
+rep 444 lista (427 s)
+  Gillingham [completa]: LL = -163285.00, convergió = True, 18 s
+rep 445 [diseño 1]: LL = -377719.84, convergió = True, 165 evals, 94 s
+rep 445 [diseño 2]: LL = -360336.55, convergió = True, 184 evals, 120 s
+rep 445 [diseño 3]: LL = -356907.72, convergió = True, 190 evals, 121 s
+rep 445 lista (343 s)
+  Gillingham [completa]: LL = -163926.35, convergió = True, 23 s
+rep 446 [diseño 1]: LL = -378107.17, convergió = True, 120 evals, 172 s
+rep 446 [diseño 2]: LL = -360749.38, convergió = True, 247 evals, 174 s
+rep 446 [diseño 3]: LL = -357416.53, convergió = True, 283 evals, 110 s
+rep 446 lista (465 s)
+[avance] 225/278 réplicas, 24.69 h transcurridas, ~5.82 h restantes (2026-11-23 22:07)
+  Gillingham [completa]: LL = -162610.42, convergió = True, 17 s
+rep 447 [diseño 1]: LL = -377171.42, convergió = True, 281 evals, 145 s
+rep 447 [diseño 2]: LL = -359819.44, convergió = True, 258 evals, 137 s
+rep 447 [diseño 3]: LL = -356506.72, convergió = True, 256 evals, 128 s
+rep 447 lista (420 s)
+  Gillingham [completa]: LL = -163455.20, convergió = True, 19 s
+rep 448 [diseño 1]: LL = -377431.84, convergió = True, 225 evals, 211 s
+rep 448 [diseño 2]: LL = -360243.61, convergió = True, 162 evals, 161 s
+rep 448 [diseño 3]: LL = -356852.76, convergió = True, 215 evals, 109 s
+rep 448 lista (491 s)
+  Gillingham [completa]: LL = -162942.04, convergió = True, 19 s
+rep 449 [diseño 1]: LL = -376991.18, convergió = True, 327 evals, 149 s
+rep 449 [diseño 2]: LL = -359800.34, convergió = True, 270 evals, 127 s
+rep 449 [diseño 3]: LL = -356364.17, convergió = True, 255 evals, 136 s
+rep 449 lista (422 s)
+  Gillingham [completa]: LL = -162415.26, convergió = True, 19 s
+rep 450 [diseño 1]: LL = -376288.63, convergió = True, 307 evals, 122 s
+rep 450 [diseño 2]: LL = -359056.15, convergió = True, 262 evals, 126 s
+rep 450 [diseño 3]: LL = -355643.62, convergió = True, 121 evals, 115 s
+rep 450 lista (372 s)
+rep 451 [diseño 1]: LL = -376858.17, convergió = True, 189 evals, 150 s
+  Gillingham [completa]: LL = -162535.89, convergió = True, 284 s
+rep 451 [diseño 2]: LL = -359439.79, convergió = True, 225 evals, 141 s
+rep 451 [diseño 3]: LL = -356324.91, convergió = True, 118 evals, 137 s
+rep 451 lista (441 s)
+[avance] 230/278 réplicas, 25.28 h transcurridas, ~5.28 h restantes (2026-11-23 22:43)
+  Gillingham [completa]: LL = -162873.56, convergió = True, 117 s
+rep 452 [diseño 1]: LL = -377515.35, convergió = True, 263 evals, 136 s
+rep 452 [diseño 2]: LL = -360219.20, convergió = True, 242 evals, 122 s
+rep 452 [diseño 3]: LL = -356951.14, convergió = True, 242 evals, 119 s
+rep 452 lista (387 s)
+  Gillingham [completa]: LL = -162920.88, convergió = True, 20 s
+rep 453 [diseño 1]: LL = -377837.74, convergió = True, 133 evals, 96 s
+rep 453 [diseño 2]: LL = -360718.58, convergió = True, 192 evals, 122 s
+rep 453 [diseño 3]: LL = -357565.63, convergió = True, 258 evals, 127 s
+rep 453 lista (355 s)
+  Gillingham [completa]: LL = -163285.83, convergió = True, 18 s
+rep 454 [diseño 1]: LL = -377876.83, convergió = True, 243 evals, 140 s
+rep 454 [diseño 2]: LL = -360545.06, convergió = True, 312 evals, 137 s
+rep 454 [diseño 3]: LL = -357247.64, convergió = True, 243 evals, 133 s
+rep 454 lista (418 s)
+  Gillingham [completa]: LL = -162766.01, convergió = True, 84 s
+rep 455 [diseño 1]: LL = -376712.00, convergió = True, 141 evals, 105 s
+rep 455 [diseño 2]: LL = -359377.21, convergió = True, 245 evals, 117 s
+rep 455 [diseño 3]: LL = -356326.33, convergió = True, 282 evals, 138 s
+rep 455 lista (369 s)
+  Gillingham [completa]: LL = -163782.03, convergió = True, 19 s
+rep 456 [diseño 1]: LL = -378901.06, convergió = True, 214 evals, 104 s
+rep 456 [diseño 2]: LL = -361702.10, convergió = True, 153 evals, 68 s
+rep 456 [diseño 3]: LL = -358353.40, convergió = True, 147 evals, 158 s
+rep 456 lista (339 s)
+[avance] 235/278 réplicas, 25.80 h transcurridas, ~4.72 h restantes (2026-11-23 23:14)
+  Gillingham [completa]: LL = -163353.43, convergió = True, 19 s
+rep 457 [diseño 1]: LL = -377555.18, convergió = True, 180 evals, 159 s
+rep 457 [diseño 2]: LL = -360179.07, convergió = True, 179 evals, 120 s
+rep 457 [diseño 3]: LL = -356973.27, convergió = True, 217 evals, 128 s
+rep 457 lista (416 s)
+  Gillingham [completa]: LL = -162350.73, convergió = True, 19 s
+rep 458 [diseño 1]: LL = -376864.90, convergió = True, 90 evals, 117 s
+rep 458 [diseño 2]: LL = -359290.61, convergió = True, 176 evals, 137 s
+rep 458 [diseño 3]: LL = -356205.97, convergió = True, 192 evals, 145 s
+rep 458 lista (408 s)
+  Gillingham [completa]: LL = -163070.81, convergió = True, 15 s
+rep 459 [diseño 1]: LL = -376598.41, convergió = True, 269 evals, 162 s
+rep 459 [diseño 2]: LL = -359371.23, convergió = True, 328 evals, 165 s
+rep 459 [diseño 3]: LL = -356221.79, convergió = True, 287 evals, 152 s
+rep 459 lista (488 s)
+  Gillingham [completa]: LL = -162189.98, convergió = True, 19 s
+rep 460 [diseño 1]: LL = -376268.54, convergió = True, 76 evals, 97 s
+rep 460 [diseño 2]: LL = -358906.89, convergió = True, 130 evals, 92 s
+rep 460 [diseño 3]: LL = -355666.70, convergió = True, 85 evals, 135 s
+rep 460 lista (333 s)
+  Gillingham [completa]: LL = -161887.63, convergió = False, 19 s
+rep 461 [diseño 1]: LL = -376933.94, convergió = True, 218 evals, 151 s
+rep 461 [diseño 2]: LL = -359420.13, convergió = True, 179 evals, 153 s
+rep 461 [diseño 3]: LL = -356408.90, convergió = True, 205 evals, 137 s
+rep 461 lista (450 s)
+[avance] 240/278 réplicas, 26.38 h transcurridas, ~4.18 h restantes (2026-11-23 23:49)
+  Gillingham [completa]: LL = -162555.82, convergió = True, 21 s
+rep 462 [diseño 1]: LL = -376939.60, convergió = True, 327 evals, 156 s
+rep 462 [diseño 2]: LL = -359675.43, convergió = True, 326 evals, 109 s
+rep 462 [diseño 3]: LL = -356263.43, convergió = True, 253 evals, 107 s
+rep 462 lista (381 s)
+  Gillingham [completa]: LL = -162123.78, convergió = True, 19 s
+rep 463 [diseño 1]: LL = -376623.05, convergió = True, 243 evals, 110 s
+rep 463 [diseño 2]: LL = -359368.78, convergió = True, 179 evals, 73 s
+rep 463 [diseño 3]: LL = -356260.19, convergió = True, 256 evals, 153 s
+rep 463 lista (346 s)
+  Gillingham [completa]: LL = -163168.92, convergió = True, 19 s
+rep 464 [diseño 1]: LL = -377969.51, convergió = True, 111 evals, 115 s
+rep 464 [diseño 2]: LL = -360609.28, convergió = True, 173 evals, 205 s
+rep 464 [diseño 3]: LL = -357305.97, convergió = True, 205 evals, 221 s
+rep 464 lista (551 s)
+  Gillingham [completa]: LL = -163345.51, convergió = True, 20 s
+rep 465 [diseño 1]: LL = -377661.79, convergió = True, 155 evals, 112 s
+rep 465 [diseño 2]: LL = -360394.40, convergió = True, 253 evals, 120 s
+rep 465 [diseño 3]: LL = -357074.15, convergió = True, 256 evals, 172 s
+rep 465 lista (412 s)
+  Gillingham [completa]: LL = -162677.39, convergió = True, 13 s
+rep 466 [diseño 1]: LL = -376931.76, convergió = True, 78 evals, 115 s
+rep 466 [diseño 2]: LL = -359550.49, convergió = True, 103 evals, 102 s
+rep 466 [diseño 3]: LL = -356443.11, convergió = True, 71 evals, 88 s
+rep 466 lista (314 s)
+[avance] 245/278 réplicas, 26.94 h transcurridas, ~3.63 h restantes (2026-11-24 00:22)
+  Gillingham [completa]: LL = -163297.12, convergió = True, 20 s
+rep 467 [diseño 1]: LL = -378115.65, convergió = True, 168 evals, 132 s
+rep 467 [diseño 2]: LL = -360911.66, convergió = True, 73 evals, 106 s
+rep 467 [diseño 3]: LL = -357618.28, convergió = True, 214 evals, 132 s
+rep 467 lista (381 s)
+  Gillingham [completa]: LL = -163458.73, convergió = True, 19 s
+rep 468 [diseño 1]: LL = -378051.35, convergió = True, 146 evals, 107 s
+rep 468 [diseño 2]: LL = -360883.76, convergió = True, 133 evals, 88 s
+rep 468 [diseño 3]: LL = -357672.36, convergió = True, 218 evals, 127 s
+rep 468 lista (331 s)
+  Gillingham [completa]: LL = -163198.98, convergió = True, 19 s
+rep 469 [diseño 1]: LL = -377535.82, convergió = True, 183 evals, 142 s
+rep 469 [diseño 2]: LL = -360399.28, convergió = True, 219 evals, 116 s
+rep 469 [diseño 3]: LL = -357131.23, convergió = True, 233 evals, 109 s
+rep 469 lista (376 s)
+  Gillingham [completa]: LL = -163269.56, convergió = True, 19 s
+rep 470 [diseño 1]: LL = -377890.75, convergió = True, 187 evals, 106 s
+rep 470 [diseño 2]: LL = -360513.52, convergió = True, 209 evals, 124 s
+rep 470 [diseño 3]: LL = -357292.79, convergió = True, 224 evals, 120 s
+rep 470 lista (358 s)
+  Gillingham [completa]: LL = -162855.91, convergió = True, 18 s
+rep 471 [diseño 1]: LL = -377169.36, convergió = True, 119 evals, 119 s
+rep 471 [diseño 2]: LL = -360090.41, convergió = True, 122 evals, 125 s
+rep 471 [diseño 3]: LL = -356976.46, convergió = True, 122 evals, 98 s
+rep 471 lista (351 s)
+[avance] 250/278 réplicas, 27.44 h transcurridas, ~3.07 h restantes (2026-11-24 00:52)
+  Gillingham [completa]: LL = -163634.14, convergió = True, 18 s
+rep 472 [diseño 1]: LL = -377917.23, convergió = True, 252 evals, 153 s
+rep 472 [diseño 2]: LL = -360798.10, convergió = True, 264 evals, 136 s
+rep 472 [diseño 3]: LL = -357554.16, convergió = True, 181 evals, 122 s
+rep 472 lista (420 s)
+  Gillingham [completa]: LL = -162713.03, convergió = True, 19 s
+rep 473 [diseño 1]: LL = -377343.18, convergió = True, 236 evals, 66 s
+rep 473 [diseño 2]: LL = -360082.31, convergió = True, 192 evals, 93 s
+rep 473 [diseño 3]: LL = -356894.56, convergió = True, 242 evals, 112 s
+rep 473 lista (280 s)
+  Gillingham [completa]: LL = -163048.66, convergió = True, 18 s
+rep 474 [diseño 1]: LL = -376689.87, convergió = True, 182 evals, 127 s
+rep 474 [diseño 2]: LL = -359570.63, convergió = True, 146 evals, 133 s
+rep 474 [diseño 3]: LL = -356313.30, convergió = True, 80 evals, 104 s
+rep 474 lista (374 s)
+  Gillingham [completa]: LL = -163006.99, convergió = True, 19 s
+rep 475 [diseño 1]: LL = -376809.15, convergió = True, 252 evals, 126 s
+rep 475 [diseño 2]: LL = -359549.69, convergió = True, 175 evals, 116 s
+rep 475 [diseño 3]: LL = -356437.78, convergió = True, 196 evals, 110 s
+rep 475 lista (362 s)
+  Gillingham [completa]: LL = -162575.35, convergió = True, 20 s
+rep 476 [diseño 1]: LL = -376658.36, convergió = True, 309 evals, 149 s
+rep 476 [diseño 2]: LL = -359458.55, convergió = True, 136 evals, 103 s
+rep 476 [diseño 3]: LL = -356165.46, convergió = True, 296 evals, 125 s
+rep 476 lista (387 s)
+[avance] 255/278 réplicas, 27.95 h transcurridas, ~2.52 h restantes (2026-11-24 01:23)
+  Gillingham [completa]: LL = -162770.38, convergió = True, 18 s
+rep 477 [diseño 1]: LL = -377531.34, convergió = True, 165 evals, 130 s
+rep 477 [diseño 2]: LL = -360257.24, convergió = True, 243 evals, 147 s
+rep 477 [diseño 3]: LL = -357089.87, convergió = True, 275 evals, 225 s
+rep 477 lista (512 s)
+  Gillingham [completa]: LL = -162883.80, convergió = True, 19 s
+rep 478 [diseño 1]: LL = -376709.05, convergió = True, 138 evals, 121 s
+rep 478 [diseño 2]: LL = -359473.77, convergió = True, 8 evals, 126 s
+rep 478 [diseño 3]: LL = -356233.89, convergió = True, 171 evals, 122 s
+rep 478 lista (378 s)
+  Gillingham [completa]: LL = -163474.68, convergió = True, 19 s
+rep 479 [diseño 1]: LL = -377964.87, convergió = True, 123 evals, 103 s
+rep 479 [diseño 2]: LL = -360839.53, convergió = True, 202 evals, 132 s
+rep 479 [diseño 3]: LL = -357568.41, convergió = True, 203 evals, 166 s
+rep 479 lista (411 s)
+  Gillingham [completa]: LL = -162266.85, convergió = True, 18 s
+rep 480 [diseño 1]: LL = -376056.57, convergió = True, 205 evals, 143 s
+rep 480 [diseño 2]: LL = -358786.86, convergió = True, 195 evals, 122 s
+rep 480 [diseño 3]: LL = -355565.59, convergió = True, 329 evals, 129 s
+rep 480 lista (405 s)
+  Gillingham [completa]: LL = -163149.07, convergió = True, 17 s
+rep 481 [diseño 1]: LL = -377230.56, convergió = True, 139 evals, 123 s
+rep 481 [diseño 2]: LL = -359937.50, convergió = True, 226 evals, 153 s
+rep 481 [diseño 3]: LL = -356622.78, convergió = True, 267 evals, 135 s
+rep 481 lista (419 s)
+[avance] 260/278 réplicas, 28.54 h transcurridas, ~1.98 h restantes (2026-11-24 01:58)
+  Gillingham [completa]: LL = -162953.58, convergió = True, 20 s
+rep 482 [diseño 1]: LL = -377717.40, convergió = True, 271 evals, 119 s
+rep 482 [diseño 2]: LL = -360508.93, convergió = True, 322 evals, 129 s
+rep 482 [diseño 3]: LL = -357410.38, convergió = True, 319 evals, 173 s
+rep 482 lista (429 s)
+  Gillingham [completa]: LL = -163467.64, convergió = True, 19 s
+rep 483 [diseño 1]: LL = -377274.03, convergió = True, 244 evals, 139 s
+rep 483 [diseño 2]: LL = -360323.19, convergió = True, 202 evals, 138 s
+rep 483 [diseño 3]: LL = -356959.08, convergió = True, 267 evals, 140 s
+rep 483 lista (426 s)
+  Gillingham [completa]: LL = -162993.40, convergió = True, 19 s
+rep 484 [diseño 1]: LL = -377498.11, convergió = True, 224 evals, 125 s
+rep 484 [diseño 2]: LL = -359989.40, convergió = True, 118 evals, 117 s
+rep 484 [diseño 3]: LL = -356724.40, convergió = True, 235 evals, 97 s
+rep 484 lista (347 s)
+  Gillingham [completa]: LL = -163634.33, convergió = True, 18 s
+rep 485 [diseño 1]: LL = -377324.46, convergió = True, 183 evals, 134 s
+rep 485 [diseño 2]: LL = -360304.12, convergió = True, 9 evals, 144 s
+rep 485 [diseño 3]: LL = -357126.67, convergió = True, 228 evals, 110 s
+rep 485 lista (396 s)
+  Gillingham [completa]: LL = -163546.02, convergió = True, 18 s
+rep 486 [diseño 1]: LL = -377507.13, convergió = True, 264 evals, 145 s
+rep 486 [diseño 2]: LL = -360329.24, convergió = True, 298 evals, 153 s
+rep 486 [diseño 3]: LL = -357198.48, convergió = True, 285 evals, 152 s
+rep 486 lista (459 s)
+[avance] 265/278 réplicas, 29.11 h transcurridas, ~1.43 h restantes (2026-11-24 02:32)
+  Gillingham [completa]: LL = -162181.68, convergió = True, 19 s
+rep 487 [diseño 1]: LL = -376514.25, convergió = True, 239 evals, 116 s
+rep 487 [diseño 2]: LL = -359146.38, convergió = True, 276 evals, 143 s
+rep 487 [diseño 3]: LL = -355900.65, convergió = True, 259 evals, 121 s
+rep 487 lista (390 s)
+  Gillingham [completa]: LL = -162930.79, convergió = True, 18 s
+rep 488 [diseño 1]: LL = -378140.85, convergió = True, 170 evals, 140 s
+rep 488 [diseño 2]: LL = -360876.87, convergió = True, 329 evals, 163 s
+rep 488 [diseño 3]: LL = -357567.84, convergió = True, 247 evals, 133 s
+rep 488 lista (445 s)
+  Gillingham [completa]: LL = -162695.63, convergió = True, 19 s
+rep 489 [diseño 1]: LL = -376975.97, convergió = True, 111 evals, 133 s
+rep 489 [diseño 2]: LL = -359764.78, convergió = True, 142 evals, 66 s
+rep 489 [diseño 3]: LL = -356479.29, convergió = True, 126 evals, 85 s
+rep 489 lista (293 s)
+  Gillingham [completa]: LL = -162727.84, convergió = True, 14 s
+rep 490 [diseño 1]: LL = -377278.21, convergió = True, 112 evals, 67 s
+rep 490 [diseño 2]: LL = -359911.64, convergió = True, 131 evals, 112 s
+rep 490 [diseño 3]: LL = -356620.18, convergió = True, 146 evals, 112 s
+rep 490 lista (300 s)
+  Gillingham [completa]: LL = -163539.67, convergió = True, 15 s
+rep 491 [diseño 1]: LL = -378661.36, convergió = True, 152 evals, 103 s
+rep 491 [diseño 2]: LL = -361419.41, convergió = True, 238 evals, 79 s
+rep 491 [diseño 3]: LL = -358106.87, convergió = True, 180 evals, 109 s
+rep 491 lista (300 s)
+[avance] 270/278 réplicas, 29.59 h transcurridas, ~0.88 h restantes (2026-11-24 03:01)
+  Gillingham [completa]: LL = -162923.61, convergió = True, 19 s
+rep 492 [diseño 1]: LL = -377130.74, convergió = True, 154 evals, 122 s
+rep 492 [diseño 2]: LL = -359983.17, convergió = True, 154 evals, 109 s
+rep 492 [diseño 3]: LL = -356667.34, convergió = True, 181 evals, 131 s
+rep 492 lista (371 s)
+  Gillingham [completa]: LL = -162410.36, convergió = True, 19 s
+rep 493 [diseño 1]: LL = -377955.52, convergió = True, 161 evals, 97 s
+rep 493 [diseño 2]: LL = -360371.58, convergió = True, 188 evals, 136 s
+rep 493 [diseño 3]: LL = -357232.37, convergió = True, 228 evals, 121 s
+rep 493 lista (363 s)
+  Gillingham [completa]: LL = -163280.76, convergió = False, 20 s
+rep 494 [diseño 1]: LL = -377985.53, convergió = True, 271 evals, 131 s
+rep 494 [diseño 2]: LL = -360824.00, convergió = True, 305 evals, 133 s
+rep 494 [diseño 3]: LL = -357546.63, convergió = True, 282 evals, 145 s
+rep 494 lista (431 s)
+  Gillingham [completa]: LL = -162232.05, convergió = True, 19 s
+rep 495 [diseño 1]: LL = -376017.20, convergió = True, 250 evals, 160 s
+rep 495 [diseño 2]: LL = -358564.27, convergió = True, 243 evals, 153 s
+rep 495 [diseño 3]: LL = -355369.78, convergió = True, 217 evals, 144 s
+rep 495 lista (465 s)
+  Gillingham [completa]: LL = -162620.43, convergió = True, 19 s
+rep 496 [diseño 1]: LL = -376397.18, convergió = True, 333 evals, 138 s
+rep 496 [diseño 2]: LL = -359292.09, convergió = True, 251 evals, 181 s
+rep 496 [diseño 3]: LL = -356098.36, convergió = True, 316 evals, 147 s
+rep 496 lista (476 s)
+[avance] 275/278 réplicas, 30.17 h transcurridas, ~0.33 h restantes (2026-11-24 03:36)
+  Gillingham [completa]: LL = -163172.63, convergió = True, 20 s
+rep 497 [diseño 1]: LL = -377395.79, convergió = True, 7 evals, 152 s
+rep 497 [diseño 2]: LL = -360123.40, convergió = True, 7 evals, 172 s
+rep 497 [diseño 3]: LL = -356922.39, convergió = True, 102 evals, 118 s
+rep 497 lista (451 s)
+  Gillingham [completa]: LL = -163752.14, convergió = True, 18 s
+rep 498 [diseño 1]: LL = -378433.07, convergió = True, 112 evals, 112 s
+rep 498 [diseño 2]: LL = -361093.45, convergió = True, 289 evals, 168 s
+rep 498 [diseño 3]: LL = -357818.41, convergió = True, 212 evals, 114 s
+rep 498 lista (403 s)
+  Gillingham [completa]: LL = -163655.46, convergió = True, 19 s
+rep 499 [diseño 1]: LL = -378335.29, convergió = True, 184 evals, 154 s
+rep 499 [diseño 2]: LL = -360888.99, convergió = True, 180 evals, 74 s
+rep 499 [diseño 3]: LL = -357605.22, convergió = True, 8 evals, 171 s
+rep 499 lista (408 s)
+[avance] 278/278 réplicas, 30.52 h transcurridas, ~0.00 h restantes (2026-11-24 03:57)
+listo: /home/colaboradorx/Documents/Unobservable-Repair/claude/niu/final/output/modelo_tesis/montecarlo/base
