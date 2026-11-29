@@ -366,7 +366,7 @@ lisas.\footnote{Lo ``observado'' quiere decir lo que vería el econometrista con
 \paragraph{Cálculo.} El script carga $z_m$ de cada régimen, lo parte en $(EV_1,EV_2,P)$ y llama
 \texttt{equilibrio.equilibrium\_objects}, que para cada tipo da las CCPs (incluida
 $\Pi_\tau(r{=}1\mid h)$), la distribución estacionaria $q_\tau$ y la matriz de transición del desgaste
-$F[r,j,w,w']$. Esta última es la masa de $N\big(w+\delta_j-\kappa r,\ \sigma_\eta^2\big)$ en cada celda del
+$F[r,j,w,w']$. Esta última es la masa de $N\big(w+\gamma_j-\kappa r,\ \sigma_\eta^2\big)$ en cada celda del
 grid de $w'$ (\texttt{bellman.w\_transition}); dividida entre el paso del grid ($\Delta=0.075$) es la densidad
 $f(w'\mid x,r)$.
 
@@ -387,7 +387,7 @@ cambian de coche y $M_\tau=\sum_{x'} q_\tau(x')\Pr_\tau(\text{trade}\mid x')$ la
 \end{itemize}
 Las probabilidades que resultan son $\Pi(r{=}1\mid x)=\PiBarata$ (barata), \PiBase{} (base) y
 \PiCara{} (cara). El efecto de reparar no depende del régimen: las densidades $f(w'\mid x,r)$ son las mismas en los tres
-(medias $w+\delta_j=0.075$ sin reparar y $w+\delta_j-\kappa=-0.175$ reparando); solo cambian los pesos.
+(medias $w+\gamma_j=0.075$ sin reparar y $w+\gamma_j-\kappa=-0.175$ reparando); solo cambian los pesos.
 
 \nota{Condicionar en que el coche sobrevive no cambia nada aquí: en la especificación vigente la
 probabilidad de avería $s(j,a,w)$ depende del $w$ de hoy y no de $r$, así que los coches que se
@@ -396,7 +396,7 @@ averían salen igual de los que reparan y de los que no.}
 \paragraph{Lectura.} Es el argumento de identificación de Hu \& Xin en una imagen: el econometrista ve
 la figura~\ref{fig:mezcla}, en la que al abaratar la reparación la masa se corre a la izquierda. Como el
 precio de reparar mueve los pesos pero no las dos densidades de la figura~\ref{fig:componentes}, con dos
-o más regímenes se pueden separar los componentes y recuperar $\kappa$, $\delta_j$, $\sigma_\eta$ y la
+o más regímenes se pueden separar los componentes y recuperar $\kappa$, $\gamma_j$, $\sigma_\eta$ y la
 probabilidad de reparar.
 
 %======================================================================

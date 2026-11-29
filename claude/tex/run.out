@@ -1,0 +1,333 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./tesis_correcciones.tex
+LaTeX2e <2026-06-01>
+L3 programming layer <2026-08-10>
+(c:/texlive/2026/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(c:/texlive/2026/texmf-dist/tex/latex/base/size10.clo))
+(c:/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty)
+(c:/texlive/2026/texmf-dist/tex/generic/babel/babel.sty
+(c:/texlive/2026/texmf-dist/tex/generic/babel/txtbabel.def)
+(c:/texlive/2026/texmf-dist/tex/generic/babel/locale/es/babel-spanish.tex)
+(c:/texlive/2026/texmf-dist/tex/generic/babel-spanish/spanish.ldf))
+(c:/texlive/2026/texmf-dist/tex/latex/adjustbox/adjustbox.sty
+(c:/texlive/2026/texmf-dist/tex/latex/xkeyval/xkeyval.sty
+(c:/texlive/2026/texmf-dist/tex/generic/xkeyval/xkeyval.tex
+(c:/texlive/2026/texmf-dist/tex/generic/xkeyval/xkvutils.tex
+(c:/texlive/2026/texmf-dist/tex/generic/xkeyval/keyval.tex))))
+(c:/texlive/2026/texmf-dist/tex/latex/adjustbox/adjcalc.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/adjustbox/trimclip.sty
+(c:/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+(c:/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+(c:/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)
+(c:/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def)))
+(c:/texlive/2026/texmf-dist/tex/latex/collectbox/collectbox.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/adjustbox/tc-pdftex.def))
+(c:/texlive/2026/texmf-dist/tex/latex/ifoddpage/ifoddpage.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/varwidth/varwidth.sty)
+==> First Aid for varwidth.sty applied!
+) (c:/texlive/2026/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/float/float.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(c:/texlive/2026/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(c:/texlive/2026/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(c:/texlive/2026/texmf-dist/tex/latex/amsmath/amstext.sty
+(c:/texlive/2026/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(c:/texlive/2026/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(c:/texlive/2026/texmf-dist/tex/latex/amscls/amsthm.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/xcolor/xcolor.sty
+(c:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(c:/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(c:/texlive/2026/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty
+(c:/texlive/2026/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty
+(c:/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/pgf.revision.tex)))
+(c:/texlive/2026/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty
+(c:/texlive/2026/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfiltered.co
+de.tex)) (c:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.def
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-pdf.def))
+)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.tex
+)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.tex
+)) (c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.tex
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.tex)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code.tex)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.basic.code.te
+x)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.trigonometric
+.code.tex)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.random.code.t
+ex)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.comparison.co
+de.tex)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.base.code.tex
+)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.round.code.te
+x)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.misc.code.tex
+)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.integerarithm
+etics.code.tex)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex))
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfint.code.tex)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.code.tex)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathconstruct.cod
+e.tex)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusage.code.te
+x)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.code.tex)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphicstate.code
+.tex)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransformations.c
+ode.tex)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.code.tex)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreobjects.code.tex)
+
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathprocessing.co
+de.tex)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.code.tex)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.code.tex)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.code.tex)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal.code.tex
+) (c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.code.tex
+)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransparency.code
+.tex)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepatterns.code.tex
+) (c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorerdf.code.tex)))
+ (c:/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.code.tex)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code.tex)
+(c:/texlive/2026/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-0-65.st
+y)
+(c:/texlive/2026/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-1-18.st
+y)) (c:/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgffor.sty
+(c:/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfkeys.sty
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex))
+(c:/texlive/2026/texmf-dist/tex/latex/pgf/math/pgfmath.sty
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex))
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex))
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.code.tex
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothandlers.co
+de.tex)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.code.tex)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzli
+brarytopaths.code.tex)))
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzli
+brarytrees.code.tex)
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzli
+braryshapes.geometric.code.tex
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/libraries/shapes/pgflibraryshapes.g
+eometric.code.tex))
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryarrows.meta.cod
+e.tex)
+(c:/texlive/2026/texmf-dist/tex/latex/pgf-blur/tikzlibraryshadows.blur.code.tex
+ v1.02, 2012/12/09
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzli
+braryshadows.code.tex
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzli
+braryfadings.code.tex
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryfadings.code.te
+x)))
+(c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzli
+brarycalc.code.tex))
+(c:/texlive/2026/texmf-dist/tex/latex/csquotes/csquotes.sty
+(c:/texlive/2026/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/csquotes/csquotes.def)
+(c:/texlive/2026/texmf-dist/tex/latex/csquotes/csquotes.cfg))
+(c:/texlive/2026/texmf-dist/tex/latex/biblatex/biblatex.sty
+(c:/texlive/2026/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(c:/texlive/2026/texmf-dist/tex/generic/infwarerr/infwarerr.sty)
+(c:/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty)
+(c:/texlive/2026/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty))
+(c:/texlive/2026/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+(c:/texlive/2026/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty))
+(c:/texlive/2026/texmf-dist/tex/latex/logreq/logreq.sty
+(c:/texlive/2026/texmf-dist/tex/latex/logreq/logreq.def))
+(c:/texlive/2026/texmf-dist/tex/latex/base/ifthen.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/url/url.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/biblatex/blx-dm.def)
+(c:/texlive/2026/texmf-dist/tex/latex/biblatex/blx-compat.def)
+(c:/texlive/2026/texmf-dist/tex/latex/biblatex/biblatex.def)
+(c:/texlive/2026/texmf-dist/tex/latex/biblatex/bbx/authoryear-comp.bbx
+(c:/texlive/2026/texmf-dist/tex/latex/biblatex/bbx/authoryear.bbx
+(c:/texlive/2026/texmf-dist/tex/latex/biblatex/bbx/standard.bbx)))
+(c:/texlive/2026/texmf-dist/tex/latex/biblatex/cbx/authoryear-comp.cbx)
+(c:/texlive/2026/texmf-dist/tex/latex/biblatex/biblatex.cfg)
+(c:/texlive/2026/texmf-dist/tex/latex/l3kernel/expl3.sty
+(c:/texlive/2026/texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def))
+(c:/texlive/2026/texmf-dist/tex/latex/biblatex/blx-case-expl3.sty
+(c:/texlive/2026/texmf-dist/tex/latex/l3packages/xparse/xparse.sty)))
+(../../docs/tex/tablas/cifras.tex) (./tesis_correcciones.aux)
+(c:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (c:/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(c:/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(c:/texlive/2026/texmf-dist/tex/latex/biblatex/lbx/spanish.lbx)
+(./tesis_correcciones.bbl)
+(c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd)
+Overfull \hbox (17.47421pt too wide) in paragraph at lines 67--69
+\T1/cmr/bx/n/9 Palabras cla-ve: \T1/cmr/m/n/9 Re-pa-ra-ción, Elec-ción Dis-cre-
+ta, Iden-ti-fi-ca-ción, No-observables 
+[1{c:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{c:/texlive/202
+6/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc}] [2] [3] [4] [5]
+[6] [7] [8] [9] [10]
+Overfull \hbox (24.09673pt too wide) in paragraph at lines 204--230
+ [][] 
+[11] [12] [13] [14] [15] [16]
+Overfull \hbox (38.89807pt too wide) detected at line 387
+[][][]
+[17] [18]
+Overfull \hbox (7.3444pt too wide) in paragraph at lines 449--449
+[][]\T1/cmr/bx/n/12 CORRECCIÓN: Re-la-ción con el mo-de-lo de Gi-llingham
+[19]
+Overfull \hbox (81.96558pt too wide) in paragraph at lines 475--491
+ [][] 
+[20] [21] [22] [23] [24] [25] [26] [27] [28]
+(../../docs/tex/tablas/tab_comunes.tex) [29] [30]
+(../../docs/tex/tablas/tab_propios.tex) [31 <../../docs/tex/figuras/fig3a_dispe
+rsion_comunes.pdf>] [32] [33 <../../docs/tex/figuras/fig3b_dispersion_propios.p
+df>] [34 <../../docs/tex/figuras/fig4_precios.pdf> <../../docs/tex/figuras/fig5
+_poblacion.pdf>] [35 <../../docs/tex/figuras/fig6_reparar_edad.pdf> <../../docs
+/tex/figuras/fig7a_mezcla_observada.pdf>] [36 <../../docs/tex/figuras/fig7b_com
+ponentes.pdf>]
+Overfull \hbox (127.79132pt too wide) detected at line 830
+[][]
+[37]
+Overfull \hbox (21.76936pt too wide) detected at line 836
+\OT1/cmr/m/n/10 ^^E(\OML/cmm/m/it/10 i; b; y; D; r \OMS/cmsy/m/n/10 j \OML/cmm/
+m/it/10 j; a; w\OT1/cmr/m/n/10 ) = ^^E(\OML/cmm/m/it/10 T \OMS/cmsy/m/n/10 j \O
+ML/cmm/m/it/10 j; a; w\OT1/cmr/m/n/10 ) \OMS/cmsy/m/n/10 ^^A \OT1/cmr/m/n/10 ^^
+E(\OML/cmm/m/it/10 i; b \OMS/cmsy/m/n/10 j \OML/cmm/m/it/10 T\OT1/cmr/m/n/10 ) 
+\OMS/cmsy/m/n/10 ^^A \OT1/cmr/m/n/10 ^^E(\OML/cmm/m/it/10 y \OMS/cmsy/m/n/10 j 
+\OML/cmm/m/it/10 i; b\OT1/cmr/m/n/10 ) \OMS/cmsy/m/n/10 ^^A \OT1/cmr/m/n/10 ^^E
+(\OML/cmm/m/it/10 D \OMS/cmsy/m/n/10 j \OML/cmm/m/it/10 j; a; w\OT1/cmr/m/n/10 
+) \OMS/cmsy/m/n/10 ^^A \OT1/cmr/m/n/10 ^^E(\OML/cmm/m/it/10 r \OMS/cmsy/m/n/10 
+j \OML/cmm/m/it/10 i; b; y\OT1/cmr/m/n/10 )
+
+Overfull \hbox (65.14569pt too wide) detected at line 838
+\OT1/cmr/m/n/10 ^^E(\OML/cmm/m/it/10 i; b \OMS/cmsy/m/n/10 j \OML/cmm/m/it/10 T
+\OT1/cmr/m/n/10 ) = []
+
+Overfull \hbox (158.52286pt too wide) detected at line 840
+\OT1/cmr/m/n/10 ^^E(\OML/cmm/m/it/10 y \OMS/cmsy/m/n/10 j \OML/cmm/m/it/10 i; b
+\OT1/cmr/m/n/10 ) = []\OML/cmm/m/it/10 ;  \OT1/cmr/m/n/10 ^^E(\OML/cmm/m/it/10 
+D \OT1/cmr/m/n/10 = 1 \OMS/cmsy/m/n/10 j \OML/cmm/m/it/10 j; a; w\OT1/cmr/m/n/1
+0 ) = []
+
+Overfull \hbox (49.76007pt too wide) detected at line 850
+\OML/cmm/m/it/10 P \OT1/cmr/m/n/10 = (\OML/cmm/m/it/10 P[]; [] ; P[]\OT1/cmr/m/
+n/10 ) \OMS/cmsy/m/n/10 2 \U/msb/m/n/10 R[]\OML/cmm/m/it/10 ;  P[] \OT1/cmr/m/n
+/10 = (\OML/cmm/m/it/10 P[]; [] ; P[]; [] ; P[]; [] ; P[]\OT1/cmr/m/n/10 )
+
+Overfull \hbox (102.25148pt too wide) detected at line 852
+\OML/cmm/m/it/10 q \OT1/cmr/m/n/10 = (\OML/cmm/m/it/10 q[]; [] ; q[]; q[]\OT1/c
+mr/m/n/10 )\OML/cmm/m/it/10 ;  q[] \OT1/cmr/m/n/10 = (\OML/cmm/m/it/10 q[]; [] 
+; q[];  q[]\OT1/cmr/m/n/10 ) \OMS/cmsy/m/n/10 2 \U/msb/m/n/10 R[]\OML/cmm/m/it/
+10 ;  q \OMS/cmsy/m/n/10 2 \U/msb/m/n/10 R[]\OML/cmm/m/it/10 ;  n \OT1/cmr/m/n/
+10 = \OML/cmm/m/it/10 J\OT1/cmr/m/n/10 ([] \OMS/cmsy/m/n/10 ^^@ \OT1/cmr/m/n/10
+ 1)\OML/cmm/m/it/10 W \OT1/cmr/m/n/10 + \OML/cmm/m/it/10 J \OT1/cmr/m/n/10 + 1\
+OML/cmm/m/it/10 :
+
+Overfull \hbox (268.47418pt too wide) detected at line 855
+\OML/cmm/m/it/10 D[]\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 P; q\OT1/cmr/m/n/10 ) = ^
+^E(\OML/cmm/m/it/10 j; a; w \OMS/cmsy/m/n/10 j ;\OML/cmm/m/it/10 ; P\OT1/cmr/m/
+n/10 )\OML/cmm/m/it/10 q[] \OT1/cmr/m/n/10 + [] [] [] [] ^^E(\OML/cmm/m/it/10 j
+; a; w \OMS/cmsy/m/n/10 j \OML/cmm/m/it/10 i; d; y; P\OT1/cmr/m/n/10 )\OML/cmm/
+m/it/10 q[][];  S[]\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 P; q\OT1/cmr/m/n/10 ) = (1
+ \OMS/cmsy/m/n/10 ^^@ \OT1/cmr/m/n/10 ^^E(\OML/cmm/m/it/10 K \OMS/cmsy/m/n/10 j
+ \OML/cmm/m/it/10 j; a; w; P\OT1/cmr/m/n/10 ))(1 \OMS/cmsy/m/n/10 ^^@ \OT1/cmr/
+m/n/10 ^^E(\OML/cmm/m/it/10 D \OT1/cmr/m/n/10 = 1 \OMS/cmsy/m/n/10 j \OML/cmm/m
+/it/10 j; a; w; P\OT1/cmr/m/n/10 ))\OML/cmm/m/it/10 q[]:
+[38]
+Overfull \hbox (244.5557pt too wide) detected at line 874
+\OT1/cmr/m/n/10 
+(\OML/cmm/m/it/10 P; R\OT1/cmr/m/n/10 ) = [] \OML/cmm/m/it/10 ;  \OT1/cmr/m/n/1
+0 ^^A[] = []
+
+Overfull \hbox (247.85216pt too wide) detected at line 888
+\OML/cmm/m/it/10 Q[] \OT1/cmr/m/n/10 = [] \OML/cmm/m/it/10 ;  [] \OT1/cmr/m/n/1
+0 = [][]1 \OMS/cmsy/m/n/10 ^^@ \OML/cmm/m/it/10 s\OT1/cmr/m/n/10 (\OML/cmm/m/it
+/10 j; a; w[]\OT1/cmr/m/n/10 )\OML/cmm/m/it/10 ; [] ; \OT1/cmr/m/n/10 1 \OMS/cm
+sy/m/n/10 ^^@ \OML/cmm/m/it/10 s\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 j; a; w[]\OT1
+/cmr/m/n/10 )[]\OML/cmm/m/it/10 ;  \OT1/cmr/bx/n/10 s[] \OT1/cmr/m/n/10 = []\OM
+L/cmm/m/it/10 s\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 j; a; w[]\OT1/cmr/m/n/10 )[][]
+
+[39]
+Overfull \hbox (71.98128pt too wide) detected at line 920
+\OML/cmm/m/it/10 l[] \OT1/cmr/m/n/10 = []
+[40]
+Overfull \hbox (4.50674pt too wide) in paragraph at lines 923--923
+\T1/cmr/m/n/10 Mar-ket Me-cha-nism^^T. En: \T1/cmr/m/it/10 Quar-terly Jour-nal 
+of Eco-no-mics \T1/cmr/m/n/10 84.3, págs. 488[]500. 
+
+Overfull \hbox (5.87196pt too wide) in paragraph at lines 923--923
+[][]\T1/cmr/m/n/10 Blackwell, D. (1965). ^^S  Dis-coun-ted Dy-na-mic Pro-gram-m
+ing^^T. En: \T1/cmr/m/it/10 An-nals of Mathe-
+[41]
+Overfull \hbox (10.23868pt too wide) in paragraph at lines 923--923
+\T1/cmr/m/n/10 New Du-ra-ble Goods^^T. En: \T1/cmr/m/it/10 Jour-nal of Po-li-ti
+-cal Eco-nomy \T1/cmr/m/n/10 120.6, págs. 1173[]1219. 
+[42]
+Overfull \hbox (20.60088pt too wide) in paragraph at lines 923--923
+\T1/cmr/m/it/10 sis of Dis-cre-te Da-ta\T1/cmr/m/n/10 . Ed. por C. Mans-ki y D.
+ Mc-Fad-den. MIT Press, págs. 198[]272. 
+
+Overfull \hbox (0.77373pt too wide) in paragraph at lines 923--923
+\T1/cmr/m/n/10 Costs^^T. En: \T1/cmr/m/it/10 Ame-ri-can Eco-no-mic Jour-nal: Mi
+-cro-eco-no-mics \T1/cmr/m/n/10 2.1, págs. 230[]255. 
+[43] [44] (./tesis_correcciones.aux) )
+(see the transcript file for additional information)<c:/texlive/2026/texmf-dist
+/fonts/type1/public/amsfonts/cm/cmbx10.pfb><c:/texlive/2026/texmf-dist/fonts/ty
+pe1/public/amsfonts/cm/cmex10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/publi
+c/amsfonts/cmextra/cmex8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/ams
+fonts/cm/cmmi10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/
+cmmi5.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb>
+<c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb><c:/texliv
+e/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb><c:/texlive/2026/tex
+mf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb><c:/texlive/2026/texmf-dist/fo
+nts/type1/public/amsfonts/cm/cmr10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/
+public/amsfonts/cm/cmr5.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsf
+onts/cm/cmr6.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr
+7.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb><c:/t
+exlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb><c:/texlive/2026
+/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2026/texmf-di
+st/fonts/type1/public/amsfonts/cm/cmsy5.pfb><c:/texlive/2026/texmf-dist/fonts/t
+ype1/public/amsfonts/cm/cmsy6.pfb><c:/texlive/2026/texmf-dist/fonts/type1/publi
+c/amsfonts/cm/cmsy7.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts
+/cm/cmsy8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.
+pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
+<c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx0800.pfb><c:/texliv
+e/2026/texmf-dist/fonts/type1/public/cm-super/sfbx0900.pfb><c:/texlive/2026/tex
+mf-dist/fonts/type1/public/cm-super/sfbx1000.pfb><c:/texlive/2026/texmf-dist/fo
+nts/type1/public/cm-super/sfbx1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/
+public/cm-super/sfbx1440.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-
+super/sfrm0600.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm
+0700.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm0800.pfb><
+c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm0900.pfb><c:/texlive
+/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb><c:/texlive/2026/texm
+f-dist/fonts/type1/public/cm-super/sfrm1200.pfb><c:/texlive/2026/texmf-dist/fon
+ts/type1/public/cm-super/sfrm1728.pfb><c:/texlive/2026/texmf-dist/fonts/type1/p
+ublic/cm-super/sfss0800.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-s
+uper/sfti0800.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfti0
+900.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfti1000.pfb><c
+:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt0900.pfb><c:/texlive/
+2026/texmf-dist/fonts/type1/public/cm-super/sftt1000.pfb>
+Output written on tesis_correcciones.pdf (44 pages, 1430970 bytes).
+Transcript written on tesis_correcciones.log.

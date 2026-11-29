@@ -140,7 +140,7 @@ def etiqueta(p):
     if p == "u_w":
         return r"$u_w$", "Utilidad del desgaste"
     if p.startswith("delta"):
-        return rf"$\delta_{{{J_[s[1]]}}}$", "Desgaste anual sin reparar"
+        return rf"$\gamma_{{{J_[s[1]]}}}$", "Desgaste anual sin reparar"   # antes \delta (ahora es el estado)
     if p == "kappa":
         return r"$\kappa$", "Efecto de reparar"
     if p == "sigma_eta":
@@ -371,6 +371,65 @@ def fig_por_edad(pe, ge, col, gcol, archivo, ylabel, regimenes=(1,), ymin=None, 
     plt.close(fig)
 
 
+COLOR_GILL = "#2F5D9E"   # azul: fuera de la paleta de regímenes (verde/dorado/guinda)
+
+
+def fig_regimenes(pe, ge, col, gcol, archivo, ylabel, dlabel):
+    """Figuras 4 (col = precio) y 5 (col = q, masa de hogares): por edad en los tres regímenes.
+
+    Arriba, niveles: banda gruesa = verdad del régimen; líneas = media entre réplicas de cada
+    diseño (tono y trazo = diseño, color = régimen).  Gillingham, en azul con su banda del 95%
+    entre réplicas: su modelo no tiene precio de reparación, así que cada θ̂ da UN solo
+    equilibrio, el mismo para los tres regímenes.
+    Abajo, diferencia contra el régimen base, P_m(j,a) - P_base(j,a): el efecto del precio de
+    reparación sobre los precios de los usados, que Gillingham no puede generar (es cero)."""
+    fig, axs = plt.subplots(2, 2, figsize=(ANCHO, 5.0), sharex=True,
+                            gridspec_kw=dict(height_ratios=[2.2, 1]))
+    for j in range(2):
+        ax, axd = axs[0, j], axs[1, j]
+        base_v = pe[(pe.estimador == "verdad") & (pe.regimen == 1) & (pe.j == j)] \
+            .set_index("a")[col]
+        base_e = {e: pe[(pe.estimador == e) & (pe.regimen == 1) & (pe.j == j)]
+                  .groupby("a")[col].mean() for e in ESTS[1:]}
+        for t in range(3):
+            d = pe[(pe.regimen == t) & (pe.j == j)]
+            v = d[d.estimador == "verdad"].set_index("a")[col].sort_index()
+            ax.plot(v.index, v, color=REG_BANDA[t], lw=6, solid_capstyle="round", zorder=1)
+            if t != 1:
+                dv = v - base_v
+                axd.plot(dv.index, dv, color=REG_BANDA[t], lw=6, solid_capstyle="round", zorder=1)
+            for k, e in enumerate(ESTS[1:]):
+                m = d[d.estimador == e].groupby("a")[col].mean()
+                kw = dict(color=REG_TONOS[t][k], ls=LINEA[e], lw=1.1, marker=MARCA[e], ms=2.6,
+                          markevery=(k, 3), mec="white", mew=0.3, zorder=3)
+                ax.plot(m.index, m, **kw)
+                if t != 1:
+                    axd.plot(m.index, m - base_e[e], **kw)
+        g = ge[ge.j == j]
+        m, lo, hi = banda(g, gcol, "a")
+        ax.fill_between(m.index, lo, hi, color=COLOR_GILL, alpha=0.15, lw=0, zorder=2)
+        ax.plot(m.index, m, color=COLOR_GILL, lw=1.5, marker="s", ms=3, markevery=3,
+                mec="white", mew=0.4, zorder=4)
+        axd.axhline(0, color=COLOR_GILL, lw=1.5, zorder=4)
+        ax.set_ylim(bottom=0)
+        ax.set_title(MARCAS_COCHE[j], loc="left", fontsize=9.5)
+        axd.set_xlabel("Edad del coche, $a$")
+    axs[0, 0].set_ylabel(ylabel)
+    axs[1, 0].set_ylabel(dlabel)
+    h_reg = [Line2D([], [], color=REG_TONOS[t][1], lw=5, label=REG[t]) for t in range(3)]
+    h_reg.append(Line2D([], [], color=COLOR_GILL, lw=1.5, marker="s", ms=4,
+                        label="Gillingham (un equilibrio)"))
+    h_dis = [Line2D([], [], color="#BBBBBB", lw=6, label=NOMBRE["verdad"])]
+    h_dis += [Line2D([], [], color=GRIS_DISENO[e], ls=LINEA[e], marker=MARCA[e], ms=4, lw=1.2,
+                     label=NOMBRE[e]) for e in ESTS[1:]]
+    fig.tight_layout(rect=(0, 0, 1, 0.88))
+    fig.legend(handles=h_reg, loc="upper center", ncol=4, bbox_to_anchor=(0.5, 1.0),
+               fontsize=8.5)
+    fig.legend(handles=h_dis, loc="upper center", ncol=4, bbox_to_anchor=(0.5, 0.955))
+    fig.savefig(FIG / archivo)
+    plt.close(fig)
+
+
 def fig_reparar_regimenes(pe, archivo="fig6_reparar_edad.pdf", amax=23):
     """Figura 6: Pr(reparar | j, a), los tres regímenes en el mismo eje (un panel por marca).
     Color = régimen (familia verde / dorada / guinda); tono y trazo = diseño; banda = verdad."""
@@ -556,10 +615,10 @@ def main():
     n_pe = pe[pe.rep >= 0].groupby("estimador").rep.nunique().to_dict()
     n_ge = ge.rep.nunique()
     print("réplicas en por_edad:", n_pe, "| gillingham:", n_ge)
-    fig_por_edad(pe, ge, "P_transaccion", "P", "fig4_precios.pdf",
-                 "Precio del usado (miles DKK)")
-    fig_por_edad(pe, ge, "q", "q", "fig5_poblacion.pdf",
-                 "Masa de hogares con el coche, $q(j,a)$", ymin=0)
+    fig_regimenes(pe, ge, "P_transaccion", "P", "fig4_precios.pdf",
+                  "Precio del usado (miles DKK)", "Dif.\ vs.\ base (miles DKK)")
+    fig_regimenes(pe, ge, "q", "q", "fig5_poblacion.pdf",
+                  "Masa de hogares con el coche, $q(j,a)$", "Dif.\ vs.\ base")
     fig_reparar_regimenes(pe)
 
     # errores de precio y q (para el texto)

@@ -18,21 +18,21 @@
 \contentsline {paragraph}{Cómo se generó \texttt {por\_edad\_mc.csv}.}{10}{section*.11}%
 \contentsline {paragraph}{Cálculo de la figura.}{11}{section*.12}%
 \contentsline {paragraph}{Lectura.}{11}{section*.13}%
-\contentsline {section}{\numberline {6}Figura 5: distribución de la población}{11}{section.6}%
-\contentsline {paragraph}{Datos.}{11}{section*.15}%
-\contentsline {paragraph}{Cálculo.}{11}{section*.16}%
+\contentsline {section}{\numberline {6}Figura 5: distribución de la población}{12}{section.6}%
+\contentsline {paragraph}{Datos.}{12}{section*.15}%
+\contentsline {paragraph}{Cálculo.}{12}{section*.16}%
 \contentsline {paragraph}{Lectura.}{12}{section*.17}%
-\contentsline {section}{\numberline {7}Figura 6: probabilidad de reparar por edad y diseño}{12}{section.7}%
-\contentsline {paragraph}{Datos.}{12}{section*.19}%
-\contentsline {paragraph}{Cálculo.}{12}{section*.20}%
-\contentsline {paragraph}{Lectura.}{13}{section*.21}%
-\contentsline {section}{\numberline {8}Figura 7: lo que se observa y lo que no}{13}{section.8}%
-\contentsline {paragraph}{Datos.}{14}{section*.24}%
-\contentsline {paragraph}{Cálculo.}{14}{section*.25}%
-\contentsline {paragraph}{Lectura.}{15}{section*.26}%
-\contentsline {section}{\numberline {9}Figura 8: probabilidad de reparar según el desgaste}{15}{section.9}%
-\contentsline {paragraph}{Datos.}{15}{section*.28}%
-\contentsline {paragraph}{Cálculo.}{15}{section*.29}%
-\contentsline {paragraph}{Efecto de un cambio en el desgaste.}{16}{section*.30}%
-\contentsline {paragraph}{Lectura.}{16}{section*.31}%
-\contentsline {section}{\numberline {10}Decisiones que tomé y dudas para ti}{16}{section.10}%
+\contentsline {section}{\numberline {7}Figura 6: probabilidad de reparar por edad y diseño}{13}{section.7}%
+\contentsline {paragraph}{Datos.}{13}{section*.19}%
+\contentsline {paragraph}{Cálculo.}{13}{section*.20}%
+\contentsline {paragraph}{Lectura.}{14}{section*.21}%
+\contentsline {section}{\numberline {8}Figura 7: lo que se observa y lo que no}{14}{section.8}%
+\contentsline {paragraph}{Datos.}{15}{section*.24}%
+\contentsline {paragraph}{Cálculo.}{15}{section*.25}%
+\contentsline {paragraph}{Lectura.}{16}{section*.26}%
+\contentsline {section}{\numberline {9}Figura 8: probabilidad de reparar según el desgaste}{16}{section.9}%
+\contentsline {paragraph}{Datos.}{16}{section*.28}%
+\contentsline {paragraph}{Cálculo.}{16}{section*.29}%
+\contentsline {paragraph}{Efecto de un cambio en el desgaste.}{17}{section*.30}%
+\contentsline {paragraph}{Lectura.}{17}{section*.31}%
+\contentsline {section}{\numberline {10}Decisiones que tomé y dudas para ti}{17}{section.10}%

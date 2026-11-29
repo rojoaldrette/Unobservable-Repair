@@ -55,6 +55,8 @@ Este trabajo tiene el objetivo de presentar un primer acercamiento a las estrate
 El trabajo está organizado de la siguiente manera: en la sección 2 tenemos la revisión de literatura, en la sección 3 tenemos el desarrollo del modelo teórico, en la sección 4 el modelo econométrico, en la sección 5 el diseño de Monte Carlo, en la sección 6 resultados, y finalmente las conclusiones.
 
 
+
+
 \section{Revisión de literatura}
 
 
@@ -686,17 +688,8 @@ Hu \& Xin (2024) identifican la transición de forma no paramétrica en un prime
 Como no observamos los precios de los usados, los costos de transacción del comprador y del vendedor solo se pueden separar si hay tipos de consumidores con distinta $\mu_\tau$: subir $T_b$ en una cantidad, bajar $T_s$ en la misma cantidad y bajar todos los precios en esa cantidad entre $\mu$ deja igual a toda transacción de usados; con un solo tipo, esta dirección solo la rompen los precios fijos de los nuevos y de la chatarra. Por esto trabajamos con dos tipos de consumidores con $\mu_\tau$ distinta.
 
 
-\section{Diseño de Monte Carlo}
 
-Realizamos un experimento de Monte Carlo para probar que nuestro modelo es estimable y para responder nuestras dos preguntas. El experimento tiene tres objetivos:
-\begin{enumerate}
-    \item Verificar que el estimador de máxima verosimilitud recupera los parámetros y la decisión de reparación, y que sus errores estándar son correctos, aun sin observar la reparación.
-    \item Medir cuánta información se pierde al no observar la reparación y el motivo de salida de los coches.
-    \item Medir el sesgo de estimar el modelo de Gillingham et al. (2022), que no tiene desgaste ni reparación, con datos generados por una economía donde los hogares reparan.
-\end{enumerate}
-Realizamos un diseño de Monte Carlo para poder probar que nuestro modelo es estimable. 
-
-\subsection{La economía simulada}\label{sec:calibracion}
+\section{Equilibrio simulado}
 
 Generamos 3 equilibrios de una economía con dos marcas de coches, $J=2$ (las marcas ``light brown'' y ``heavy brown'' de Gillingham et al., 2022), edad máxima $\bar{a}=25$, $\beta=0.95$ y 2 tipos de consumidores $\tau \in\{1,2\}$ (los hogares ``Low WD, Couple, Poor'' y ``Low WD, Single, Poor'' de Gillingham), con la misma masa, $f_1=f_2=1/2$.
 
@@ -758,6 +751,17 @@ Con estos parámetros, el equilibrio del régimen base debe dar precios promedio
 
 Para cada régimen resolvemos el equilibrio con heterogeneidad hasta que el residuo sea menor a $10^{-9}$. Con $J=2$, $\bar{a}=25$, dos tipos y $W=71$, el sistema tiene $2\times3{,}411+3{,}408=10{,}230$ incógnitas por régimen. Las celdas $(j,a,w)$ en las que casi no hay oferta tienen precios sombra con poco significado económico, así que reportamos solo estadísticas ponderadas por la masa de coches.\footnote{Esto es normal cuando hay muchas celdas sin demanda, me preocupa un poco, no lo discutimos en su momento.}
 
+
+\section{Diseño de Monte Carlo}
+
+Realizamos un experimento de Monte Carlo para probar que nuestro modelo es estimable y para responder nuestras dos preguntas. El experimento tiene tres objetivos:
+\begin{enumerate}
+    \item Verificar que el estimador de máxima verosimilitud recupera los parámetros y la decisión de reparación, y que sus errores estándar son correctos, aun sin observar la reparación.
+    \item Medir cuánta información se pierde al no observar la reparación y el motivo de salida de los coches.
+    \item Medir el sesgo de estimar el modelo de Gillingham et al. (2022), que no tiene desgaste ni reparación, con datos generados por una economía donde los hogares reparan.
+\end{enumerate}
+
+
 \subsection{Generación de los datos}
 
 En cada régimen $m$ simulamos un panel de $N=10{,}000$ hogares distintos, la mitad de cada tipo, que seguimos durante $T=4$ años. El estado inicial de cada hogar se sortea de la distribución estacionaria de su tipo en ese régimen, de forma que la distribución agregada sigue siendo la estacionaria durante todo el panel y los precios $P_m$ están fijos. Cada año simulamos, con las probabilidades del equilibrio, la decisión de intercambio, la decisión de vender o chatarrizar, la decisión de reparar, el accidente y el nuevo coeficiente de avería. Como nos interesan las transiciones, un periodo solo marca la base, por tanto, cada réplica aporta $N(T-1)M=90{,}000$ transiciones hogar-año.
@@ -795,7 +799,10 @@ En la siguiente sección presentamos los resultados de nuestro Monte Carlo.
 
 
 
+
 \section{Resultados}
+
+
 
 Los tres diseños de nuestro modelo y el modelo de \textcite{Gillingham2022} se estimaron en mil replicas, a continuación los resultados y el análisis de los sesgos.
 
@@ -808,7 +815,7 @@ Los parámetros del efecto riqueza muestran una desviación negativa de alrededo
 
 La utilidad inicial de los coches están subestimadas, mientras que la desutilidad por edad está sobreestimada. Al no tener \textcite{Gillingham2022} el desgaste, la desutilidad traida por $u_w$ se le carga a la edad.
 
-En tanto a los costos de transacción, como muchos hogares conservan sus coches porque pueden repararlos y estas decisiones son distintas para cada régimen $m$, los costos de transacción absorben esta heterogeneidad en forma de fricciones. Por este motivo, presenta una gran desviación estándar, pues intentan ajustarse fuertemente hacia estas desviaciones.
+En cuanto a los costos de transacción, como muchos hogares conservan sus coches porque pueden repararlos y estas decisiones son distintas para cada régimen $m$, los costos de transacción absorben esta heterogeneidad en forma de fricciones. Por este motivo, presenta una gran desviación estándar, pues intentan ajustarse fuertemente hacia estas desviaciones.
 
 
 \input{tablas/tab_comunes}
@@ -820,7 +827,7 @@ En tanto a los costos de transacción, como muchos hogares conservan sus coches 
 \label{fig:dispersion_comun}
 \end{figure}
 
-En tanto a los parámetros propios del modelo, el sesgo naturalmente aumenta en el diseño 3; sin embargo, el de mayor sesgo, el parámetro de desutilidad del desgaste $u_w$, tiene un sesgo de -0.6\% (figura\ref{tab:mc-propios}). Todos los parámetros se recuperan sin sesgo hasta un 1\% de confianza.
+En los parámetros propios del modelo, el sesgo naturalmente aumenta en el diseño 3; sin embargo, el de mayor sesgo, el parámetro de desutilidad del desgaste $u_w$, tiene un sesgo de -0.6\% (figura\ref{tab:mc-propios}). Todos los parámetros se recuperan sin sesgo hasta un 1\% de confianza.
 
 \input{tablas/tab_propios}
 
@@ -832,9 +839,10 @@ En tanto a los parámetros propios del modelo, el sesgo naturalmente aumenta en 
 \label{fig:dispersion_propio}
 \end{figure}
 
+\subsection{Equilibrio estimado}
 
 
-Los precios son resultados endógenos de ámbos modelos. Los modelos con reparación recuperan los precios verdaderos; sin embargo, los precios estimados de \textcite{Gillingham2022} subestiman los precios. Esto se debe a que la reparación mantiene alto el valor de los automóbiles en general, vemos en los coches HB que el precio se mantiene un poco a partir de la edad 15, dinámica que podemos observar en el mundo real con coches de larga vida util porque son fáciles de reparar (HB tiene costo de reparación fijo). Los parámetros que estima Gillingham parecen cargarle todo a la edad, lo que atribuye a que los precios que se racionalizan busquen ajustarse en este respecto. Sumado a esto, los modelos que siguen en el mercado tienen un desgaste muy bajo y sus dueños se esmeran por seguir reparándolo. 
+Los precios son resultados endógenos de ámbos modelos. Los modelos con reparación recuperan los precios verdaderos; sin embargo, los precios estimados de \textcite{Gillingham2022} subestiman los precios. Esto se debe a que la reparación mantiene alto el valor de los automóbiles en general, vemos en los coches HB que el precio se mantiene un poco a partir de la edad 15 a un nivel más alto que en \textcite{Gillingham2022}, dinámica que podemos observar en el mundo real con coches de larga vida util porque son fáciles de reparar (HB tiene costo de reparación fijo). Los parámetros que estima Gillingham, como le atribuyen todo el peso a la edad, los precios que se racionalizan busquen ajustarse en este respecto sin tomar en cuenta heterogeneidad. Sumado a esto, los modelos que siguen en el mercado tienen un desgaste muy bajo y sus dueños se esmeran por seguir reparándolo, lo que aumenta su valor. 
 
 Con cada régimen observamos distintas dinámicas. Cuando la reparación es barata, más coches sobreviven en edad mediana al igual que valen más; sin embargo, en edades altas el patrón se invierte, pues con reparación cara hay menos coches viejos, lo que disminuye la oferta y aumenta su precio.
 
@@ -845,15 +853,22 @@ Con cada régimen observamos distintas dinámicas. Cuando la reparación es bara
 \label{fig:precios}
 \end{figure}
 
+La distribución de hogares generada por el diseño de \textcite{Gillingham2022} se ajusta perfectamente, pues estos son los datos a los que se ajusta más el modelo al ser observables. 
 
 \begin{figure}[H]
 \centering
 \includegraphics[width=\textwidth]{figuras/fig5_poblacion}
 \caption{Distribución estacionaria de coches por marca y edad en el régimen base: masa de hogares que
-empieza el año con un coche $(j,a)$. Mismas convenciones que la figura~\ref{fig:poblacion}.}
+empieza el año con un coche $(j,a)$.}
 \label{fig:poblacion}
 \end{figure}
 
+
+
+
+\subsection{Estimación de reparación no observada}
+
+Como hemos mencionado, estimar la probabilidad de reparar cuando no es observada es uno de los objetivos del presente trabajo. Al adaptar la estrategia de identificación de \textcite{HuXin2024} a un equilibrio en el mercado secundario de coches, logramos identificar la reparación al considerar cada 
 
 \begin{figure}[H]
 \centering
@@ -880,6 +895,13 @@ empieza el año con un coche $(j,a)$. Mismas convenciones que la figura~\ref{fig
 \end{figure}
 
 
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{figuras/fig8_reparar_desgaste}
+\caption{}
+\label{fig:componentes}
+\end{figure}
+
 % \begin{figure}[H]
 % \centering
 % \includegraphics[width=\textwidth]{figuras/fig8_reparar_desgaste}
@@ -889,15 +911,13 @@ empieza el año con un coche $(j,a)$. Mismas convenciones que la figura~\ref{fig
 
 
 
-\subsection{Estimación de reparación no observada}
+\section{Limitaciones}
 
-
-\subsection{Sesgo}
-
-\subsection{Pruebas de robustez?}
 
 
 \section{Conclusiones}
+
+
 
 
 Extensiones

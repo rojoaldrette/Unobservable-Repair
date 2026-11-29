@@ -1,0 +1,17 @@
+[0] Config.pm:329> INFO - This is Biber 2.22
+[0] Config.pm:332> INFO - Logfile is 'tesis_correcciones.blg'
+[154] biber-MSWIN64:342> INFO - === 
+[195] Biber.pm:421> INFO - Reading 'tesis_correcciones.bcf'
+[329] Biber.pm:1002> INFO - Found 67 citekeys in bib section 0
+[353] Biber.pm:4487> INFO - Processing section 0
+[364] Biber.pm:4680> INFO - Looking for bibtex file '../../docs/tex/referencias.bib' for section 0
+[423] bibtex.pm:1713> INFO - LaTeX decoding ...
+[522] bibtex.pm:1519> INFO - Found BibTeX data source '../../docs/tex/referencias.bib'
+[748] Biber.pm:4680> INFO - Looking for bibtex file 'referencias_extra.bib' for section 0
+[800] bibtex.pm:1713> INFO - LaTeX decoding ...
+[816] bibtex.pm:1519> INFO - Found BibTeX data source 'referencias_extra.bib'
+[923] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
+[924] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[924] Biber.pm:4307> INFO - Sorting list 'nyt/global//global/global/global' of type 'entry' with template 'nyt' and locale 'es-ES'
+[976] bbl.pm:676> INFO - Writing 'tesis_correcciones.bbl' with encoding 'UTF-8'
+[1008] bbl.pm:779> INFO - Output to tesis_correcciones.bbl
