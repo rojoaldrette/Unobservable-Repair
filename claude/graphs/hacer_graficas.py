@@ -374,7 +374,8 @@ def fig_por_edad(pe, ge, col, gcol, archivo, ylabel, regimenes=(1,), ymin=None, 
 COLOR_GILL = "#2F5D9E"   # azul: fuera de la paleta de regímenes (verde/dorado/guinda)
 
 
-def fig_regimenes(pe, ge, col, gcol, archivo, ylabel, dlabel):
+def fig_regimenes(pe, ge, col, gcol, archivo, ylabel, dlabel, amax=None,
+                  gill_label="Gillingham (un equilibrio)"):
     """Figuras 4 (col = precio) y 5 (col = q, masa de hogares): por edad en los tres regímenes.
 
     Arriba, niveles: banda gruesa = verdad del régimen; líneas = media entre réplicas de cada
@@ -385,6 +386,8 @@ def fig_regimenes(pe, ge, col, gcol, archivo, ylabel, dlabel):
     reparación sobre los precios de los usados, que Gillingham no puede generar (es cero)."""
     fig, axs = plt.subplots(2, 2, figsize=(ANCHO, 5.0), sharex=True,
                             gridspec_kw=dict(height_ratios=[2.2, 1]))
+    if amax:
+        pe, ge = pe[pe.a <= amax], ge[ge.a <= amax]
     for j in range(2):
         ax, axd = axs[0, j], axs[1, j]
         base_v = pe[(pe.estimador == "verdad") & (pe.regimen == 1) & (pe.j == j)] \
@@ -418,7 +421,7 @@ def fig_regimenes(pe, ge, col, gcol, archivo, ylabel, dlabel):
     axs[1, 0].set_ylabel(dlabel)
     h_reg = [Line2D([], [], color=REG_TONOS[t][1], lw=5, label=REG[t]) for t in range(3)]
     h_reg.append(Line2D([], [], color=COLOR_GILL, lw=1.5, marker="s", ms=4,
-                        label="Gillingham (un equilibrio)"))
+                        label=gill_label))
     h_dis = [Line2D([], [], color="#BBBBBB", lw=6, label=NOMBRE["verdad"])]
     h_dis += [Line2D([], [], color=GRIS_DISENO[e], ls=LINEA[e], marker=MARCA[e], ms=4, lw=1.2,
                      label=NOMBRE[e]) for e in ESTS[1:]]
@@ -619,7 +622,10 @@ def main():
                   "Precio del usado (miles DKK)", "Dif.\ vs.\ base (miles DKK)")
     fig_regimenes(pe, ge, "q", "q", "fig5_poblacion.pdf",
                   "Masa de hogares con el coche, $q(j,a)$", "Dif.\ vs.\ base")
-    fig_reparar_regimenes(pe)
+    # Gillingham no tiene reparación: su Pr(reparar) es cero en todas las edades
+    fig_regimenes(pe, ge.assign(reparar=0.0), "reparar", "reparar", "fig6_reparar_edad.pdf",
+                  r"$\Pr(	ext{reparar}\mid j,a)$", "Dif.\ vs.\ base", amax=23,
+                  gill_label="Gillingham (no repara)")
 
     # errores de precio y q (para el texto)
     v = pe[(pe.estimador == "verdad") & (pe.regimen == 1)].set_index(["j", "a"])
