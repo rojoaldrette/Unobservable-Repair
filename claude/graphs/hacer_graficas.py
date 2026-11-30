@@ -615,17 +615,18 @@ def main():
 
     # --- por edad
     pe, ge = cargar_por_edad(mc)
+    # solo réplicas cuya estimación convergió (como en las tablas); la verdad (rep -1) se queda
+    ok = set(zip(p.estimador, p.rep))
+    pe = pe[(pe.rep < 0).to_numpy() | np.array([(e, r) in ok for e, r in zip(pe.estimador, pe.rep)])]
+    ge = ge[np.array([(e, r) in ok for e, r in zip(ge.estimador, ge.rep)])]
     n_pe = pe[pe.rep >= 0].groupby("estimador").rep.nunique().to_dict()
     n_ge = ge.rep.nunique()
     print("réplicas en por_edad:", n_pe, "| gillingham:", n_ge)
     fig_regimenes(pe, ge, "P_transaccion", "P", "fig4_precios.pdf",
-                  "Precio del usado (miles DKK)", "Dif.\ vs.\ base (miles DKK)")
+                  "Precio del usado (miles DKK)", r"Dif.\ vs.\ base (miles DKK)")
     fig_regimenes(pe, ge, "q", "q", "fig5_poblacion.pdf",
-                  "Masa de hogares con el coche, $q(j,a)$", "Dif.\ vs.\ base")
-    # Gillingham no tiene reparación: su Pr(reparar) es cero en todas las edades
-    fig_regimenes(pe, ge.assign(reparar=0.0), "reparar", "reparar", "fig6_reparar_edad.pdf",
-                  r"$\Pr(	ext{reparar}\mid j,a)$", "Dif.\ vs.\ base", amax=23,
-                  gill_label="Gillingham (no repara)")
+                  "Masa de hogares con el coche, $q(j,a)$", r"Dif.\ vs.\ base")
+    fig_reparar_regimenes(pe)
 
     # errores de precio y q (para el texto)
     v = pe[(pe.estimador == "verdad") & (pe.regimen == 1)].set_index(["j", "a"])

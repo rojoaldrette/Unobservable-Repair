@@ -575,7 +575,7 @@ Realizamos un experimento de Monte Carlo: simulamos muchas veces datos de una ec
     \item ¿Cuánta información se pierde al no observar la reparación y el motivo de salida de los coches?
     \item ¿Qué tan sesgado es estimar el modelo de \textcite{Gillingham2022}, que no tiene desgaste ni reparación, con datos generados por una economía donde los hogares reparan?
 \end{enumerate}
-\corr{Hacemos $1{,}000$ réplicas \pend{VERIFICAR: las tablas de resultados reportan \NrepsDuno{} réplicas por diseño}. En cada una simulamos un panel nuevo y lo estimamos con los cuatro estimadores de la sección~\ref{sec:estimadores}.} \nota{se eliminó la frase repetida ``Realizamos un diseño de Monte Carlo para poder probar que nuestro modelo es estimable''}
+\corr{Hacemos $1{,}000$ réplicas. En cada una simulamos un panel nuevo y lo estimamos con los cuatro estimadores de la sección~\ref{sec:estimadores}.} \nota{se eliminó la frase repetida ``Realizamos un diseño de Monte Carlo para poder probar que nuestro modelo es estimable''}
 
 \subsection{La economía simulada}\label{sec:calibracion}
 
@@ -705,19 +705,19 @@ En la siguiente sección presentamos los resultados de nuestro Monte Carlo.
 \section{Resultados}
 %=====================================================================
 
-\nota{sección sin cambios respecto a tu .tex (la estás trabajando tú). Se quitó la sección vacía ``Equilibrio simulado''; ver comentarios en el chat}
+\nota{sección casi sin cambios respecto a tu .tex; en rojo, solo las cifras actualizadas con las 1,000 réplicas. Se quitó la sección vacía ``Equilibrio simulado''}
 
-Los tres diseños de nuestro modelo y el modelo de \textcite{Gillingham2022} se estimaron en mil replicas, a continuación los resultados y el análisis de los sesgos.
+Los tres diseños de nuestro modelo y el modelo de \textcite{Gillingham2022} se estimaron en mil \rc{réplicas}. \corr{La maximización converge en el \ConvDuno\%, \ConvDdos\% y \ConvDtres\% de las réplicas de los diseños 1, 2 y 3, y en el \ConvGill\% de las de Gillingham; las réplicas que no convergen se excluyen de las tablas y figuras.} A continuación, los resultados y el análisis de los sesgos.
 
 \subsection{Estimación de parámetros estructurales por diseño}
 
-Los parámetros que compartimos con \textcite{Gillingham2022} se lograron estimar con un sesgo menor al 1\% en los diseños del 1 al 3. El diseño 3, al tener menos información observada, tiene desviación estándar más grande. Mientras que el estimador de Gillingham logra recuperar únicamente el parámetro de correlación de deshechar $\sigma_D$ sin sesgo, pero a una alta desviación estándar. Los demás parámetros cuentan con sesgo y varianza considerable.
+Los parámetros que compartimos con \textcite{Gillingham2022} se lograron estimar con un sesgo menor al \corr{\PeorSesgoD\% en valor absoluto} en los diseños del 1 al 3. \corr{Los errores estándar de BHHH son correctos: la cobertura de los intervalos de confianza al 95\% está entre \CobMin\% y \CobMax\% en todos los parámetros de los tres diseños.} El diseño 3, al tener menos información observada, tiene desviación estándar más grande. \corr{En la mediana de los parámetros, la desviación estándar del diseño 2 es 12\% mayor que la del diseño 1, y la del diseño 3, 5\% mayor que la del diseño 2: no observar la reparación cuesta más precisión que no observar el motivo de salida. Las pérdidas más grandes están en la transición del desgaste y en la curva de accidentes: del diseño 1 al 3 la desviación estándar se multiplica por 2.0 en $\gamma_{\text{LB}}$, 1.8 en $\kappa$, 1.7 en $\alpha_{1,\text{LB}}$ y 1.6 en $\sigma_\eta$.} Mientras que el estimador de Gillingham logra recuperar únicamente el parámetro de correlación de deshechar $\sigma_D$ sin sesgo \corr{($-1.5\%$), pero con una desviación estándar 2.5 veces la de nuestros diseños, y la pendiente por edad de los accidentes de la marca pesada ($3.3\%$)}. Los demás parámetros cuentan con sesgo y varianza considerable.
 
 Los parámetros del efecto riqueza muestran una desviación negativa de alrededor del 40\%, es decir, el estimador de \textcite{Gillingham2022} calcula que los hogares tienen menor sensibilidad a los cambios de riqueza, esto se explica porque su modelo no puede explicar las diferencias entre los mercados con regimenes distintos de precios de reparación $R$, por lo que el error absorbe la mayoría del choque, encogiendo los parámetros hacia cero.
 
 La utilidad inicial de los coches están subestimadas, mientras que la desutilidad por edad está sobreestimada. Al no tener \textcite{Gillingham2022} el desgaste, la desutilidad traida por $u_w$ se le carga a la edad.
 
-En tanto a los costos de transacción, como muchos hogares conservan sus coches porque pueden repararlos y estas decisiones son distintas para cada régimen $m$, los costos de transacción absorben esta heterogeneidad en forma de fricciones. Por este motivo, presenta una gran desviación estándar, pues intentan ajustarse fuertemente hacia estas desviaciones.
+En tanto a los costos de transacción, como muchos hogares conservan sus coches porque pueden repararlos y estas decisiones son distintas para cada régimen $m$, los costos de transacción absorben esta heterogeneidad en forma de fricciones. Por este motivo, presenta una gran desviación estándar, pues intentan ajustarse fuertemente hacia estas desviaciones. \corr{La desviación estándar de los costos de transacción de Gillingham (alrededor de 1.8 en todos) refleja, sobre todo, la dirección que no se identifica sin precios (sección~\ref{sec:identificacion}): entre réplicas, $\hat T_{b,1}$ y $\hat T_s$ tienen correlación de $-1.00$. Su suma, que sí se identifica, se estima con mucha precisión (desviación estándar de 0.05) y un sesgo de solo $-4.4\%$. El sesgo de $\Gilltcsell\%$ en $T_s$ viene, entonces, de cómo se reparte el costo entre comprador y vendedor, más que del costo total de comerciar.}
 
 \input{../graphs/tablas/tab_comunes}
 
@@ -728,7 +728,7 @@ En tanto a los costos de transacción, como muchos hogares conservan sus coches 
 \label{fig:dispersion_comun}
 \end{figure}
 
-En tanto a los parámetros propios del modelo, el sesgo naturalmente aumenta en el diseño 3; sin embargo, el de mayor sesgo, el parámetro de desutilidad del desgaste $u_w$, tiene un sesgo de -0.6\% (figura\ref{tab:mc-propios}). Todos los parámetros se recuperan sin sesgo hasta un 1\% de confianza.
+En tanto a los parámetros propios del modelo, el sesgo naturalmente aumenta en el diseño 3; sin embargo, el de mayor sesgo, el parámetro de desutilidad del desgaste $u_w$, tiene un sesgo de \corr{$-0.5\%$ (tabla~\ref{tab:mc-propios}). Ningún sesgo es distinguible del error de Monte Carlo y la cobertura de los intervalos al 95\% es correcta.}
 
 \input{../graphs/tablas/tab_propios}
 
@@ -739,7 +739,7 @@ En tanto a los parámetros propios del modelo, el sesgo naturalmente aumenta en 
 \label{fig:dispersion_propio}
 \end{figure}
 
-Los precios son resultados endógenos de ámbos modelos. Los modelos con reparación recuperan los precios verdaderos; sin embargo, los precios estimados de \textcite{Gillingham2022} subestiman los precios. Esto se debe a que la reparación mantiene alto el valor de los automóbiles en general, vemos en los coches HB que el precio se mantiene un poco a partir de la edad 15, dinámica que podemos observar en el mundo real con coches de larga vida util porque son fáciles de reparar (HB tiene costo de reparación fijo). Los parámetros que estima Gillingham parecen cargarle todo a la edad, lo que atribuye a que los precios que se racionalizan busquen ajustarse en este respecto. Sumado a esto, los modelos que siguen en el mercado tienen un desgaste muy bajo y sus dueños se esmeran por seguir reparándolo.
+Los precios son resultados endógenos de ámbos modelos. Los modelos con reparación recuperan los precios verdaderos \corr{(el error del precio medio por marca y edad es, a lo más, de \ErrPrecioD\%)}; sin embargo, los precios estimados de \textcite{Gillingham2022} subestiman los precios. Esto se debe a que la reparación mantiene alto el valor de los automóbiles en general, vemos en los coches HB que el precio se mantiene un poco a partir de la edad 15, dinámica que podemos observar en el mundo real con coches de larga vida util porque son fáciles de reparar (HB tiene costo de reparación fijo). Los parámetros que estima Gillingham parecen cargarle todo a la edad, lo que atribuye a que los precios que se racionalizan busquen ajustarse en este respecto. Sumado a esto, los modelos que siguen en el mercado tienen un desgaste muy bajo y sus dueños se esmeran por seguir reparándolo.
 
 Con cada régimen observamos distintas dinámicas. Cuando la reparación es barata, más coches sobreviven en edad mediana al igual que valen más; sin embargo, en edades altas el patrón se invierte, pues con reparación cara hay menos coches viejos, lo que disminuye la oferta y aumenta su precio.
 

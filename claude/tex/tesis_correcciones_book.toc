@@ -1,0 +1,50 @@
+\babel@toc {spanish}{}\relax 
+\contentsline {chapter}{Resumen}{\es@scroman {ii}}{}%
+\contentsline {chapter}{\numberline {1}Introducción}{1}{}%
+\contentsline {chapter}{\numberline {2}Revisión de literatura}{4}{}%
+\contentsline {section}{\numberline {2.1}{\color {red}\textbf {CORRECCIÓN:} Equilibrio del mercado de coches nuevos y usados}}{4}{}%
+\contentsline {section}{\numberline {2.2}Identificación y estimación con decisiones no observadas}{6}{}%
+\contentsline {section}{\numberline {2.3}Reparación y mantenimiento}{7}{}%
+\contentsline {section}{\numberline {2.4}Modelos dinámicos de elección discreta y demanda de coches}{9}{}%
+\contentsline {section}{\numberline {2.5}{\color {red}\textbf {CORRECCIÓN:} Bienes durables y mercados secundarios}}{9}{}%
+\contentsline {section}{\numberline {2.6}{\color {red}\textbf {CORRECCIÓN:} Contribución}}{11}{}%
+\contentsline {chapter}{\numberline {3}Modelo}{12}{}%
+\contentsline {section}{\numberline {3.1}{\color {red}\textbf {CORRECCIÓN:} Panorama general}}{12}{}%
+\contentsline {section}{\numberline {3.2}{\color {red}\textbf {CORRECCIÓN:} Entorno y agentes}}{13}{}%
+\contentsline {section}{\numberline {3.3}{\color {red}\textbf {CORRECCIÓN:} Acciones, información y secuencia}}{14}{}%
+\contentsline {section}{\numberline {3.4}{\color {red}\textbf {CORRECCIÓN:} Tecnología: envejecimiento, avería y desgaste}}{15}{}%
+\contentsline {section}{\numberline {3.5}Preferencias}{17}{}%
+\contentsline {section}{\numberline {3.6}{\color {red}\textbf {CORRECCIÓN:} Problema del hogar}}{18}{}%
+\contentsline {paragraph}{Funciones de valor por decisión.}{19}{}%
+\contentsline {paragraph}{El operador de Bellman.}{20}{}%
+\contentsline {paragraph}{Probabilidades de elección.}{21}{}%
+\contentsline {section}{\numberline {3.7}{\color {red}\textbf {CORRECCIÓN:} Mercado y agregación}}{21}{}%
+\contentsline {section}{\numberline {3.8}Equilibrio}{22}{}%
+\contentsline {section}{\numberline {3.9}{\color {red}\textbf {CORRECCIÓN:} Relación con el modelo de Gillingham et al.\ (2022)}}{23}{}%
+\contentsline {chapter}{\numberline {4}Modelo econométrico}{25}{}%
+\contentsline {section}{\numberline {4.1}{\color {red}\textbf {CORRECCIÓN:} Datos}}{25}{}%
+\contentsline {section}{\numberline {4.2}{\color {red}\textbf {CORRECCIÓN:} Parámetros a estimar}}{26}{}%
+\contentsline {section}{\numberline {4.3}Máxima verosimilitud}{26}{}%
+\contentsline {section}{\numberline {4.4}Versión por celdas}{28}{}%
+\contentsline {section}{\numberline {4.5}Identificación de la reparación no observada}{28}{}%
+\contentsline {chapter}{\numberline {5}Diseño de Monte Carlo}{30}{}%
+\contentsline {section}{\numberline {5.1}La economía simulada}{30}{}%
+\contentsline {section}{\numberline {5.2}Cálculo del equilibrio}{33}{}%
+\contentsline {section}{\numberline {5.3}Generación de los datos}{34}{}%
+\contentsline {section}{\numberline {5.4}Estimadores}{34}{}%
+\contentsline {section}{\numberline {5.5}{\color {red}\textbf {CORRECCIÓN:} Maximización}}{35}{}%
+\contentsline {chapter}{\numberline {6}Resultados}{36}{}%
+\contentsline {section}{\numberline {6.1}Estimación de parámetros estructurales por diseño}{36}{}%
+\contentsline {section}{\numberline {6.2}Estimación de reparación no observada}{44}{}%
+\contentsline {chapter}{\numberline {7}Limitaciones}{46}{}%
+\contentsline {chapter}{\numberline {8}Conclusiones}{47}{}%
+\contentsline {chapter}{\numberline {A}{\color {red}\textbf {CORRECCIÓN:} Demostración de la proposición~\ref {prop:bellman}}}{48}{}%
+\contentsline {chapter}{\numberline {B}{\color {red}\textbf {CORRECCIÓN:} Probabilidades de elección}}{49}{}%
+\contentsline {chapter}{\numberline {C}{\color {red}\textbf {CORRECCIÓN:} Demanda, oferta y matrices de transición}}{51}{}%
+\contentsline {paragraph}{Precios y distribuciones.}{51}{}%
+\contentsline {paragraph}{Matriz de la etapa de cambio.}{52}{}%
+\contentsline {paragraph}{Matriz de transición física.}{52}{}%
+\contentsline {paragraph}{Matriz de transición del desgaste.}{52}{}%
+\contentsline {chapter}{\numberline {D}{\color {red}\textbf {CORRECCIÓN:} Contribuciones a la verosimilitud}}{53}{}%
+\contentsline {chapter}{\numberline {E}{\color {red}\textbf {CORRECCIÓN:} Verosimilitud por celdas}}{54}{}%
+\contentsline {chapter}{Referencias}{55}{}%
