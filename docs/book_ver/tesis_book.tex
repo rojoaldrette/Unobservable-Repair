@@ -128,7 +128,41 @@ Así nuestro trabajo se centra en aportaciones a dos literaturas. Primero a la r
 \chapter{Modelo}
 
 
-En esta sección modelaremos una economía donde consumidores compran, venden y reparan coches usados con un modelo dinámico de elección discreta. Seguimos de cerca a Gillingham et al. (2021) en su adaptación del \textit{stationary flow equilibrium} de Rust (1985) y su estrategia para modelar el mercado secundario, mientras modelamos la reparación y el estado del coche como en Hu \& Xin(2024) . Nos centraremos en un modelo con dos marcas de coches y una masa unitaria de dos tipos de consumidores con preferencias heterogéneas. 
+
+En esta sección modelaremos una economía donde consumidores compran, venden y reparan coches usados con un modelo dinámico de elección discreta. Seguimos de cerca a Gillingham et al. (2021) en su adaptación del \textit{stationary flow equilibrium} de Rust (1985) y su estrategia para modelar el mercado secundario, mientras modelamos la reparación y el estado del coche como en Hu \& Xin(2024) . Nos centraremos en un modelo con dos marcas de coches y una masa unitaria de dos tipos de consumidores con preferencias heterogéneas.
+
+\section{Panorama general del modelo}
+
+Nuestro modelo es una economía de horizonte infinito en la que cada periodo es un año y se encuentra en un equilibrio estacionario. Existen coches de $J$ marcas, donde cada uno se describe por sus 3 características $(j,a,w)$: marca $j$, edad $a$ y su desgaste $w$, característica que determina la probabilidad de que un coche sufra una avería, más allá de su marca y edad. Estos se compran nuevos a precios fijos, pues la oferta es infinitamente elástica. Los coches que salen del mercado se venden a un precio fijo tambien, el de chatarrización.
+
+Al empezar cada año, los hogares deciden si conservan su coche o se deshacen de él, ya sea vendiéndolo en el mercado secundario o chatarrizándolo, con la opción de adquirir uno nuevo o usado del mercado. Si adquiere/posee un coche usado puede reparar pagando un precio de reparación que depende de la marca y la edad del coche. Al \textbf{reparar}, el hogar cambia el desgaste $w$, que evoluciona estocásticamente según una regla de decisión, y con ello afecta la probabilidad de avería de su coche. Después del uso del coche, el coche puede averiarse y salir del mercado al inicio del siguiente periodo, o sobrevivir con un nuevo nivel de desgaste.
+
+Los hogares toman sus decisiones según un modelo de elección discreta dinámico donde, por tanto, las preferencias son sobre flujos descontados de utilidad y un error generalizado valor extremo.
+
+Los precios de los coches usados, único por cada $(j,a,w)$, se determinan en el mercado denominado \textit{secundario}. Estos son un resultado endógeno del modelo, pues se ajustan para igualar la cantidad de hogares que quieren comprar a la de aquellos que quieren vender el mismo tipo de coche. La distribución de hogares en cada estado $(j,a,w)$ es endógena y estacionaria. Los precios del mercado secundario y la distribución estacionaria de hogares constituyen el equilibrio del modelo donde ambos cumplen con el vaciado del mercado secundario y la decisión óptima de los consumidores.
+
+\section{Modelo base: Gillingham (2021)}
+
+El modelo de \textcite{Gillingham2022} describe una economía de horizonte infinito en la que hogares heterogéneos compran, conservan, venden y desechan coches, y en la que los precios de los coches usados se determinan en equilibrio. Su objetivo es explicar las tenencias y los intercambios de coches observados en Dinamarca y usar el modelo para evaluar políticas, en particular el impuesto al registro de coches nuevos. Lo describimos con detalle porque nuestro modelo conserva toda su estructura y solo le agrega el estado del coche y la decisión de repararlo.
+
+Coches y estados. Cada coche se caracteriza por su marca $j$ y su edad $a$. El estado de un hogar al inicio del periodo es el coche que tiene, $(j,a)$, o el estado sin coche $\emptyset$. Las diferencias permanentes entre coches vienen solo de la marca; las que cambian en el tiempo dependen solo de la edad. Dos coches de la misma marca y edad son idénticos y tienen el mismo precio $P_{ja}$.
+
+Secuencia dentro del periodo. Al inicio de cada año el hogar decide entre conservar su coche, deshacerse de él y quedarse sin coche, o cambiarlo por otro, nuevo o usado, de cualquier marca y edad. Si se deshace del coche, decide además si lo vende en el mercado secundario o lo manda a la chatarra. El intercambio ocurre al inicio del periodo y el coche se usa durante el resto del año. Al pasar el año, el coche envejece un periodo. Con una probabilidad que crece con la edad sufre un accidente con pérdida total, y entonces pasa directamente a la edad terminal $\bar a$, en la que sale del mercado. Así, un coche sale del mercado por tres vías: llega a la edad máxima, tiene un accidente o su dueño decide chatarrizarlo.
+
+Preferencias. La utilidad es cuasilineal: el hogar obtiene un flujo de utilidad por usar su coche, que cae con la edad, y paga en utils los gastos netos de comprar y vender, multiplicados por su utilidad marginal del dinero $\mu_\tau$. Hogares con $\mu_\tau$ más alta son más sensibles al precio, es decir, más pobres. Al intercambiar se pagan costos de transacción: uno para quien compra y otro para quien vende. Además, cada decisión recibe un choque idiosincrático con distribución de valor extremo generalizado (logit anidado). En el árbol de decisión, los nidos agrupan las opciones parecidas: conservar frente a intercambiar, la marca y la edad del coche que se compra, y vender frente a chatarrizar. Estos choques representan todo lo que el modelo no observa del hogar o del coche, incluidos los costos de inspección y reparación al momento de vender.
+
+Mercados y precios. El modelo es una pequeña economía abierta. Los coches nuevos se ofrecen con oferta perfectamente elástica a un precio fijo $\overline P_j$, y la chatarra tiene una demanda perfectamente elástica al precio $\underline P_j$. Lo único endógeno son los precios de los usados, $P_{ja}$. Cada hogar resuelve su problema dinámico dados esos precios, y de ahí salen la demanda de cada coche usado (quienes quieren comprarlo) y su oferta (quienes lo venden en vez de conservarlo o chatarrizarlo).
+
+Equilibrio. El concepto de equilibrio es estacionario, siguiendo el \textit{stationary flow equilibrium} de Rust. Un equilibrio es un vector de precios $P$ y una distribución de hogares sobre los coches $q$ tales que (i) cada hogar decide de forma óptima dados los precios, (ii) los precios de los coches usados vacían el mercado secundario y (iii) la distribución $q$ es estacionaria. Este modelo genera una dinámica rica representativa del mercado secundario: los hogares ricos compran coches nuevos y los venden a los pocos años a hogares algo más pobres, que a su vez los venden a hogares aún más pobres, quienes los conservan hasta que se descomponen o los chatarrizan. Con tipos de hogares heterogéneos, cada tipo tiene su propio problema dinámico, pero todos enfrentan los mismos precios.
+
+Estimación. Los datos daneses registran, para todos los hogares, qué coche tienen y cómo cambian de coche de un año a otro, pero no los precios de los usados ni la causa por la que un coche sale del mercado (accidente o chatarreo voluntario). Por eso, la probabilidad de que un coche desaparezca es una mezcla de las dos causas. Los autores estiman por máxima verosimilitud con un punto fijo anidado: en cada evaluación resuelven, para cada tipo, la ecuación de Bellman y los precios de equilibrio. Los precios de los usados no se observan; se tratan como funciones implícitas de los parámetros. Los identifican los precios observados de los nuevos y de la chatarra, que acotan a los usados, junto con las restricciones que el equilibrio impone sobre las transiciones de cada tipo de hogar.
+
+Inspecciones y reparación. En Dinamarca los coches viejos deben pasar una inspección cada dos años, y en los datos la chatarrización forma un zig-zag: los coches de edad par se chatarrizan más. Gillingham et al.\ lo capturan con un costo del vendedor más alto en los años de inspección y lo interpretan como el costo de reparar el coche para aprobarla. Es decir, en su modelo la reparación existe, pero solo de forma implícita: como un costo de transacción o como parte de los choques idiosincráticos, nunca como una decisión que cambie el estado del coche. El artículo incorpora además la decisión de cuántos kilómetros manejar; nosotros la dejamos implícita en el flujo de utilidad.
+
+Como el estado del coche es solo $(j,a)$, todos los coches de la misma marca y edad son iguales: el modelo no tiene heterogeneidad de calidad dentro de una edad, y la probabilidad de accidente depende solo de la edad. Esto tiene dos consecuencias. Primero, el hogar no puede invertir en su coche para alargar su vida. Segundo, los coches que sobreviven y los que se venden no se seleccionan por su calidad: si en la realidad los hogares reparan, los coches que llegan a edades altas están en mejor estado que el promedio, y el modelo atribuye ese efecto a las preferencias por edad, a la curva de accidentes y a los costos de transacción. Nuestro modelo conserva toda la estructura anterior (las mismas decisiones de intercambio, los mismos nidos, los precios de nuevos y chatarra exógenos y el mismo concepto de equilibrio) y agrega dos elementos: un estado continuo del coche, el coeficiente de avería $w$, que mueve la probabilidad de accidente y la utilidad, y la decisión de reparar, que baja $w$ a un precio $R_{ja}$. La reparación no se observa en los datos, así que la identificamos con la estrategia de \textcite{HuXin2024}. Con esto, el modelo de Gillingham et al.\ es un caso particular del nuestro, sin desgaste ni reparación, y lo usamos como punto de comparación en el Monte Carlo.
+
+
+
 
 
 
@@ -695,9 +729,9 @@ Como no observamos los precios de los usados, los costos de transacción del com
 
 \chapter{Equilibrio simulado}
 
-Generamos 3 equilibrios de una economía con dos marcas de coches, $J=2$ (las marcas ``light brown'' y ``heavy brown'' de Gillingham et al., 2022), edad máxima $\bar{a}=25$, $\beta=0.95$ y 2 tipos de consumidores $\tau \in\{1,2\}$ (los hogares ``Low WD, Couple, Poor'' y ``Low WD, Single, Poor'' de Gillingham), con la misma masa, $f_1=f_2=1/2$.
+Generamos 3 equilibrios de una economía con dos marcas de coches, $J=2$ (las marcas ``light brown'' y ``heavy brown'' de Gillingham et al., 2022), edad máxima $\bar{a}=25$, $\beta=0.95$ y 2 tipos de consumidores $\tau \in\{1,2\}$ (los hogares ``Low WD, Couple, Poor'' y ``Low WD, Single, Poor'' de Gillingham), con la misma masa, $f_1=f_2=1/2$. Es una economía simulada asemejándose a la simulación de \textcite{Gillingham2022}.
 
-El grid del coeficiente de avería tiene $W=71$ puntos en $[-3,\,2.25]$ con paso $\Delta=\sigma_\eta/2=0.075$. Con este paso la varianza discretizada de $\eta$ sale inflada solo 2\% ($\sigma_\eta^2+\Delta^2/12$), así que los momentos de la mezcla con los que se separa la reparación casi no se deforman. El rango cubre la dispersión de $w$ en todas las edades, y verificamos en cada equilibrio que la masa de coches en los dos puntos extremos sea menor a 0.5\% \footnote{Nota al asesor: Esta calibración la deje corriendo con Claude Code para encontrar algun nivel de grid que resuelva el modelo, pero que no sea tan pesado de calcular. No sé si tomar otro criterio, me pareció razonable lo del criterio del delta, pero no tengo una justificación clara del rango de w}. Con esto, cada tipo tiene $n=J(\bar{a}-1)W+J+1=3{,}411$ estados y cada régimen tiene $J(\bar{a}-1)W=3{,}408$ precios.
+El grid del coeficiente de avería tiene $W=71$ puntos en $[-3,\,2.25]$ con paso $\Delta=\sigma_\eta/2=0.075$, de tal forma que se aprecie granularidad en la distribución. El rango cubre la dispersión de $w$ en todas las edades, y verificamos en cada equilibrio que la masa de coches en los dos puntos extremos sea menor a 0.5\%. Con esto, cada tipo tiene $n=J(\bar{a}-1)W+J+1=3{,}411$ estados y cada régimen tiene $J(\bar{a}-1)W=3{,}408$ precios.
 
 Los tres equilibrios corresponden a $M=3$ regímenes de precios de reparación, $R_m=R\,e^{\zeta_m}$ con $\zeta_m\in\{-0.3,\,0,\,0.3\}$: un mercado con reparación barata, el mercado base y uno con reparación cara. Hu \& Xin (2024) necesitan al menos dos; el tercero, central, permite revisar la forma de la respuesta de la reparación a su precio y es la calibración base que reportamos. Los precios de reparación son
 $$R_{\text{LB},a}=4+0.1(a-1)+6\,e^{-(a-1)/4},\qquad R_{\text{HB},a}=16.6,$$
@@ -751,9 +785,85 @@ Algunas de las calibraciones propias merecen explicación. El efecto de reparar 
 Con estos parámetros, el equilibrio del régimen base debe dar precios promedio por marca y edad que caigan de forma parecida a los de Gillingham et al. (2022), y una distribución de coches por marca y edad también parecida, promediando sobre $w$. No buscamos reproducir exactamente a Gillingham, pues la reparación cambia la economía.
 
 
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{figuras/fig9_desgaste_edad}
+\caption{Desgaste medio por edad en la distribución estacionaria verdadera, con una banda de $\pm 1$
+desviación estándar del desgaste entre los coches de esa edad.}
+\label{fig:desgaste_edad}
+\end{figure}
+
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{figuras/fig8_reparar_desgaste}
+\caption{Probabilidad verdadera de reparar como función del desgaste, a edad 8, en cada régimen. El
+punto marca el desgaste medio y la tasa promedio de los coches de esa marca y edad en cada régimen.}
+\label{fig:reparar_desgaste}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{figuras/fig10_precios_verdad}
+\caption{}
+\label{fig:precios_verdad}
+\end{figure}
+
+
+
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{figuras/fig11_distribucion_verdad}
+\caption{}
+\label{fig:distribucion_verdad}
+\end{figure}
+
+
+
+
+% \begin{figure}[H]
+% \centering
+% \includegraphics[width=\textwidth]{figuras/fig12_ccp_niveles}
+% \caption{}
+% \label{fig:ccp_niveles}
+% \end{figure}
+
+
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{figuras/fig13a_ccp_mantener}
+\caption{}
+\label{fig:ccp_mantener}
+\end{figure}
+
+
+
+
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{figuras/fig13b_ccp_vender}
+\caption{}
+\label{fig:ccp_vender}
+\end{figure}
+
+
+
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{figuras/fig13c_ccp_chatarrizar}
+\caption{}
+\label{fig:ccp_chat}
+\end{figure}
+
+
+
 \section{Cálculo del equilibrio}
 
-Para cada régimen resolvemos el equilibrio con heterogeneidad hasta que el residuo sea menor a $10^{-9}$. Con $J=2$, $\bar{a}=25$, dos tipos y $W=71$, el sistema tiene $2\times3{,}411+3{,}408=10{,}230$ incógnitas por régimen. Las celdas $(j,a,w)$ en las que casi no hay oferta tienen precios sombra con poco significado económico, así que reportamos solo estadísticas ponderadas por la masa de coches.\footnote{Esto es normal cuando hay muchas celdas sin demanda, me preocupa un poco, no lo discutimos en su momento.}
+Para cada régimen resolvemos el equilibrio con heterogeneidad hasta que el residuo sea menor a $10^{-9}$. Con $J=2$, $\bar{a}=25$, dos tipos y $W=71$, el sistema tiene $2\times3{,}411+3{,}408=10{,}230$ incógnitas por régimen. Las celdas $(j,a,w)$ en las que casi no hay oferta tienen precios sombra con poco significado económico, así que reportamos solo estadísticas ponderadas por la masa de coches.
 
 
 \chapter{Diseño de Monte Carlo}
@@ -808,7 +918,7 @@ En la siguiente sección presentamos los resultados de nuestro Monte Carlo.
 
 
 
-Los tres diseños de nuestro modelo y el modelo de \textcite{Gillingham2022} se estimaron en mil replicas, a continuación los resultados y el análisis de los sesgos.
+Los tres diseños de nuestro modelo y el modelo de \textcite{Gillingham2022} se estimaron en mil replicas. Convergieron... .A continuación los parámetros y equilibrios estimados.
 
 
 \section{Estimación de parámetros estructurales por diseño}
@@ -831,7 +941,7 @@ En cuanto a los costos de transacción, como muchos hogares conservan sus coches
 \label{fig:dispersion_comun}
 \end{figure}
 
-En los parámetros propios del modelo, el sesgo naturalmente aumenta en el diseño 3; sin embargo, el de mayor sesgo, el parámetro de desutilidad del desgaste $u_w$, tiene un sesgo de -0.6\% (figura\ref{tab:mc-propios}). Todos los parámetros se recuperan sin sesgo hasta un 1\% de confianza.
+En los parámetros propios del modelo, el sesgo naturalmente aumenta en el diseño 3; sin embargo, el de mayor sesgo, el parámetro de desutilidad del desgaste $u_w$, tiene un sesgo de -0.5\% (figura 7.2). Todos los parámetros se recuperan sin sesgo hasta un 1\% de confianza.
 
 \input{tablas/tab_propios}
 
@@ -843,27 +953,30 @@ En los parámetros propios del modelo, el sesgo naturalmente aumenta en el dise�
 \label{fig:dispersion_propio}
 \end{figure}
 
-\section{Equilibrio estimado}
+\section{Equilibrios estimados}
 
 
-Los precios son resultados endógenos de ámbos modelos. Los modelos con reparación recuperan los precios verdaderos; sin embargo, los precios estimados de \textcite{Gillingham2022} subestiman los precios. Esto se debe a que la reparación mantiene alto el valor de los automóbiles en general, vemos en los coches HB que el precio se mantiene un poco a partir de la edad 15 a un nivel más alto que en \textcite{Gillingham2022}, dinámica que podemos observar en el mundo real con coches de larga vida util porque son fáciles de reparar (HB tiene costo de reparación fijo). Los parámetros que estima Gillingham, como le atribuyen todo el peso a la edad, los precios que se racionalizan busquen ajustarse en este respecto sin tomar en cuenta heterogeneidad. Sumado a esto, los modelos que siguen en el mercado tienen un desgaste muy bajo y sus dueños se esmeran por seguir reparándolo, lo que aumenta su valor. 
+Los precios son resultados endógenos de ámbos modelos. Los modelos con reparación recuperan los precios verdaderos; sin embargo, los precios estimados de \textcite{Gillingham2022} subestiman los precios. Esto se debe a que la reparación mantiene alto el valor de los automóbiles en general, vemos en los coches HB que el precio se mantiene un poco a partir de la edad 15 a un nivel más alto que en \textcite{Gillingham2022}, dinámica que podemos observar en el mundo real con coches de larga vida util porque son fáciles de reparar (HB tiene costo de reparación fijo). Los parámetros que estima Gillingham, como le atribuyen todo el peso de la heterogeneidad en el desgaste a la edad, generan precios que racionalizan dicha limitación, lo que los lleva a bajar con mayor velocidad. 
 
-Con cada régimen observamos distintas dinámicas. Cuando la reparación es barata, más coches sobreviven en edad mediana al igual que valen más; sin embargo, en edades altas el patrón se invierte, pues con reparación cara hay menos coches viejos, lo que disminuye la oferta y aumenta su precio.
+Como observamos en el equilibrio simulado, los modelos que siguen en el mercado tienen un desgaste muy bajo, lo que aumenta su valor en utils. Cuando la reparación es barata, más coches sobreviven en edad mediana al igual que valen más; sin embargo, en edades altas el patrón se invierte, pues con reparación cara hay menos coches viejos y, aquellos que sobreviven son de alta calidad, lo que disminuye la oferta y aumenta su precio. El aumento en el precio por falta de oferta puede ser tal que aparezcan coches más caros en promedio en edades más altas que en edades más jóvenes, traido por la heterogeneidad de desgaste.
 
 \begin{figure}[H]
 \centering
 \includegraphics[width=\textwidth]{figuras/fig4_precios}
-\caption{}
+\caption{Precio promedio del coche usado por edad y por régimen. Banda guinda clara: equilibrio verdadero.
+Líneas: media entre réplicas del precio de equilibrio en $\hat\theta$; sombreado: percentiles
+2.5--97.5 entre réplicas (diseño 3 y Gillingham).}
 \label{fig:precios}
 \end{figure}
 
-La distribución de hogares generada por el diseño de \textcite{Gillingham2022} se ajusta perfectamente, pues estos son los datos a los que se ajusta más el modelo al ser observables. 
+La distribución de hogares generada por el diseño de \textcite{Gillingham2022} se ajusta a la distribución total de la población (suma ponderada de la distribución de cada régimen). Esto sucede porque el modelo de \textcite{Gillingham2022} obtiene la distribución estacionaria de la distribución observada, así que se ajusta perfectamente a esta a costa del sesgo en los demás aspectos del modelo. 
+
+En el régimen con reparación cara vemos que hay una mayor masa de hogares con coches nuevos, especialmente de HB. Esto se debe a que muchos hogares prefieren comprar nuevo al querer un coche en lugar de adquirir uno de segunda mano con mayor desgaste y costos implícitos de mantenerlo. Como LB tiene costos de reparación más caros en edades tempranas y se abarata en edades medianas, vemos que las diferencias de la masa de hogares se presenta en edades altas donde la heterogeneidad en el desgaste (traída por el régimen) se empieza a hacer notoria.
 
 \begin{figure}[H]
 \centering
 \includegraphics[width=\textwidth]{figuras/fig5_poblacion}
-\caption{Distribución estacionaria de coches por marca y edad en el régimen base: masa de hogares que
-empieza el año con un coche $(j,a)$.}
+\caption{Distribución estacionaria de coches por marca y edad en cada régimen. Se agrupa a toda la población total y no se desagrega por tipo de hogar.}
 \label{fig:poblacion}
 \end{figure}
 
@@ -872,70 +985,77 @@ empieza el año con un coche $(j,a)$.}
 
 \section{Estimación de reparación no observada}
 
-Como hemos mencionado, estimar la probabilidad de reparar cuando no es observada es uno de los objetivos del presente trabajo. Al adaptar la estrategia de identificación de \textcite{HuXin2024} a un equilibrio en el mercado secundario de coches, logramos identificar la reparación al considerar cada 
+Como hemos mencionado, estimar la probabilidad de reparar cuando no es observada es uno de los objetivos del presente trabajo. Al adaptar la estrategia de identificación de \textcite{HuXin2024} a un equilibrio en el mercado secundario de coches, logramos identificar la reparación al aprovechar la variación del desgaste observado en mercados con distintos precios de reparación. Como nuestro regímenes de reparación son distintos únicamente en niveles, observamos un cambio parecido en la probabilidad de reparar generada por el modelo.
+
+En la figura 7.5, vemos como la probabilidad de reparar tiene una tendencia a la baja en el modelo HB con costos de reparación fijo, es decir, el modelo con los actuales parámetros predice que los hogares reparan más al inicio y menos al final de la vida. En el modelo LB que cuenta con precios de reparación en forma de U, vemos una dinámica distinta: los hogares repararan más alrededor del año 5 y subsecuentemente se repara menos. Como en este modelo los precios de reparación son conocidos por los hogares, estos toman sus decisiones en el momento óptimo para reparar y prevenir mayor desgaste.
 
 \begin{figure}[H]
 \centering
 \includegraphics[width=\textwidth]{figuras/fig6_reparar_edad}
-\caption{}
+\caption{Probabilidad de reparar por edad, verdadera y en el equilibrio de cada diseño estimado, con los
+tres regímenes de precio en el mismo eje. La banda ancha y clara es la verdad.}
 \label{fig:reparar_edad}
 \end{figure}
+
+\subsection{Mezcla observada}
+
+La estrategia de identificación busca separar la mezcla del desgaste observado, para esto debemos ver empíricamente alguna diferencia entre los regímenes de reparación. En este caso debemos ver que, a más alto costo de reparación, menos hogares reparan y, por tanto, la distribución del desgaste mueva su media a un desgaste más alto, y viceversa. De lo contrario, nuestro modelo daría resultados conflictivos como voltear el signo del efecto de reparar en el desgaste. Al partir de una simulación, este supuesto se cumple por construcción, aquí reportamos la distribución observada de un coche en edad mediana con nivel de desgaste neutro.
+
 
 
 \begin{figure}[H]
 \centering
 \includegraphics[width=\textwidth]{figuras/fig7a_mezcla_observada}
-\caption{}
+\caption{Distribución observada del desgaste del año siguiente, $f(w'\mid w)$, para un mismo estado (light brown, edad 8, $w=0$) en los tres regímenes de precio de reparación.}
 \label{fig:mezcla}
 \end{figure}
+
 
 
 
 \begin{figure}[H]
 \centering
 \includegraphics[width=\textwidth]{figuras/fig7b_componentes}
-\caption{}
+\caption{La misma distribución separada según la decisión de reparar, que el econometrista no ve y la suma ponderada por la probabilidad de ambas, que es la curva de la figura~\ref{fig:mezcla}.}
 \label{fig:componentes}
 \end{figure}
 
 
-\begin{figure}[H]
-\centering
-\includegraphics[width=\textwidth]{figuras/fig8_reparar_desgaste}
-\caption{}
-\label{fig:componentes}
-\end{figure}
-
-% \begin{figure}[H]
-% \centering
-% \includegraphics[width=\textwidth]{figuras/fig8_reparar_desgaste}
-% \caption{}
-% \label{fig:rep_desgaste}
-% \end{figure}
 
 
+\chapter{Limitaciones y extensiones}
 
-\chapter{Limitaciones}
+El presente trabajo es un primer acercamiento para agregar la reparación a un modelo de elección discreta; sin embargo, el modelo teórico actual cuenta con limitaciones y, en respuesta a algunas, extensiones que podrían mejorarlo. En primer lugar está el elefante en la habitación: el espacio de estados es gigantesco. A pesar de la discretización conservadora de la variable continua del desgaste, resolver el modelo toma gran poder computacional, especialmente desde un arranque no tan cercano a la verdad, otros métodos para estimarlo sin necesidad de un espacio tan grande u otras maneras de tratar estos espacios con mayor eficiencia serían un salto considerable para hacer fácil de tratar este modelo. Dentro de la misma línea, aun faltan teoremas que permitan la existencia del equilibrio estacionario con una variable continua de estado, pues en nuestro modelo teórico, al discretizar el desgaste se le deja de dar un tratamiento especial como variable continua y se inserta dentro de las otra matrices de transición que, de otra manera, tendrían entradas infinitas.
 
+En segundo lugar de las limitaciones están los datos necesarios para identificar el modelo. Una ventaja de otros modelos con un equilibrio en el mercado de coches es la practicidad de la estimación a partir de datos agregados \parencite{Gillingham2022,BLP1995}; sin embargo, nuestro modelo exige un dato difícil de conseguir: el desgaste por marca y año de coche. Estos datos pueden ser accesibles para empresas privadas que compran, reparan y venden coches, donde el modelo podría adaptarse a esta información parcial; sin embargo, un investigador puede estar limitado por la poca disponibilidad de este dato.
+
+En la parte teórica, el desgaste evoluciona de acuerdo a una regla de transición fija y el precio de reparación es independiente de esta. La independencia es necesaria para que el precio de reparación funcione como restricción de exclusión, lo cual es defendible mientras la oferta sea la determinante de la variación en este. Sin embargo, hay varias preocupaciones que pueden hacer más débil o romper la identificación: 1) correlación del precio de reparación $R$ y el efecto de la reparación $\kappa$ como en reparaciones baratas y caras, esto podría atenderse añadiendo distintas formas de reparación y requiere más trabajo en el modelo teórico, así como distintos tipos de desgaste $w$; 2) el desgaste anual de los coches puede depender del precio de reparación, a reparación más barata los coches podrían manejarse más de lo normal, generando dinámicas de riesgo moral\footnote{Esta dinámica puede apreciarse en coches que son comúnmente de uso intensivo, i.e. modelos para servicios de transporte como taxis. En México, el ejemplo clásico de esto sería el Tsuru de Nissan.} y perturbando nuestra estrategia de identificación pues $R$ se debilita como restricción de exclusión; 3) la necesidad de regímenes distintos de reparación aumenta el riesgo de factores regionales que cambian la regla de transición del desgaste; diferente clima, calles, tiempos de trayecto, etc, pueden cambiar los parámetros estructurales que, en el presente trabajo, se asumen como iguales; 4) en nuestro modelo, el precio de reparación es exógeno; sin embargo, la demanda de la reparación, función de la velocidad del desgaste, modelos en circulación, etc, es un determinante de los precios en este mercado; hace falta trabajo que modele al mismo tiempo el mercado de reparaciones y logre aislar la variación por parte de la oferta para fortalecer la identificación; 5) al observar varios años de datos, podrían surgir cambios en el desgaste de los coches en el tiempo que rompan la regla de transición fija del desgaste, así como el efecto de reparar. Nuestra identificación se fortalece mientras una parte importante de la variación en $R$ provenga de choques conocidos a la oferta y no por el lado de la demanda.
+
+Otra limitación está en cómo concebimos el desgaste. Nuestro modelo genera hogares que reparan de tal manera que acumulan desgaste negativo (en los coches nuevos en HB y la mitad de la vida de LB), pero las reparaciones muchas veces son situacionales y heterogéneas. El modelo podría extenderse a considerar accidentes reparables aleatorios o parámetros que simulen desgaste comparable con una compostura en ciertas edades donde es común donde nuestra estrategia de identificación puede debilitarse o romperse.
+
+En tanto a las extensiones, en el modelo econométrico de \textcite{HuXin2024} permite varios niveles a la decisión no observada, observación parcial de esta decisión\footnote{Esta en especial es relevante para este modelo, pues sumado a la reparación informal, gran parte se realiza también en agencias de coches que tienen seguimiento de lo realizado.}, reglas de transición no paramétricas y modelos de horizonte finito, adiciones relevantes para la reparación. El modelo podría beneficiarse de mayor cantidad de datos como el odometro, gasto en reparación por tipo de hogar, entre otras. 
+
+Hay extensiones que responden a la generación de contrafactuales para los que puede ser usado este modelo. Como en el artículo de \textcite{Gillingham2022}, podemos incluir política fiscal en forma de subsidios e impuestos a los precios de reparación para modificar la vida útil y cantidad en circulación de modelos con altas emisiones de carbono. Podriamos extender el modelo del lado del productor donde los precios de reparación son influenciados por productores intentando matar el mercado secundario, introduciendo obsolescencia programada.
 
 
 \chapter{Conclusiones}
 
+Realizamos un modelo dinámico de elección discreta donde la reparación es una decisión endógena del hogar, así como una estrategia de identificación cuando esta decisión es observada. La reparación es un componente central en los mercados secundarios de los bienes durables pues determinan su valor y tienen la capacidad de alargar o acortar la vida útil de un bien durable. Nuestro modelo predijo, bajo parámetros iguales, precios más altos en el mercado secundario a comparación de un modelo sin reparación \parencite{Gillingham2022}. Así mismo, el modelo brinda dinámicas no apreciadas en un mercado a la \textcite{Gillingham2022} gracias a la heterogeneidad del desgaste, tales como: selección de coches de mejor calidad en edades avanzadas, tiempos óptimos para aplicar reparación, el precio de reparación como deshabilitador del mercado secundario, entre otras más.
+
+Nuestra estrategia de identificación basada en \textcite{HuXin2024} logra recuperar sin sesgo la decisión no observada, dando un primer acercamiento a a metodologías y modelos que capturen esta decisión no observada tan central.
+
+Con este trabajo esperamos aportar a nuevas maneras de realizar política pública a los mercados de bienes durables, especificamente coches, para tratar problemas de importancia social como emisiones de carbono (y otras externalidades), política redistributiva sustentable, manipulación de mercados por empresas a través de precios de reparación, obsolescencia programada, derechos a reparar del consumidor, entre muchos otros temas en los cuales la reparación y sus dinámicas nos ayudan a modelar contrafactuales para informar mejor a los tomadores de decisiones. Por el lado de la industria privada, estos modelos son posiblemente adaptables para realizar valuación óptima de tanto productores del mercado primario, así como empresas de compra y venta de coches del mercado secundario.
 
 
 
-Extensiones
-\begin{itemize}
-    \item Con datos, se podría extender el modelo a decisiones parcialmente observadas de dealerships y las no observadas de informales
-    \item Diferenciar tipos de reparación y estimar la intensidad de uso
-    \item Emparejar el gasto con momentos en el modelo para mejorar estimación
-    \item Uso del odometro para complementar información asimétrica o mejorar la estimación de reparación
-\end{itemize}
 
 
 
 
 \printbibliography[title={Referencias},heading=bibintoc]
 
+\chapter{Anexos}
+
+Hola 
 
 \end{document}

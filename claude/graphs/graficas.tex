@@ -40,7 +40,7 @@ Todo está en \archivo{claude/graphs/}:
   estadísticas, dibuja las figuras, escribe las tablas y compila este documento.
 \item \archivo{figuras/}: las figuras en PDF vectorial (\archivo{fig3a_dispersion_comunes.pdf}, \archivo{fig3b_dispersion_propios.pdf}, \archivo{fig4_precios.pdf},
   \archivo{fig5_poblacion.pdf}, \archivo{fig6_reparar_edad.pdf}, \archivo{fig7a_mezcla_observada.pdf},
-  \archivo{fig7b_componentes.pdf}, \archivo{fig8_reparar_desgaste.pdf}). Están dibujadas con 6 pulgadas de
+  \archivo{fig7b_componentes.pdf}, \archivo{fig8_reparar_desgaste.pdf}, \archivo{fig9_desgaste_edad.pdf}). Están dibujadas con 6 pulgadas de
   ancho y letra de 10\,pt con \LaTeX{} (Computer Modern), para que al meterlas en la tesis a todo
   el ancho del texto la letra combine con la de la tesis.
 \item \archivo{tablas/}: \archivo{tab_comunes.tex} y \archivo{tab_propios.tex} (tablas listas para
@@ -447,6 +447,35 @@ el modelo: reparar cuesta $\mu_\tau R$ hoy y baja $w'$ en $\kappa$ sin importar 
 beneficio solo se cobra si el coche sobrevive, y la probabilidad de sobrevivir, $1-s(j,a,w)$, baja con
 el desgaste. Un coche muy desgastado probablemente se averíe antes de aprovechar la reparación. En HB con reparación cara casi nadie repara
 en ningún nivel de desgaste.
+
+%======================================================================
+\section{Figura 9: desgaste por edad}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{figuras/fig9_desgaste_edad}
+\caption{Desgaste medio por edad en la distribución estacionaria verdadera, con una banda de $\pm 1$
+desviación estándar del desgaste entre los coches de esa edad. Color y trazo: régimen de precio de
+reparación (verde continuo: barata; dorado guiones: base; guinda puntos: cara). Paneles: marcas.}
+\label{fig:desgaste-edad}
+\end{figure}
+
+\paragraph{Datos.} El equilibrio verdadero ya resuelto (\archivo{teoria/R\_LB/equilibrios.npz}); no se
+usan las réplicas. Los números quedan en \archivo{tablas/desgaste\_edad.csv}.
+
+\paragraph{Cálculo.} Con $\bar q(j,a,w)=\sum_\tau f_\tau q_\tau(j,a,w)$, la masa de coches activos al
+empezar el año, la media y la desviación estándar son las de $w$ dentro de cada $(j,a)$:
+\[
+\bar w(j,a)=\frac{\sum_w \bar q(j,a,w)\,w}{\sum_w \bar q(j,a,w)},\qquad
+\text{DE}(j,a)=\Big(\frac{\sum_w \bar q(j,a,w)\,w^2}{\sum_w \bar q(j,a,w)}-\bar w(j,a)^2\Big)^{1/2}.
+\]
+La media es la columna \texttt{w\_medio} de \texttt{by\_age}. La banda es la dispersión del estado entre
+coches, no incertidumbre de estimación. Se grafica hasta $a=23$, como la figura 6.
+
+\paragraph{Lectura.} Todos los coches nuevos nacen en el mismo $w$, así que a edad 1 la dispersión solo
+viene de un choque $\eta$; luego se abre con la edad. Reparar más barato baja el desgaste medio y la
+diferencia entre regímenes crece con la edad. Las curvas también reflejan selección: los coches muy
+desgastados se descomponen más y salen de la muestra.
 
 %======================================================================
 \section{Decisiones que tomé y dudas para ti}

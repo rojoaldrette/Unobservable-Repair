@@ -1,8 +1,8 @@
 \babel@toc {spanish}{}\relax 
-\contentsline {section}{\numberline {1}Cómo está organizada la carpeta y cómo regenerar todo}{1}{section.1}%
+\contentsline {section}{\numberline {1}Cómo está organizada la carpeta y cómo regenerar todo}{2}{section.1}%
 \contentsline {subsection}{\numberline {1.1}Para pasarlas a la tesis}{2}{subsection.1.1}%
-\contentsline {section}{\numberline {2}Fuentes de datos y muestra}{2}{section.2}%
-\contentsline {subsection}{\numberline {2.1}Archivos que se leen}{2}{subsection.2.1}%
+\contentsline {section}{\numberline {2}Fuentes de datos y muestra}{3}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Archivos que se leen}{3}{subsection.2.1}%
 \contentsline {subsection}{\numberline {2.2}Qué filas se usan}{3}{subsection.2.2}%
 \contentsline {subsection}{\numberline {2.3}Notación}{4}{subsection.2.3}%
 \contentsline {section}{\numberline {3}Tablas 1 y 2: parámetros y sus sesgos}{4}{section.3}%
@@ -35,4 +35,8 @@
 \contentsline {paragraph}{Cálculo.}{16}{section*.29}%
 \contentsline {paragraph}{Efecto de un cambio en el desgaste.}{17}{section*.30}%
 \contentsline {paragraph}{Lectura.}{17}{section*.31}%
-\contentsline {section}{\numberline {10}Decisiones que tomé y dudas para ti}{17}{section.10}%
+\contentsline {section}{\numberline {10}Figura 9: desgaste por edad}{18}{section.10}%
+\contentsline {paragraph}{Datos.}{18}{section*.33}%
+\contentsline {paragraph}{Cálculo.}{18}{section*.34}%
+\contentsline {paragraph}{Lectura.}{18}{section*.35}%
+\contentsline {section}{\numberline {11}Decisiones que tomé y dudas para ti}{19}{section.11}%

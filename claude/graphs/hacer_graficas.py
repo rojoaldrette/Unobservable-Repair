@@ -28,7 +28,7 @@ Escribe en claude/graphs/:
     tablas/tab_comunes.tex, tablas/tab_propios.tex       tablas 1 y 2
     tablas/resumen_parametros.csv                        todas las estadísticas por parámetro
     tablas/cifras.tex                                    \\newcommand con los números del texto
-    figuras/*.pdf                                        figuras 3 a 8
+    figuras/*.pdf                                        figuras 3 a 9
     graficas.pdf                                         (compila graficas.tex)
 
 Las gráficas 7 y 8 evalúan el modelo (CCPs, transición de w y distribución estacionaria)
@@ -487,6 +487,41 @@ def objetos_verdaderos():
     return cfg, reg
 
 
+def fig_desgaste_edad(cfg, reg, archivo="fig9_desgaste_edad.pdf", amax=23):
+    """Figura 9: desgaste medio por edad, E[w | j, a], con banda de ±1 D.E. de w dentro de la
+    edad, en la distribución estacionaria verdadera (coches activos al inicio del periodo,
+    tipos juntos con su peso f).  Un panel por marca, los tres regímenes en color."""
+    g = cfg.w_grid
+    filas = []
+    fig, axs = plt.subplots(1, 2, figsize=(ANCHO, 3.0), sharex=True, sharey=True)
+    for j, ax in enumerate(axs):
+        for t, tipos in enumerate(reg):
+            qa = sum(x["f"] * x["q"] for x in tipos)[j]            # (A-1, W)
+            m = (qa * g).sum(-1) / qa.sum(-1)
+            sd = np.sqrt(np.maximum((qa * g ** 2).sum(-1) / qa.sum(-1) - m ** 2, 0))
+            a = np.arange(1, len(m) + 1)
+            sel = a <= amax
+            ax.fill_between(a[sel], (m - sd)[sel], (m + sd)[sel], color=REG_COLOR[t],
+                            alpha=0.13, lw=0, zorder=1)
+            for b in (m - sd, m + sd):
+                ax.plot(a[sel], b[sel], color=REG_COLOR[t], lw=0.6, ls=REG_LINEA[t],
+                        alpha=0.7, zorder=2)
+            ax.plot(a[sel], m[sel], color=REG_COLOR[t], lw=1.7, ls=REG_LINEA[t], zorder=3,
+                    label=REG[t] if j == 0 else None)
+            filas += [dict(regimen=t, j=j, a=int(x), w_media=y, w_de=z)
+                      for x, y, z in zip(a, m, sd)]
+        ax.set_title(MARCAS_COCHE[j], loc="left", fontsize=9.5)
+        ax.set_xlabel("Edad del coche, $a$")
+    axs[0].set_ylabel(r"Desgaste, $w$ (media $\pm$ 1 D.E.)")
+    fig.tight_layout(rect=(0, 0, 1, 0.88))
+    fig.legend(loc="upper center", ncol=3, bbox_to_anchor=(0.5, 1.0))
+    fig.savefig(FIG / archivo)
+    plt.close(fig)
+    d = pd.DataFrame(filas)
+    d.to_csv(TAB / "desgaste_edad.csv", index=False, float_format="%.6g")
+    return d
+
+
 def pooled_rep(tipos):
     """Pr(r=1 | j, d, w) juntando tipos con el peso de las tenencias f_tau * h_tau(j, d, w)."""
     num = sum(t["f"] * t["hold"] * t["rep"] for t in tipos)
@@ -642,6 +677,9 @@ def main():
     pis, w_x = fig_mezcla(cfg, reg)
     pend = fig_rep_w(cfg, reg)
     print("Pi(r=1|x) por régimen:", [round(x, 3) for x in pis], "| pendientes:", pend)
+    dw = fig_desgaste_edad(cfg, reg)
+    print("desgaste por edad (base, a=1,5,10,20):")
+    print(dw[(dw.regimen == 1) & dw.a.isin([1, 5, 10, 20])].to_string(index=False))
 
     # --- cifras para el .tex
     S = stats.set_index(["estimador", "parametro"])
