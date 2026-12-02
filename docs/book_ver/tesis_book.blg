@@ -1,22 +1,23 @@
 [0] Config.pm:329> INFO - This is Biber 2.22
 [0] Config.pm:332> INFO - Logfile is 'tesis_book.blg'
-[122] biber-MSWIN64:342> INFO - === 
-[168] Biber.pm:421> INFO - Reading 'tesis_book.bcf'
-[331] Biber.pm:1002> INFO - Found 70 citekeys in bib section 0
-[349] Biber.pm:4487> INFO - Processing section 0
-[362] Biber.pm:4680> INFO - Looking for bibtex file 'referencias.bib' for section 0
-[420] bibtex.pm:1713> INFO - LaTeX decoding ...
-[512] bibtex.pm:1519> INFO - Found BibTeX data source 'referencias.bib'
-[835] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
-[836] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[836] Biber.pm:4307> INFO - Sorting list 'nyt/global//global/global/global' of type 'entry' with template 'nyt' and locale 'es-ES'
-[887] bbl.pm:676> INFO - Writing 'tesis_book.bbl' with encoding 'UTF-8'
-[918] bbl.pm:779> INFO - Output to tesis_book.bbl
-[918] Biber.pm:132> WARN - I didn't find a database entry for 'schmalensee' (section 0)
-[918] Biber.pm:132> WARN - I didn't find a database entry for 'su1975' (section 0)
-[919] Biber.pm:132> WARN - I didn't find a database entry for 'Morita Waldman 2004' (section 0)
-[919] Biber.pm:132> WARN - I didn't find a database entry for 'Morita Waldman 2010' (section 0)
-[919] Biber.pm:132> WARN - I didn't find a database entry for 'taylor 1995' (section 0)
-[919] Biber.pm:132> WARN - I didn't find a database entry for 'schneider 2012' (section 0)
-[919] Biber.pm:132> WARN - I didn't find a database entry for 'LethPetersenLowMeghir2026' (section 0)
-[919] Biber.pm:134> INFO - WARNINGS: 7
+[130] biber-MSWIN64:342> INFO - === 
+[180] Biber.pm:421> INFO - Reading 'tesis_book.bcf'
+[318] Biber.pm:1002> INFO - Found 71 citekeys in bib section 0
+[333] Biber.pm:4487> INFO - Processing section 0
+[347] Biber.pm:4680> INFO - Looking for bibtex file 'referencias.bib' for section 0
+[432] bibtex.pm:1713> INFO - LaTeX decoding ...
+[587] bibtex.pm:1519> INFO - Found BibTeX data source 'referencias.bib'
+[961] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[961] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
+[961] Biber.pm:4307> INFO - Sorting list 'nyt/global//global/global/global' of type 'entry' with template 'nyt' and locale 'es-ES'
+[1014] bbl.pm:676> INFO - Writing 'tesis_book.bbl' with encoding 'UTF-8'
+[1049] bbl.pm:779> INFO - Output to tesis_book.bbl
+[1050] Biber.pm:132> WARN - I didn't find a database entry for 'economist' (section 0)
+[1050] Biber.pm:132> WARN - I didn't find a database entry for 'schmalensee' (section 0)
+[1050] Biber.pm:132> WARN - I didn't find a database entry for 'su1975' (section 0)
+[1050] Biber.pm:132> WARN - I didn't find a database entry for 'Morita Waldman 2004' (section 0)
+[1050] Biber.pm:132> WARN - I didn't find a database entry for 'Morita Waldman 2010' (section 0)
+[1051] Biber.pm:132> WARN - I didn't find a database entry for 'taylor 1995' (section 0)
+[1051] Biber.pm:132> WARN - I didn't find a database entry for 'schneider 2012' (section 0)
+[1051] Biber.pm:132> WARN - I didn't find a database entry for 'LethPetersenLowMeghir2026' (section 0)
+[1051] Biber.pm:134> INFO - WARNINGS: 8

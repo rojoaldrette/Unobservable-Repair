@@ -1,12 +1,12 @@
 # Fdb version 4
-["biber tesis_book"] 1795998019.72172 "tesis_book.bcf" "tesis_book.bbl" "tesis_book" 1795998037.03116 0
-  "referencias.bib" 1794191817 25165 c4692f91a263434516b99eacde39a683 ""
-  "tesis_book.bcf" 1795998036 114956 f4e99df2c4fb40664d40d515a517ece0 "pdflatex"
+["biber tesis_book"] 1796186804.47259 "tesis_book.bcf" "tesis_book.bbl" "tesis_book" 1796186819.33929 0
+  "referencias.bib" 1796186781 25600 2b627813ae4bafb7e02a44cc4deac24c ""
+  "tesis_book.bcf" 1796186818 115839 a0715c8b2cd1c3672aab917d9eea4abc "pdflatex"
   (generated)
   "tesis_book.bbl"
   "tesis_book.blg"
   (rewritten before read)
-["pdflatex"] 1795998031.72103 "tesis_book.tex" "tesis_book.pdf" "tesis_book" 1795998037.03233 0
+["pdflatex"] 1796186813.26516 "tesis_book.tex" "tesis_book.pdf" "tesis_book" 1796186819.34047 0
   "c:/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1787900550 2971 def0b6c1f0b107b3b936def894055589 ""
   "c:/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1787902322 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecbx1000.tfm" 1787901685 3584 2d666ecf6d466d8b007246bc2f94d9da ""
@@ -247,6 +247,11 @@
   "c:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1787908988 5655996 795b756740562267ad2ae16e70168a76 ""
   "c:/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1787909098 3658237 2e1acd605054fdee1a110ecbd95d4442 ""
   "c:/texlive/2026/texmf.cnf" 1787908953 713 e69b156964470283e0530f5060668171 ""
+  "figuras/fig10_precios_verdad.pdf" 1796068321 433041 c846110a128b5ee3861ec90a5b44824e ""
+  "figuras/fig11_distribucion_verdad.pdf" 1796068324 441143 56c132a78f488744d30cdbf7bbee8aea ""
+  "figuras/fig13a_ccp_mantener.pdf" 1796068326 504056 5b4887c739752ef0d08b96330872c422 ""
+  "figuras/fig13b_ccp_vender.pdf" 1796068327 504321 a1ba68baa79566029117952f91da3814 ""
+  "figuras/fig13c_ccp_chatarrizar.pdf" 1796068327 502427 5d44843e2b4c5c43ecfe1ea093f615a7 ""
   "figuras/fig3a_dispersion_comunes.pdf" 1795997101 825944 18ce7b2223ae843eb61539dc4f63bc08 ""
   "figuras/fig3b_dispersion_propios.pdf" 1795997102 727559 b5238282e415aed4b3614dae4024d0f1 ""
   "figuras/fig4_precios.pdf" 1795997104 615851 3f22b137a0e2e3233640cabfe593cd82 ""
@@ -255,13 +260,14 @@
   "figuras/fig7a_mezcla_observada.pdf" 1795997114 459085 a6358fd6e5528596a2811f4951e25409 ""
   "figuras/fig7b_componentes.pdf" 1795997115 461023 f4348a906496309db5160fb9771eda61 ""
   "figuras/fig8_reparar_desgaste.pdf" 1795997115 496156 37fe2414468d952f6e9d5ea68b18db33 ""
+  "figuras/fig9_desgaste_edad.pdf" 1796013096 428223 d1c7400bed8586a805f5dace1c1cf418 ""
   "tablas/tab_comunes.tex" 1795997100 5458 a5df995f5cc0db5d48d36d6fca2e91b3 ""
   "tablas/tab_propios.tex" 1795997100 2156 aa60698b9bf37db240ae49b95e07b95d ""
-  "tesis_book.aux" 1795998036 22660 1abdd410ff0718b1fd3fd5dec8412891 "pdflatex"
-  "tesis_book.bbl" 1795998022 97756 f073ee89a9b657bf7007889e4f9e65fc "biber tesis_book"
-  "tesis_book.run.xml" 1795998036 2354 4c6b68a66ecc5cc63171994834bac093 "pdflatex"
-  "tesis_book.tex" 1795996229 104032 2854f6e3f838387ac8c00f7397adff42 ""
-  "tesis_book.toc" 1795998036 3032 b09249c9592e924478002abc68fe4a3c "pdflatex"
+  "tesis_book.aux" 1796186818 26892 4b641f319907e13095523146ccdfeb24 "pdflatex"
+  "tesis_book.bbl" 1796186807 97779 b1ae65e03ad56bd9c3d8e9ed0a79be8e "biber tesis_book"
+  "tesis_book.run.xml" 1796186818 2354 4c6b68a66ecc5cc63171994834bac093 "pdflatex"
+  "tesis_book.tex" 1796186781 125115 8458a3d01b21b39f5983b0d4499ed642 ""
+  "tesis_book.toc" 1796186818 3331 57f08466bd078729a15762c5c1abfbd4 "pdflatex"
   (generated)
   "tesis_book.aux"
   "tesis_book.bcf"

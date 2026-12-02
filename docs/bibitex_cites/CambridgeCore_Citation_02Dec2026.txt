@@ -1,0 +1,1 @@
+@book{Perzanowski_2022, place={Cambridge}, title={The Right to Repair: Reclaiming the Things We Own}, publisher={Cambridge University Press}, author={Perzanowski, Aaron}, year={2022}} <div></div>
