@@ -2,45 +2,45 @@
 \contentsline {chapter}{Resumen}{\es@scroman {i}}{}%
 \contentsline {chapter}{\numberline {1}Introducción}{1}{}%
 \contentsline {chapter}{\numberline {2}Revisión de literatura}{4}{}%
-\contentsline {section}{\numberline {2.1}Bienes durables y durabilidad}{4}{}%
-\contentsline {section}{\numberline {2.2}Mercado secundario}{5}{}%
-\contentsline {section}{\numberline {2.3}Reparación y mantenimiento}{6}{}%
+\contentsline {section}{\numberline {2.1}Equilibrio estructural del mercado de coches}{4}{}%
+\contentsline {section}{\numberline {2.2}Identificación y estimación con decisiones observadas y no observadas}{6}{}%
+\contentsline {section}{\numberline {2.3}Reparación y mantenimiento}{7}{}%
 \contentsline {section}{\numberline {2.4}Modelos dinámicos de elección discreta}{8}{}%
-\contentsline {section}{\numberline {2.5}Equilibrio estructural del mercado de coches}{8}{}%
-\contentsline {section}{\numberline {2.6}Identificación y estimación con decisiones no observadas}{9}{}%
-\contentsline {chapter}{\numberline {3}Modelo}{11}{}%
-\contentsline {section}{\numberline {3.1}Panorama general del modelo}{11}{}%
-\contentsline {section}{\numberline {3.2}Modelo base: Gillingham (2021)}{12}{}%
-\contentsline {section}{\numberline {3.3}Suposiciones clave}{14}{}%
-\contentsline {section}{\numberline {3.4}Estados y decisiones del consumidor}{16}{}%
-\contentsline {section}{\numberline {3.5}Modelo de elección dinámico de los consumidores}{19}{}%
-\contentsline {subsection}{\numberline {3.5.1}Funciones de valor por decisión}{20}{}%
-\contentsline {paragraph}{Reparación.}{20}{}%
-\contentsline {paragraph}{Intercambio.}{21}{}%
-\contentsline {subsection}{\numberline {3.5.2}El operador de Bellman}{22}{}%
-\contentsline {paragraph}{Existencia y unicidad.}{22}{}%
-\contentsline {section}{\numberline {3.6}Probabilidades}{22}{}%
-\contentsline {section}{\numberline {3.7}Equilibrio}{25}{}%
-\contentsline {subsection}{\numberline {3.7.1}Precios y distribuciones}{25}{}%
-\contentsline {subsection}{\numberline {3.7.2}Matriz de intercambio}{27}{}%
-\contentsline {subsection}{\numberline {3.7.3}Matriz de transición física}{29}{}%
-\contentsline {subsection}{\numberline {3.7.4}Matriz de transición del coeficiente de avería}{30}{}%
-\contentsline {section}{\numberline {3.8}Equilibrio con consumidores heterogéneos}{33}{}%
-\contentsline {chapter}{\numberline {4}Modelo econométrico}{34}{}%
-\contentsline {section}{\numberline {4.1}Máxima verosilimitud}{34}{}%
-\contentsline {section}{\numberline {4.2}Versión por celdas}{38}{}%
-\contentsline {section}{\numberline {4.3}Identificación de la reparación no observada}{39}{}%
-\contentsline {chapter}{\numberline {5}Equilibrio simulado}{41}{}%
-\contentsline {section}{\numberline {5.1}Cálculo del equilibrio}{50}{}%
-\contentsline {chapter}{\numberline {6}Diseño de Monte Carlo}{52}{}%
-\contentsline {section}{\numberline {6.1}Generación de los datos}{52}{}%
-\contentsline {section}{\numberline {6.2}Estimadores}{53}{}%
-\contentsline {chapter}{\numberline {7}Resultados}{55}{}%
-\contentsline {section}{\numberline {7.1}Estimación de parámetros estructurales por diseño}{55}{}%
-\contentsline {section}{\numberline {7.2}Equilibrios estimados}{59}{}%
-\contentsline {section}{\numberline {7.3}Estimación de reparación no observada}{61}{}%
-\contentsline {subsection}{\numberline {7.3.1}Mezcla observada}{62}{}%
-\contentsline {chapter}{\numberline {8}Limitaciones y extensiones}{64}{}%
-\contentsline {chapter}{\numberline {9}Conclusiones}{67}{}%
-\contentsline {chapter}{Referencias}{69}{}%
-\contentsline {chapter}{\numberline {10}Anexos}{74}{}%
+\contentsline {section}{\numberline {2.5}Bienes durables y durabilidad}{9}{}%
+\contentsline {section}{\numberline {2.6}Mercado secundario}{10}{}%
+\contentsline {chapter}{\numberline {3}Modelo}{12}{}%
+\contentsline {section}{\numberline {3.1}Panorama general del modelo}{12}{}%
+\contentsline {section}{\numberline {3.2}Modelo base: Gillingham (2021)}{13}{}%
+\contentsline {section}{\numberline {3.3}Suposiciones clave}{15}{}%
+\contentsline {section}{\numberline {3.4}Estados y decisiones del consumidor}{17}{}%
+\contentsline {section}{\numberline {3.5}Modelo de elección dinámico de los consumidores}{20}{}%
+\contentsline {subsection}{\numberline {3.5.1}Funciones de valor por decisión}{21}{}%
+\contentsline {paragraph}{Reparación.}{21}{}%
+\contentsline {paragraph}{Intercambio.}{22}{}%
+\contentsline {subsection}{\numberline {3.5.2}El operador de Bellman}{23}{}%
+\contentsline {paragraph}{Existencia y unicidad.}{23}{}%
+\contentsline {section}{\numberline {3.6}Probabilidades}{23}{}%
+\contentsline {section}{\numberline {3.7}Equilibrio}{26}{}%
+\contentsline {subsection}{\numberline {3.7.1}Precios y distribuciones}{26}{}%
+\contentsline {subsection}{\numberline {3.7.2}Matriz de intercambio}{28}{}%
+\contentsline {subsection}{\numberline {3.7.3}Matriz de transición física}{30}{}%
+\contentsline {subsection}{\numberline {3.7.4}Matriz de transición del coeficiente de avería}{31}{}%
+\contentsline {section}{\numberline {3.8}Equilibrio con consumidores heterogéneos}{34}{}%
+\contentsline {chapter}{\numberline {4}Modelo econométrico}{35}{}%
+\contentsline {section}{\numberline {4.1}Máxima verosilimitud}{35}{}%
+\contentsline {section}{\numberline {4.2}Versión por celdas}{39}{}%
+\contentsline {section}{\numberline {4.3}Identificación de la reparación no observada}{40}{}%
+\contentsline {chapter}{\numberline {5}Equilibrio simulado}{42}{}%
+\contentsline {section}{\numberline {5.1}Cálculo del equilibrio}{51}{}%
+\contentsline {chapter}{\numberline {6}Diseño de Monte Carlo}{53}{}%
+\contentsline {section}{\numberline {6.1}Generación de los datos}{53}{}%
+\contentsline {section}{\numberline {6.2}Estimadores}{54}{}%
+\contentsline {chapter}{\numberline {7}Resultados}{56}{}%
+\contentsline {section}{\numberline {7.1}Estimación de parámetros estructurales por diseño}{56}{}%
+\contentsline {section}{\numberline {7.2}Equilibrios estimados}{60}{}%
+\contentsline {section}{\numberline {7.3}Estimación de reparación no observada}{62}{}%
+\contentsline {subsection}{\numberline {7.3.1}Mezcla observada}{63}{}%
+\contentsline {chapter}{\numberline {8}Limitaciones y extensiones}{65}{}%
+\contentsline {chapter}{\numberline {9}Conclusiones}{68}{}%
+\contentsline {chapter}{Referencias}{70}{}%
+\contentsline {chapter}{\numberline {10}Anexos}{75}{}%
