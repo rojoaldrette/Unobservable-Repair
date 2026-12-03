@@ -21,6 +21,7 @@
 ]{biblatex}
 \addbibresource{referencias.bib}
 
+\newtheorem{proposicion}{Proposición}
 
 
 \title{¿Qué tanto importa la reparación? Identificación de decisiones de reparación no observadas en el mercado de coches en un modelo de elección discreta dinámico}
@@ -123,30 +124,27 @@ En el mercado de coches, los modelos estáticos de demanda de \textcite{Berry199
 A esta literatura contribuimos con un modelo dinámico de elección discreta con dos decisiones anidadas, una observada (conservar o cambiar de coche) y otra no (reparar), y con un estado continuo que la decisión no observada controla.
 
 
-\section{Bienes durables y durabilidad}
+\section{Bienes durables y mercados secundarios}
 
-La literatura teórica de bienes durables inicia con \textcite{Coase1972} quien plantea que un monopolista que vende un bien durable compite consigo mismo en el futuro pues tras venderle a los consumidores con mayor disposición a pagar, este bajará el precio para venderle a los demás, los consumidores anticipan este comportamiento y se niegan a pagar precios altos hoy.
+La literatura teórica de bienes durables inicia con \textcite{Coase1972} quien plantea que un monopolista que vende un bien durable compite consigo mismo en el futuro pues tras venderle a los consumidores con mayor disposición a pagar, este bajará el precio para venderle a los demás. Los consumidores anticipan este comportamiento y se niegan a pagar precios altos hoy.
 
-El artículo de Coase introdujo al \textit{duropolista}, el agente que vende bienes durables (no perecederos), como un area de estudio dentro de Organización Industrial. El productor duropolista puede elegir la durabilidad de su producto para evitar competir consigo mismo en el futuro, \textcite{Bulow1982} muestra que el duropolista prefiere rentar a vender y que, si no puede rentar, puede producir bienes menos durables para mitigar su problema de compromiso, con ese resultado \textcite{Bulow1986} desarrolla una teoría de la obsolescencia programada donde el monopolista elige una durabilidad ineficientemente baja. Un resultado contrastante es el de \textcite{Swan1970,Swan1972} donde muestra que bajo ciertas condiciones (rendimientos constantes, unidades nuevas son sustitutos perfectos), el monopolista elige la durabilidad socialmente óptima, incluso en presencia de mercados de segunda mano, este resultado es conocido como el \textit{resultado de independencia}.
+El artículo de Coase introdujo al \textit{duropolista}, el agente que vende bienes durables (no perecederos), como un area de estudio dentro de Organización Industrial. El productor duropolista puede elegir la durabilidad de su producto para evitar competir consigo mismo en el futuro. \textcite{Bulow1982} muestra que el duropolista prefiere rentar a vender y que, si no puede rentar, puede producir bienes menos durables para mitigar su problema de compromiso. Con ese resultado \textcite{Bulow1986} desarrolla una teoría de la obsolescencia programada donde el monopolista elige una durabilidad ineficientemente baja.
 
-La obsolescencia programada es la aplicación más conocida de estas ideas. \textcite{Waldman1993,Waldman1996} la vincula con las mejoras tecnológicas y la investigación y desarrollo, \textcite{Fishman1993} argumentan que puede ser una condición del progreso tecnológico, y \textcite{LeeLee1998} distinguen la obsolescencia económica de la física. \textcite{GroutPark2005} y \textcite{Strausz2009} encuentran incentivos para la obsolescencia aun fuera del monopolio o como mecanismo para proveer calidad no observable. \textcite{Waldman2003} resume estos resultados y lo conecta con mercados reales. La evidencia empírica es más escasa: \textcite{FisherGrilichesKaysen1962} estiman los costos de los cambios de modelo en la industria automotriz, y, recientemente, \textcite{Fukasawa2025} estima un modelo dinámico estructural de oligopolio en el mercado de focos en Japón y encuentra que las empresas grandes tienen incentivos a coludirse para eliminar los focos de alta durabilidad.
+La obsolescencia programada es la aplicación más conocida de estas ideas. \textcite{Waldman1993, Waldman1996} la vincula con las mejoras tecnológicas y la investigación y desarrollo, \textcite{Fishman1993} argumentan que puede ser una condición del progreso tecnológico, y \textcite{LeeLee1998} distinguen la obsolescencia económica de la física. \textcite{GroutPark2005} y \textcite{Strausz2009} encuentran incentivos para la obsolescencia aun fuera del monopolio o como mecanismo para proveer calidad no observable. \textcite{Waldman2003} resume estos resultados y lo conecta con mercados reales. La evidencia empírica  de la obsolescencia programada es más escasa: \textcite{FisherGrilichesKaysen1962} estiman los costos de los cambios de modelo en la industria automotriz, y, recientemente, \textcite{Fukasawa2025} estima un modelo dinámico estructural de oligopolio en el mercado de focos en Japón y encuentra que las empresas grandes tienen incentivos a coludirse para eliminar los focos de alta durabilidad.\footnote{Un caso en que la obsolescencia programada no ocurre es el de \textcite{Swan1970,Swan1972}: con rendimientos constantes y unidades nuevas que son sustitutos perfectos, el monopolista elige la durabilidad socialmente óptima, incluso con mercados de segunda mano.}
 
-En esta literatura la durabilidad es, sobre todo, un atributo que elige la empresa, y en nuestro modelo la oferta de coches nuevos es exógena, así que no modelamos esa decisión. Lo que tomamos de ella es la pregunta sobre qué determina la vida y el precio de los bienes durables. Varios de sus resultados dependen, además, de cómo compiten las unidades usadas con las nuevas, por lo que iluminan parte de la importancia del mercado secundario.
+En esta literatura la durabilidad es, sobre todo, un atributo que elige la empresa, y en nuestro modelo la oferta de coches nuevos es exógena, así que no modelamos esa decisión. Lo que tomamos de ella es la pregunta sobre qué determina la vida y el precio de los bienes durables. Lo que le agregamos es que la vida de un bien no depende solo de la durabilidad que elige quien lo produce, sino también de cuánto lo repara quien lo usa, y esto último responde al precio de reparación. Varios de sus resultados dependen, además, de cómo compiten las unidades usadas con las nuevas, por lo que iluminan parte de la importancia del mercado secundario.
 
-
-
-
-\section{Mercado secundario}
-
-Los mercados secundarios cambian el problema del productor de bienes durables porque las unidades usadas compiten con las nuevas. \textcite{Rust1986} muestra las condiciones necesarias para que un monopolista intente acabar con el mercado secundario. \textcite{HendelLizzeri1999a} estudian los incentivos del productor a interfereir con el mercado secundario contrastando a \textcite{Swan1972} y construyendo sobre \textcite{Waldman1993}.
+Los mercados secundarios cambian el problema del productor de bienes durables porque las unidades usadas compiten con las nuevas. \textcite{Rust1986} muestra las condiciones necesarias para que un monopolista intente acabar con el mercado secundario. \textcite{HendelLizzeri1999a} estudian los incentivos del productor a interfereir con el mercado secundario.
 
 Cuando el vendedor conoce mejor la calidad de su bien que el comprador, aparece el problema de selección adversa de \textcite{Akerlof1970}. \textcite{HendelLizzeri1999b} muestran que, en mercados de bienes durables con un mercado de nuevos, la selección adversa no cierra el mercado de usados y sus distorsiones son menores de lo que se pensaba. \textcite{Biglaiser2020} estudian el papel de los intermediarios en la calidad de los coches usados al disminuir las asimetrías de información.
 
-En otra linea de investigación de los mercados secundarios se estudia el equilibrio con intercambio de bienes durables que se deprecian. \textcite{Rust1985} formula un modelo dinámico de equilibrio estacionario en el que un bien que se deteriora estocásticamente pasa por los mercados primario, secundario y al final se chatarriza, con información perfecta y sin costos de transacción muestra la existencia de un equilibrio estacionario donde los precios funcionan como precios sombra de un problema de \textit{paro óptimo}. \textcite{KonishiSandfort2002} ARREGLAR CITA prueban la existencia del equilibrio estacionario con costos de transacción y múltiples tipos de bienes durables. \textcite{Stolyarov2002} muestra que con costos de transacción la probabilidad de reventa es no monótona en la edad del bien para explicar los patrones de reventa de coches usados en Estados Unidos.
-
 En casi todos estos modelos la calidad de un usado está resumida por su edad o por un estado que evoluciona de forma exógena, y el dueño no puede cambiarla. Sin embargo, parte de esa calidad la produce quien mantiene el bien. Nosotros agregamos heterogeneidad dentro de cada marca y edad mediante el desgaste del coche que el dueño controla con la reparación y que se refleja en el precio. Suponemos información simétrica (el comprador observa el desgaste), por lo que no hay selección adversa; sin embargo, dejamos la literatura para tomar en cuenta el posible sesgo de su omisión y la extensión posible de nuestro modelo.
 
+En casi todos estos modelos la calidad de un usado está resumida por su edad o por un estado que evoluciona de forma exógena, y el dueño no puede cambiarla. Sin embargo, parte de esa calidad la produce quien decide realizar mantenimiento al bien. Nosotros agregamos desgaste heterogéneo dentro de cada marca y edad, que el dueño controla con la reparación y que se refleja en el precio. Suponemos información simétrica (el comprador observa el desgaste), por lo que no hay selección adversa; su omisión puede generar sesgos en nuestra estimación e incluirla es una posible extensión de nuestro modelo.
 
+\section{Contribución}
+
+En resumen, contribuimos a dos literaturas. Primero, a los modelos de equilibrio del mercado de coches: hasta donde sabemos, el nuestro es el primero en el que la reparación es una decisión explícita de los hogares, el desgaste de los coches es una variable de estado que esa decisión controla y el precio de reparación afecta, a través del desgaste, los precios de los usados, la vida útil de los coches y quién tiene qué coche. Segundo, a la identificación de decisiones no observadas: mostramos que la estrategia de \textcite{HuXin2024} se puede llevar a un modelo de equilibrio con mercado secundario, combinándola con la mezcla de motivos de salida de \textcite{Gillingham2022}, y que con ella se recuperan los parámetros y la decisión de reparar sin observarla. Como el modelo de \textcite{Gillingham2022} es un caso particular del nuestro, sin desgaste ni reparación, nos sirve además para medir el sesgo de ignorar la reparación cuando los hogares sí reparan.
 
 
 
@@ -187,7 +185,204 @@ Inspecciones y reparación. En Dinamarca los coches viejos deben pasar una inspe
 Como el estado del coche es solo $(j,a)$, todos los coches de la misma marca y edad son iguales: el modelo no tiene heterogeneidad de calidad dentro de una edad, y la probabilidad de accidente depende solo de la edad. Esto tiene dos consecuencias. Primero, el hogar no puede invertir en su coche para alargar su vida. Segundo, los coches que sobreviven y los que se venden no se seleccionan por su calidad: si en la realidad los hogares reparan, los coches que llegan a edades altas están en mejor estado que el promedio, y el modelo atribuye ese efecto a las preferencias por edad, a la curva de accidentes y a los costos de transacción. Nuestro modelo conserva toda la estructura anterior (las mismas decisiones de intercambio, los mismos nidos, los precios de nuevos y chatarra exógenos y el mismo concepto de equilibrio) y agrega dos elementos: un estado continuo del coche, el coeficiente de avería $w$, que mueve la probabilidad de accidente y la utilidad, y la decisión de reparar, que baja $w$ a un precio $R_{ja}$. La reparación no se observa en los datos, así que la identificamos con la estrategia de \textcite{HuXin2024}. Con esto, el modelo de Gillingham et al.\ es un caso particular del nuestro, sin desgaste ni reparación, y lo usamos como punto de comparación en el Monte Carlo.
 
 
+\section{Entorno y agentes}
 
+
+Consideramos un equilibrio estacionario en una economía de horizonte infinito donde se venden coches nuevos del mercado primario y posteriormente se comercian en el mercado de coches usados, comúnmente llamado mercado secundario.
+
+\textit{Coches.} Un coche activo es $(j,a,w)$, donde $j\in\{1,...,J\}$, con $J$ el número de marcas, $a\in\{1,...,\bar{a}-1\}$ la edad del vehículo y $w\in(-\infty, \infty)$ el coeficiente de avería, que llamaremos desgaste. Cuando los coches llegan a su edad $\bar{a}$, no son seguros para manejar, por tanto no se pueden vender ni comprar y deben ser desechados. Todas las diferencias persistentes en el tiempo de los coches están dadas por su marca $j$, mientras que las variantes en el tiempo están completamente determinadas por $a$ y $w$. La masa unitaria de coches en la economía está distribuida sobre los tipos posibles $(j,a,w)$.
+
+\textit{Hogares.} Hay una masa unitaria de hogares de tipos $\tau\in\{1,\dots,N_\tau\}$, con fracciones $f_\tau$, que se distinguen por su utilidad marginal del dinero, su utilidad por los coches y sus costos de compra. El tipo es persistente en el tiempo. Como en Gillingham, se asume que la utilidad marginal de un coche adicional es suficientemente pequeña para que los consumidores no tengan más de un coche.
+
+\textit{Mercados de coches nuevos y de chatarra.} El modelo se asemeja a una pequeña economía abierta donde los precios de los coches nuevos son determinados por el mercado global con una oferta infinitamente elástica a precios $\overline{P}_{j}$. Asumimos que hay una demanda infinitamente elástica para coches de cualquier edad incluyendo $\bar{a}$ por su valor de chatarrería $\underline{P}_j$, lo cual normalmente resulta en que $\forall j,a,w,\;P_{jaw}\ge \underline{P}_j$ si los costos de transacción no son muy altos. Los precios $P_{jaw}$ del mercado secundario los toman los hogares como dados en esta sección y se determinan en la sección del equilibrio.
+
+\textit{Reparación.} La reparación tiene un precio específico por marca y edad $R_{ja}$, que es el promedio del costo de una reparación de un coche e incluye desde mantenimiento hasta reparaciones mayores por avería o accidentes\footnote{Este planteamiento posiblemente se puede extender a reparación heterogénea según el modelo de \textcite{HuXin2024}; sin embargo, escapa el objetivo de la presente tesis.}. El precio de reparación es exógeno.
+
+\textit{Mercado de cohes usados.} Los coches usados $a\in\{1,\dots,\bar{a}-1\}$ son vendidos y comprados por los hogares. No hay intermediarios: los hogares intercambian directamente en un mercado competitivo, donde cada tipo de coche $(j,a,w)$ tiene un único precio $P_{jaw}$ que todos toman como dado. El desgaste $w$ lo observan tanto el comprador como el vendedor, así que no hay información asimétrica ni problema de \textit{lemons}: el precio refleja por completo el estado del coche. Esto incluye la reparación, que el econometrista no observa pero los hogares sí, a través de su efecto sobre $w$. Por tanto, la reparación se capitaliza en el precio de reventa. El intercambio tiene fricciones, que son los costos de transacción del comprador y del vendedor. Un hogar puede vender su coche y comprar otro en el mismo periodo. La oferta de coches usados está formada por los coches que los hogares venden, y la demanda por los que compran. En equilibrio estacionario, los precios $P_{jaw}$ igualan ambas para cada $(j,a,w)$ y no cambian en el tiempo.
+
+
+\section{Acciones, información y estados}
+
+El estado de un hogar al inicio de un periodo $t$ está dado por $(x,\epsilon)$, donde $x$ es $(j,a,w)$ si tiene un coche activo, $(j,\bar a)$ si su coche llegó a la edad terminal y $\emptyset$ si no tiene coche. El componente aleatorio $\epsilon$ es un vector con un elemento por cada decisión disponible en el estado $x$, y corresponde a la heterogeneidad idiosincrática en coches y consumidores del mismo tipo. El hogar conoce $x$ y $\epsilon$ cuando decide; no conoce el $\epsilon$ ni el desgaste de los periodos futuros. Los compradores observan el desgaste de los coches usados.
+
+Al inicio de cada periodo, los consumidores que tienen un coche pueden escoger entre mantenerlo, cambiarlo por otro coche o escoger la opción \textit{de afuera} para quedarse sin coche. Asumimos que el cambio sucede instantáneamente al inicio de cada periodo de forma que hacen uso de ese coche hasta el final del periodo. Al deshacerse de un coche activo, eligen entre venderlo en el mercado secundario ($D=0$) o chatarrizarlo ($D=1$)\footnote{Chatarrizar un coche activo puede convenir porque vender tiene costos de transacción; sin ellos, casi siempre convendría vender en el mercado secundario.}. El dueño de un coche terminal solo puede quedarse sin coche o comprar otro, en ambos casos chatarrizando el que tenía; un consumidor sin coche puede quedarse sin coche o comprar.
+
+Dentro de un periodo, la secuencia es la siguiente:
+\begin{enumerate}
+    \item \textbf{Inicio.} El hogar empieza el periodo en el estado $x=(j,a,w)$, en un estado terminal $(j,\bar{a})$ o sin coche.
+    \item \textbf{Etapa de cambio.} Decide mantener, cambiar o quedarse sin coche y, si se deshace de un coche activo, si lo vende o lo chatarriza. Termina con un nuevo estado $h$: un usado $(j,a,w)$, un nuevo $(j,0)$ o ningún coche.
+    \item \textbf{Reparación.} Si $h$ es un usado de edad $1\le a\le\bar{a}-2$, decide si lo repara y paga $R_{ja}$.
+    \item \textbf{Uso y transición física.} Recibe la utilidad de usar $h$ y el coche se descompone con probabilidad $s(h)$.
+    \item \textbf{Desgaste.} Si el coche sobrevive, su edad pasa a $a+1$ y su desgaste a $w'$.
+\end{enumerate}
+
+La figura~\ref{fig:decision-tree} resume las decisiones.
+
+
+\begin{figure}[htbp]
+\centering
+\begin{adjustbox}{max width=\textwidth}
+\begin{tikzpicture}[
+    grow=right,
+    level distance=3.1cm,
+    edge from parent/.style={draw, -{Stealth[scale=0.8]}, thin, gray},
+    every node/.style={
+        rectangle,
+        rounded corners,
+        draw=black!60,
+        fill=blue!5,
+        blur shadow,
+        font=\scriptsize\sffamily,
+        inner sep=4pt,
+        align=center
+    },
+    level 1/.style={sibling distance=2.2cm},
+    level 2/.style={sibling distance=1.0cm},
+    level 3/.style={sibling distance=1.0cm},
+    level 4/.style={sibling distance=0.7cm},
+]
+\node[fill=blue!20, font=\small\bfseries] {Hogar con coche}
+    child { node {Deshacerse $\emptyset$}
+        child { node[fill=blue!10] {Vender $D=0$}}
+        child { node {{Chatarrizar} $D=1$}}
+    }
+    child { node {Mantener $K$}
+        child { node[fill=red!10] {Reparar $r=1$}}
+        child { node[fill=red!10] {No reparar $r=0$}}
+    }
+    child { node {Cambiar $T$}
+        child { node {Vender $D=0$ o\\chatarrizar $D=1$\\el coche actual}
+            child { node {Comprar $(i,b,y)$ o $(i,0)$}
+                child { node[fill=red!10] {Reparar $r=1$}}
+                child { node[fill=red!10] {No reparar $r=0$}}
+            }
+        }
+    };
+\end{tikzpicture}
+\end{adjustbox}
+\caption{Árbol de decisiones para un hogar con un coche activo $(j,a,w)$. En rojo, las decisiones que el econometrista no observa. Los coches nuevos y los de edad $\bar{a}-1$ no se reparan. Comprar $(i,b.y)$ hace referencia a un coche de marca $i$, edad $b$ y desgaste $y$, mientras que $(i,0)$ refiere a un coche nuevo de marca $i$}
+\label{fig:decision-tree}
+\end{figure}
+
+
+
+\section{Tecnología: envejecimiento, avería y desgaste}
+
+Los coches aumentan determinísticamente de edad $a$ a $a+1$ cada periodo, pero pueden sufrir accidentes o averías que los saquen de circulación: con probabilidad $s$ llegan a la edad terminal $\bar a$. Los coches con edad $\bar{a}-1$ llegan con certeza a edad terminal el siguiente periodo. Los coches que llegan a la edad $\bar{a}$ por edad, accidente o avería son exógenamente desechados y desaparecen del mercado en la siguiente etapa de cambio; su dueño recibe el valor de chatarra y puede comprar otro coche en ese mismo periodo o quedarse sin coche.
+
+La probabilidad de accidente o avería depende de la marca, la edad y el desgaste de la siguiente manera
+\begin{equation}\label{eq:s}
+s(j,a,w)=\Lambda\left(\alpha_{0j}+\alpha_{1j}\,a+w\right),\qquad \Lambda(z)=\frac{1}{1+e^{-z}}
+\end{equation}
+
+
+Los dos primeros términos son el \textbf{envejecimiento no reparable} (fatiga de materiales, corrosión, tecnología vieja): dependen solo de la marca y la edad y no responden a la reparación. El coeficiente $w$ es el \textbf{desgaste reparable}, medido en log-momios: dos coches de la misma marca y edad con $w$ distinto tienen distinta probabilidad de accidente, y dos coches con el mismo $w$ y distinta edad también, porque el más viejo tiene más envejecimiento no reparable. Los coches nuevos nacen con $w=0$, que es la normalización del nivel de $w$: está anclada en el coche nuevo, que es el mismo para todos, y no en un promedio de los coches que circulan, que dependería de quién sobrevive y de cuánto se repara.
+
+El desgaste $w$ de los coches que sobreviven evoluciona según la siguiente regla de transición adaptada del modelo de \textcite{HuXin2024}
+\begin{equation}\label{eq:transicion-w}
+w_{t+1}=m(j,r_t,w_t)+\eta ,\qquad m(j,r,w)=w+\gamma_j-\kappa\, r,\qquad \eta\sim N(0,\sigma_\eta^2)
+\end{equation}
+donde $r\in\{0,1\}$ es la decisión de reparación, $\eta$ es independiente de $r$ y de todo lo demás, $\gamma_j$ es el desgaste reparable que acumula en promedio un año sin reparar y $\kappa$ es cuánto lo reduce una reparación. La edad no entra en $m$: el envejecimiento ya está en $\alpha_{1j}a$. Llamaremos $f(w'\mid j,a,w,r)$ a la densidad de $w'$ que implica esta regla; no depende de $a$, pero conservamos $a$ en la notación porque las demás transiciones sí dependen de ella. El error $\eta$ hace de $w$ una variable de estado continua. El desgaste es persistente: no hay reversión a la media.\footnote{Para resolver el modelo discretizamos $w$ en un grid de $W$ puntos $\{w_1,\dots,w_W\}$ con paso $\Delta$: la probabilidad de pasar al punto $w_k$ es la masa de $N\big(m(j,r,w),\sigma_\eta^2\big)$ en $[w_k-\Delta/2,\,w_k+\Delta/2]$, y los extremos absorben las colas. Así las integrales sobre $w'$ se vuelven sumas y vectores con $w$ como dimensión se hacen finitos. En las fronteras del grid $E[\eta\mid w]\neq0$ por el recorte, lo que viola el supuesto de \textcite{HuXin2024}; por eso elegimos el rango del grid de forma que la masa de coches en los dos puntos extremos sea despreciable.}
+
+La reparación se decide después de la etapa de cambio, con el coche que se tiene para el periodo, y la transición de $w$ se aplica al final de las demás transiciones, lo que implica que el efecto de reparación se aprecia hasta el siguiente periodo. Además, la probabilidad de accidente del periodo depende del $w$ con el que empezó el periodo y no de la reparación de ese periodo. En consecuencia, solo se pueden reparar coches usados en edad $1\le a\le\bar{a}-2$: los coches nuevos no se reparan (nacen con $w=0$) y los de edad $\bar{a}-1$ llegan a la edad terminal de todos modos.
+
+% Hola revisor, me quiero matar!! 
+
+\section{Preferencias}
+
+Los hogares tienen preferencias sobre secuencias infinitas de estados y decisiones. Un hogar de tipo $\tau$ que sigue una regla de decisión $d_t=\pi(x_t,\epsilon_t)$ obtiene
+\begin{equation}\label{eq:preferencias}
+E_0\left[\sum_{t=0}^{\infty}\beta^{t}\Big(U_\tau(x_t,d_t)+\epsilon_t(d_t)\Big)\right],
+\end{equation}
+donde $\beta\in(0,1)$ es el factor de descuento, común a todos los hogares, con el que descuentan los pagos futuros; $U_\tau(x,d)$ es la utilidad de flujo del periodo, que depende del estado y de la decisión, y $\epsilon_t(d)$ es el choque idiosincrático asociado a la decisión $d$. La esperanza se toma sobre las averías, el desgaste futuro y los choques futuros. Las preferencias son, entonces, sobre flujos descontados, y el término $\epsilon(d)$ hace que también dependan directamente de la decisión.
+
+La utilidad de flujo es cuasilineal:
+\begin{equation}\label{eq:flujo}
+U_\tau(x,d)=u_\tau(h)-\mu_\tau\big[\text{Gastos}(x,d)-\text{Ingresos}(x,d)\big]-T(x,d),
+\end{equation}
+donde $h$ es la posesión con la que termina la etapa de cambio, los gastos e ingresos son los monetarios relacionados con el mercado de coches y la reparación, y $T(x,d)$ son los costos de transacción, ya en utils.
+
+El primer término es la utilidad de tener el coche $h$ (incluido su uso) y el segundo toma en cuenta los gastos e ingresos monetarios relacionados al mercado de coches. El parámetro $\mu_\tau>0$ es una forma conveniente de capturar los efectos riqueza; se puede interpretar como la sensibilidad al gasto (más alto implica que se es más pobre). La utilidad de usar el coche durante un periodo es
+\begin{equation}\label{eq:u}
+u_\tau(j,a,w)=u_{0,\tau j}+u_{1,\tau j}\,a+u_w\,w
+\end{equation}
+donde $u_{0,\tau j}$ y $u_{1,\tau j}$ son la utilidad base y la pérdida de utilidad por edad de \textcite{Gillingham2022}, y $u_w<0$ captura que un coche más desgastado es más incómodo o requiere más mantenimiento menor. Así, reparar tiene también un beneficio inmediato, además de alargar la vida del coche. La utilidad de no tener coche se normaliza a cero.
+
+El comercio tiene fricciones en forma de costos de transacción: $T_{b,\tau}$ los costos que incurre un comprador (búsqueda, inspección, crédito, entre otros) y $T_s$ los costos que incurre el vendedor (promocionarse, inspección, entre otros). Como en Gillingham, el costo del comprador que no tenía coche, $T^{\emptyset}_{b,\tau}$, es distinto y reemplaza a $T_{b,\tau}$. Los costos totales de comprar un coche $(j,a,w)$ y vender un coche $(i,b,x)$ están dados por $\mu_\tau(P_{jaw}-P_{ibx})+T_{b,\tau}+T_s$, ya en utils. Al deshacerse de un coche por chatarrización, el precio que recibe de la chatarrería $\underline{P}_j$ está normalizado para incluir todos los costos que incurre el dueño, como el desregistro. Reparar cuesta $\mu_\tau R_{ja}$.
+
+
+\section{Problema del hogar}
+
+El hogar elige la regla de decisión que maximiza \eqref{eq:preferencias}. Esto es un problema de programación dinámica con elección discreta \parencite{Bellman1957,Rust1987}. Sea $V(x,\epsilon)$ la función de valor del hogar en el estado $(x,\epsilon)$. La forma general es
+\begin{equation}\label{eq:V}
+V(x,\epsilon)=\max_{d\in C(x)}\left[ v(x;d)+\epsilon(d) \right]
+\end{equation}
+donde $d$ es una decisión en el conjunto de elección $C(x)$, $\epsilon(d)$ es el error específico por decisión y $v(x;d)$ es la función de valor específica por decisión: la utilidad de flujo de $d$ más el valor descontado de continuar. Las \textit{funciones de valor esperado}
+\begin{equation}\label{eq:EV-def}
+EV(x)=\int_{\epsilon}V(x,\epsilon)\,g(\epsilon\mid x)\,d\epsilon
+\end{equation}
+dan el valor esperado de iniciar el periodo en el estado $x$, donde $g(\epsilon\mid x)$ es la densidad de la distribución GEV de $\epsilon$.
+
+\paragraph{Funciones de valor por decisión.} Una decisión completa $d$ especifica qué hace el hogar con el coche con el que empieza el periodo (mantenerlo o deshacerse de él vendiéndolo o chatarrizándolo), qué coche compra, si compra alguno, y si repara el coche con el que se queda. Como la reparación se decide después de la etapa de cambio y solo depende de la posesión $h$, conviene escribir el valor de cada decisión como la suma de una parte de cambio y una parte de reparación.
+
+Para un usado $h=(j,a,w)$ con $1\le a\le\bar{a}-2$, el valor de continuación de no reparar ($r=0$) o reparar ($r=1$) es
+\begin{equation}\label{eq:vr}
+\begin{aligned}
+    v_r(h)= &-\mu_\tau R_{ja}\,r+\beta\Big[s(h)\,EV(j,\bar{a})+ \\
+    & \big(1-s(h)\big)\textstyle\int f(w'\mid j,a,w,r)\,EV(j,a+1,w')\,dw'\Big],\quad r\in\{0,1\}
+\end{aligned}
+\end{equation}
+El término de accidente es el mismo independientemente de $r$, así que la decisión de reparar compara el costo de hoy, $\mu_\tau R_{ja}$, con la ganancia esperada de llegar al siguiente periodo con un coche menos desgastado: un coche que se descompone menos, que es más cómodo y que se revende más caro. Para un usado de edad $\bar{a}-1$ no hay reparación y $v_0(h)=\beta EV(j,\bar{a})$; para un nuevo $h=(j,0)$, $v_0(j,0)$ es \eqref{eq:vr} con $a=0$, $w=0$ y $r=0$.
+
+El valor de deshacerse de un coche activo $x=(j,a,w)$ vendiéndolo ($D=0$) o chatarrizándolo ($D=1$), y el de comprar la posesión $h$ y decidir $r$ sobre ella, son
+\begin{equation}\label{eq:nuB}
+\nu_0(x)=\mu_\tau P_{jaw}-T_s,\qquad \nu_1(x)=\mu_\tau\underline{P}_j,\qquad B_r(h)=u_\tau(h)-\mu_\tau P_h-T_{b,\tau}^h+v_r(h)
+\end{equation}
+donde $P_h$ es el precio del usado o del nuevo y $T_{b,\tau}^h$ es $T_{b,\tau}$ si el hogar llega con un coche y $T^{\emptyset}_{b,\tau}$ si llega sin coche. Con esto, los valores por decisión de un coche activo son
+\begin{equation}\label{eq:v-decision}
+\begin{aligned}
+v(x;K,r)&=u_\tau(x)+v_r(x) &&\text{(mantener)}\\
+v(x;\emptyset,D)&=\nu_D(x)+\beta EV(\emptyset) &&\text{(deshacerse)}\\
+v(x;T,D,h,r)&=\nu_D(x)+B_r(h) &&\text{(cambiar)}
+\end{aligned}
+\end{equation}
+Para un coche terminal no hay opción de mantener ni de vender: $v((j,\bar{a});\emptyset)=\mu_\tau\underline{P}_j+\beta EV(\emptyset)$ y $v((j,\bar{a});h,r)=\mu_\tau\underline{P}_j+B_r(h)$; para un hogar sin coche, $v(\emptyset;\emptyset)=\beta EV(\emptyset)$ y $v(\emptyset;h,r)=B_r(h)$.
+
+
+\paragraph{El operador de Bellman.} 
+Sustituyendo \eqref{eq:V} en \eqref{eq:EV-def}, la función de valor esperado debe cumplir
+\begin{equation}\label{eq:Gamma}
+EV(x)=\Gamma(EV)(x)\equiv\int_\epsilon\max_{d\in C(x)}\big[v(x;d,EV)+\epsilon(d)\big]\,g(\epsilon\mid x)\,d\epsilon,
+\end{equation}
+donde escribimos $v(x;d,EV)$ para subrayar que los valores por decisión \eqref{eq:vr}--\eqref{eq:v-decision} dependen de $EV$. El operador de Bellman $\Gamma$ toma una función $EV$ sobre los estados y devuelve otra; también depende de los precios $P$ de los usados y de los precios de reparación $R$, por lo que escribimos $\Gamma(EV;P,R)$ cuando hace falta. Trabajamos con $EV$ en lugar de $V$ porque no depende de $\epsilon$, así que su dimensión es solo la del número de estados $x$.
+
+\begin{proposicion}\label{prop:bellman}
+Sean $\beta\in(0,1)$, los precios $P$ y $R$ dados y $\epsilon$ con distribución GEV con escalas positivas. Entonces $\Gamma(\,\cdot\,;P,R)$ es una contracción de módulo $\beta$ en el espacio de funciones acotadas sobre los estados con la norma del supremo, y tiene un único punto fijo $EV^*=\Gamma(EV^*;P,R)$. La sucesión $EV_{k+1}=\Gamma(EV_k;P,R)$ converge a $EV^*$ desde cualquier $EV_0$.
+\end{proposicion}
+Es el resultado estándar de \textcite{Rust1987,Rust1994}, aplicado a nuestros valores por decisión, en los que la reparación es un nido dentro del valor de continuación. La demostración, con las condiciones de \textcite{Blackwell1965}, está en el apéndice. El punto fijo garantiza también que la estrategia óptima es estacionaria: depende solo del estado y no del tiempo.
+
+\paragraph{Probabilidades de elección.}
+Con choques GEV, la integral en \eqref{eq:Gamma} y las probabilidades de cada decisión tienen forma cerrada \parencite{McFadden1978,McFadden1981}. Se calculan con la función log-sum $I(\lambda,\chi_1,\dots,\chi_n)=\lambda\log\sum_k\exp(\chi_k/\lambda)$, que es el valor esperado del máximo dentro de un nido de escala $\lambda$. El árbol tiene en su nivel superior, con escala $\sigma$, mantener, deshacerse y cambiar; dentro de deshacerse y de cambiar, vender o chatarrizar, con escala $\sigma_D$; dentro de comprar, la marca y edad, con escala $\sigma_y$, y después el desgaste, con escala $\sigma_w$; al final, reparar, con escala $\sigma_r$. $EV(x)$ es el log-sum de los valores de \eqref{eq:v-decision} siguiendo esa estructura, y la probabilidad de una rama es la exponencial de su valor entre la exponencial del log-sum de su nido, ambas divididas entre la escala del nido. Como en \textcite{Gillingham2022}, la probabilidad de una decisión completa es el producto de las probabilidades condicionales de cada nivel del árbol.
+
+La probabilidad central para nosotros es la de reparar un usado $h$ que se puede reparar,
+\begin{equation}\label{eq:pr}
+\Pi(r=1\mid h)=\frac{\exp\big(v_1(h)/\sigma_r\big)}{\exp\big(v_0(h)/\sigma_r\big)+\exp\big(v_1(h)/\sigma_r\big)}.
+\end{equation}
+Como el valor de reparar entra de forma aditiva, esta probabilidad es la misma si el hogar mantuvo el coche o si lo acaba de comprar; del mismo modo, la de chatarrizar es la misma si el hogar se queda sin coche o compra otro. Las fórmulas completas están en el apéndice.
+
+
+\section{Mercado y agregación}
+
+Para cada tipo de hogar, las probabilidades de elección describen cómo se mueven los hogares entre estados. La distribución $q$ de los hogares sobre los estados al inicio del periodo (con $q_{jaw}$ la fracción que empieza con el coche $(j,a,w)$) cambia en tres fases. En la etapa de cambio, los hogares mantienen, venden, chatarrizan y compran coches según sus probabilidades de elección; esta fase la resume una matriz de transición $\Omega(P,R)$, que lleva la distribución al inicio del periodo a la distribución de posesiones. En la fase física, los coches se usan, envejecen y algunos se descomponen; la resume una matriz $Q$, que solo depende de las probabilidades de avería. En la fase de desgaste, el desgaste de los coches que sobreviven cambia según si se repararon; la resume una matriz $A(P,R)$, que mezcla las dos densidades $f(\cdot\mid r)$ con las probabilidades de reparar \eqref{eq:pr}. La distribución del siguiente periodo es $q\,\Omega(P,R)\,Q\,A(P,R)$.
+
+La demanda de un coche usado $(j,a,w)$, $D_{jaw}(P,q)$, es la masa de hogares que lo compran, sumando sobre los estados de los que vienen; la oferta, $S_{jaw}(P,q)$, es la masa de dueños de ese coche que se deshacen de él y lo venden en lugar de chatarrizarlo. El exceso de demanda es $ED(P,q)=D(P,q)-S(P,q)$, sumado sobre los tipos de hogar con sus pesos $f_\tau$. Las definiciones formales de $D$, $S$, $\Omega$, $Q$ y $A$ están en el apéndice.
+
+Para precios dados, $\Omega(P,R)QA(P,R)$ es una matriz estocástica de dimensión finita y, además, todas sus entradas son estrictamente positivas. Como todas las probabilidades de elección son estrictamente positivas, desde cualquier estado el hogar puede, con probabilidad positiva, quedarse sin coche, comprar un coche nuevo de cualquier marca $j$ o comprar un coche usado de cualquier tipo $(j,a,w)$. Al pasar al siguiente periodo, el coche se descompone con probabilidad $s>0$ y llega a la edad terminal, o sobrevive y su desgaste se mueve a cualquier punto de la malla de $w$ con probabilidad positiva, pues el choque $\eta$ discretizado asigna peso positivo a todos ellos. Así, desde cualquier estado se llega a cualquier otro estado en un solo periodo con probabilidad positiva. Por lo tanto, la cadena tiene una distribución invariante única $q=q\,\Omega(P,R)QA(P,R)$, a la que converge $q_0\big(\Omega(P,R)QA(P,R)\big)^k$ desde cualquier distribución inicial $q_0$ \parencite[teorema~1]{Gillingham2022}; véase también \textcite[sec.~2.2.2, teorema~1, p.~33]{LS2004}. La adición de la matriz $A$ no cambia el resultado pues es una matriz ERROR.
+
+
+\section{Equilibrio}
+
+\section{Diferencias con \textcite{Gillingham2022}}
 
 
 
