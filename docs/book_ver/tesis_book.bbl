@@ -21,25 +21,25 @@
   \datalist[entry]{nyt/global//global/global/global}
     \entry{AddaCooper2000}{article}{}{}
       \name{author}{2}{}{%
-        {{hash=0166d57132c839747ad4f6721771fe83}{%
+        {{hash=e3d2eba36c974cdd5fd631bc9cdc6d6e}{%
            family={Adda},
            familyi={A\bibinitperiod},
-           given={J.},
+           given={Jérôme},
            giveni={J\bibinitperiod}}}%
-        {{hash=1a860100163346979ad99c946c02f09d}{%
+        {{hash=7a128109efee7533fbc196953b4daad1}{%
            family={Cooper},
            familyi={C\bibinitperiod},
-           given={R.},
+           given={Russell},
            giveni={R\bibinitperiod}}}%
       }
-      \strng{namehash}{1b3362499acb2073c67cc4959edd9c67}
-      \strng{fullhash}{1b3362499acb2073c67cc4959edd9c67}
-      \strng{fullhashraw}{1b3362499acb2073c67cc4959edd9c67}
-      \strng{bibnamehash}{1b3362499acb2073c67cc4959edd9c67}
-      \strng{authorbibnamehash}{1b3362499acb2073c67cc4959edd9c67}
-      \strng{authornamehash}{1b3362499acb2073c67cc4959edd9c67}
-      \strng{authorfullhash}{1b3362499acb2073c67cc4959edd9c67}
-      \strng{authorfullhashraw}{1b3362499acb2073c67cc4959edd9c67}
+      \strng{namehash}{1388dbd5af6e2cafd7e1348987ed7daa}
+      \strng{fullhash}{1388dbd5af6e2cafd7e1348987ed7daa}
+      \strng{fullhashraw}{1388dbd5af6e2cafd7e1348987ed7daa}
+      \strng{bibnamehash}{1388dbd5af6e2cafd7e1348987ed7daa}
+      \strng{authorbibnamehash}{1388dbd5af6e2cafd7e1348987ed7daa}
+      \strng{authornamehash}{1388dbd5af6e2cafd7e1348987ed7daa}
+      \strng{authorfullhash}{1388dbd5af6e2cafd7e1348987ed7daa}
+      \strng{authorfullhashraw}{1388dbd5af6e2cafd7e1348987ed7daa}
       \field{sortinit}{A}
       \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
       \field{extradatescope}{labelyear}
@@ -56,25 +56,25 @@
     \endentry
     \entry{AguirregabiriaMira2002}{article}{}{}
       \name{author}{2}{}{%
-        {{hash=903cf5dde4d32a19890f325e75fdf15e}{%
+        {{hash=4c4159cc796ae0fbbb6baf9619dbefea}{%
            family={Aguirregabiria},
            familyi={A\bibinitperiod},
-           given={V.},
+           given={Victor},
            giveni={V\bibinitperiod}}}%
-        {{hash=635ed7ce862c1f3afed2729709fb696a}{%
+        {{hash=3c592e9073b9dbb6179f6cb0edaabfa1}{%
            family={Mira},
            familyi={M\bibinitperiod},
-           given={P.},
+           given={Pedro},
            giveni={P\bibinitperiod}}}%
       }
-      \strng{namehash}{0870631626f47886cea0174e1fad1363}
-      \strng{fullhash}{0870631626f47886cea0174e1fad1363}
-      \strng{fullhashraw}{0870631626f47886cea0174e1fad1363}
-      \strng{bibnamehash}{0870631626f47886cea0174e1fad1363}
-      \strng{authorbibnamehash}{0870631626f47886cea0174e1fad1363}
-      \strng{authornamehash}{0870631626f47886cea0174e1fad1363}
-      \strng{authorfullhash}{0870631626f47886cea0174e1fad1363}
-      \strng{authorfullhashraw}{0870631626f47886cea0174e1fad1363}
+      \strng{namehash}{1090375cc6de07c7994248ba6d2ca57a}
+      \strng{fullhash}{1090375cc6de07c7994248ba6d2ca57a}
+      \strng{fullhashraw}{1090375cc6de07c7994248ba6d2ca57a}
+      \strng{bibnamehash}{1090375cc6de07c7994248ba6d2ca57a}
+      \strng{authorbibnamehash}{1090375cc6de07c7994248ba6d2ca57a}
+      \strng{authornamehash}{1090375cc6de07c7994248ba6d2ca57a}
+      \strng{authorfullhash}{1090375cc6de07c7994248ba6d2ca57a}
+      \strng{authorfullhashraw}{1090375cc6de07c7994248ba6d2ca57a}
       \field{extraname}{1}
       \field{sortinit}{A}
       \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
@@ -84,33 +84,36 @@
       \field{labeltitlesource}{title}
       \field{journaltitle}{Econometrica}
       \field{number}{4}
-      \field{title}{Swapping the Nested Fixed Point Algorithm: A Class of Estimators for Discrete Markov Decision Models}
+      \field{title}{Swapping the Nested Fixed Point Algorithm: A Class of Estimators for Discrete {Markov} Decision Models}
       \field{volume}{70}
       \field{year}{2002}
       \field{pages}{1519\bibrangedash 1543}
       \range{pages}{25}
+      \verb{doi}
+      \verb 10.1111/1468-0262.00340
+      \endverb
     \endentry
     \entry{AguirregabiriaMira2010}{article}{}{}
       \name{author}{2}{}{%
-        {{hash=903cf5dde4d32a19890f325e75fdf15e}{%
+        {{hash=4c4159cc796ae0fbbb6baf9619dbefea}{%
            family={Aguirregabiria},
            familyi={A\bibinitperiod},
-           given={V.},
+           given={Victor},
            giveni={V\bibinitperiod}}}%
-        {{hash=635ed7ce862c1f3afed2729709fb696a}{%
+        {{hash=3c592e9073b9dbb6179f6cb0edaabfa1}{%
            family={Mira},
            familyi={M\bibinitperiod},
-           given={P.},
+           given={Pedro},
            giveni={P\bibinitperiod}}}%
       }
-      \strng{namehash}{0870631626f47886cea0174e1fad1363}
-      \strng{fullhash}{0870631626f47886cea0174e1fad1363}
-      \strng{fullhashraw}{0870631626f47886cea0174e1fad1363}
-      \strng{bibnamehash}{0870631626f47886cea0174e1fad1363}
-      \strng{authorbibnamehash}{0870631626f47886cea0174e1fad1363}
-      \strng{authornamehash}{0870631626f47886cea0174e1fad1363}
-      \strng{authorfullhash}{0870631626f47886cea0174e1fad1363}
-      \strng{authorfullhashraw}{0870631626f47886cea0174e1fad1363}
+      \strng{namehash}{1090375cc6de07c7994248ba6d2ca57a}
+      \strng{fullhash}{1090375cc6de07c7994248ba6d2ca57a}
+      \strng{fullhashraw}{1090375cc6de07c7994248ba6d2ca57a}
+      \strng{bibnamehash}{1090375cc6de07c7994248ba6d2ca57a}
+      \strng{authorbibnamehash}{1090375cc6de07c7994248ba6d2ca57a}
+      \strng{authornamehash}{1090375cc6de07c7994248ba6d2ca57a}
+      \strng{authorfullhash}{1090375cc6de07c7994248ba6d2ca57a}
+      \strng{authorfullhashraw}{1090375cc6de07c7994248ba6d2ca57a}
       \field{extraname}{2}
       \field{sortinit}{A}
       \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
@@ -125,32 +128,35 @@
       \field{year}{2010}
       \field{pages}{38\bibrangedash 67}
       \range{pages}{30}
+      \verb{doi}
+      \verb 10.1016/j.jeconom.2009.09.007
+      \endverb
     \endentry
     \entry{Akerlof1970}{article}{}{}
       \name{author}{1}{}{%
-        {{hash=a122c2a37c825dd64663fc145e7fc8bd}{%
+        {{hash=f198b417f1390a0f8ff279349b43f47d}{%
            family={Akerlof},
            familyi={A\bibinitperiod},
-           given={G.\bibnamedelimi A.},
+           given={George\bibnamedelima A.},
            giveni={G\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
       }
-      \strng{namehash}{a122c2a37c825dd64663fc145e7fc8bd}
-      \strng{fullhash}{a122c2a37c825dd64663fc145e7fc8bd}
-      \strng{fullhashraw}{a122c2a37c825dd64663fc145e7fc8bd}
-      \strng{bibnamehash}{a122c2a37c825dd64663fc145e7fc8bd}
-      \strng{authorbibnamehash}{a122c2a37c825dd64663fc145e7fc8bd}
-      \strng{authornamehash}{a122c2a37c825dd64663fc145e7fc8bd}
-      \strng{authorfullhash}{a122c2a37c825dd64663fc145e7fc8bd}
-      \strng{authorfullhashraw}{a122c2a37c825dd64663fc145e7fc8bd}
+      \strng{namehash}{f198b417f1390a0f8ff279349b43f47d}
+      \strng{fullhash}{f198b417f1390a0f8ff279349b43f47d}
+      \strng{fullhashraw}{f198b417f1390a0f8ff279349b43f47d}
+      \strng{bibnamehash}{f198b417f1390a0f8ff279349b43f47d}
+      \strng{authorbibnamehash}{f198b417f1390a0f8ff279349b43f47d}
+      \strng{authornamehash}{f198b417f1390a0f8ff279349b43f47d}
+      \strng{authorfullhash}{f198b417f1390a0f8ff279349b43f47d}
+      \strng{authorfullhashraw}{f198b417f1390a0f8ff279349b43f47d}
       \field{sortinit}{A}
       \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Quarterly Journal of Economics}
+      \field{journaltitle}{The Quarterly Journal of Economics}
       \field{number}{3}
-      \field{title}{The Market for `Lemons': Quality Uncertainty and the Market Mechanism}
+      \field{title}{The Market for \enquote{Lemons}: Quality Uncertainty and the Market Mechanism}
       \field{volume}{84}
       \field{year}{1970}
       \field{pages}{488\bibrangedash 500}
@@ -183,11 +189,9 @@
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{abstract}{This paper analyzes the identification of flow payoffs and counterfactual choice probabilities (CCPs) in single-agent dynamic discrete choice models. We develop new results on non-stationary models where the time horizon for the agent extends beyond the length of the data (short panels). We show that counterfactual CCPs in short panels are identified when induced by temporary policy changes affecting payoffs, even though the utility flows are not. Counterfactual CCPs induced by innovations to state transitions are generally not identified unless the model exhibits single action finite dependence, and the payoffs of those actions establishing single action finite dependence are known.}
       \field{journaltitle}{Journal of Econometrics}
-      \field{month}{None}
       \field{number}{2}
-      \field{title}{Identifying dynamic discrete choice models off short panels}
+      \field{title}{Identifying Dynamic Discrete Choice Models off Short Panels}
       \field{volume}{215}
       \field{year}{2020}
       \field{pages}{473\bibrangedash 485}
@@ -195,47 +199,40 @@
       \verb{doi}
       \verb 10.1016/j.jeconom.2018.12.025
       \endverb
-      \verb{urlraw}
-      \verb https://ideas.repec.org/a/eee/econom/v215y2020i2p473-485.html
-      \endverb
-      \verb{url}
-      \verb https://ideas.repec.org/a/eee/econom/v215y2020i2p473-485.html
-      \endverb
-      \keyw{Dynamic discrete choice; Identification; Conditional choice probabilities; Nonstationary models}
     \endentry
     \entry{Bakker2014}{article}{}{}
       \name{author}{4}{}{%
-        {{hash=a6c6260284704a3870f87ff2827631f9}{%
+        {{hash=5df58cbc24a3c6ed0b982ae857a4ab91}{%
            family={Bakker},
            familyi={B\bibinitperiod},
-           given={C.},
-           giveni={C\bibinitperiod}}}%
-        {{hash=3768cb3691d9f8be784a4b189ba55772}{%
+           given={C.\bibnamedelimi A.},
+           giveni={C\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=ee2b4a15025ecfaafcb95983b2d2623d}{%
            family={Wang},
            familyi={W\bibinitperiod},
-           given={F.},
+           given={Feng},
            giveni={F\bibinitperiod}}}%
-        {{hash=d6157da6350fbbd229320713328b4fe1}{%
+        {{hash=e1c721587372d2cebf6c0d04a47b3c9f}{%
            family={Huisman},
            familyi={H\bibinitperiod},
-           given={J.},
+           given={Jaco},
            giveni={J\bibinitperiod}}}%
-        {{hash=6560929953b68306b9caba17cd1e5451}{%
+        {{hash=59f7ae8e25a1982211d19c9150fff3fd}{%
            family={Hollander},
            familyi={H\bibinitperiod},
-           given={M.},
+           given={Marcel},
            giveni={M\bibinitperiod},
            prefix={den},
            prefixi={d\bibinitperiod}}}%
       }
-      \strng{namehash}{71cf1dfb799c6fb0f93eaefa860f132b}
-      \strng{fullhash}{5c728b20df347dbec049fc0bfbd657a2}
-      \strng{fullhashraw}{5c728b20df347dbec049fc0bfbd657a2}
-      \strng{bibnamehash}{5c728b20df347dbec049fc0bfbd657a2}
-      \strng{authorbibnamehash}{5c728b20df347dbec049fc0bfbd657a2}
-      \strng{authornamehash}{71cf1dfb799c6fb0f93eaefa860f132b}
-      \strng{authorfullhash}{5c728b20df347dbec049fc0bfbd657a2}
-      \strng{authorfullhashraw}{5c728b20df347dbec049fc0bfbd657a2}
+      \strng{namehash}{bff33b123aebfabf4da98a0a1f5c2971}
+      \strng{fullhash}{503e76badfb0283c49ba505eafcc447b}
+      \strng{fullhashraw}{503e76badfb0283c49ba505eafcc447b}
+      \strng{bibnamehash}{503e76badfb0283c49ba505eafcc447b}
+      \strng{authorbibnamehash}{503e76badfb0283c49ba505eafcc447b}
+      \strng{authornamehash}{bff33b123aebfabf4da98a0a1f5c2971}
+      \strng{authorfullhash}{503e76badfb0283c49ba505eafcc447b}
+      \strng{authorfullhashraw}{503e76badfb0283c49ba505eafcc447b}
       \field{sortinit}{B}
       \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
       \field{extradatescope}{labelyear}
@@ -243,31 +240,37 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Journal of Cleaner Production}
-      \field{title}{Products that Go Round: Exploring Product Life Extension through Design}
+      \field{title}{Products That Go Round: Exploring Product Life Extension through Design}
       \field{volume}{69}
       \field{year}{2014}
       \field{pages}{10\bibrangedash 16}
       \range{pages}{7}
+      \verb{doi}
+      \verb 10.1016/j.jclepro.2014.01.028
+      \endverb
     \endentry
     \entry{Bellman1957}{book}{}{}
       \name{author}{1}{}{%
-        {{hash=3acba33176d80eb086ab17c2fe94f1ee}{%
+        {{hash=7bb51e859e70aaedef4ed1f3bb67779b}{%
            family={Bellman},
            familyi={B\bibinitperiod},
-           given={R.},
+           given={Richard},
            giveni={R\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Princeton}%
       }
       \list{publisher}{1}{%
         {Princeton University Press}%
       }
-      \strng{namehash}{3acba33176d80eb086ab17c2fe94f1ee}
-      \strng{fullhash}{3acba33176d80eb086ab17c2fe94f1ee}
-      \strng{fullhashraw}{3acba33176d80eb086ab17c2fe94f1ee}
-      \strng{bibnamehash}{3acba33176d80eb086ab17c2fe94f1ee}
-      \strng{authorbibnamehash}{3acba33176d80eb086ab17c2fe94f1ee}
-      \strng{authornamehash}{3acba33176d80eb086ab17c2fe94f1ee}
-      \strng{authorfullhash}{3acba33176d80eb086ab17c2fe94f1ee}
-      \strng{authorfullhashraw}{3acba33176d80eb086ab17c2fe94f1ee}
+      \strng{namehash}{7bb51e859e70aaedef4ed1f3bb67779b}
+      \strng{fullhash}{7bb51e859e70aaedef4ed1f3bb67779b}
+      \strng{fullhashraw}{7bb51e859e70aaedef4ed1f3bb67779b}
+      \strng{bibnamehash}{7bb51e859e70aaedef4ed1f3bb67779b}
+      \strng{authorbibnamehash}{7bb51e859e70aaedef4ed1f3bb67779b}
+      \strng{authornamehash}{7bb51e859e70aaedef4ed1f3bb67779b}
+      \strng{authorfullhash}{7bb51e859e70aaedef4ed1f3bb67779b}
+      \strng{authorfullhashraw}{7bb51e859e70aaedef4ed1f3bb67779b}
       \field{sortinit}{B}
       \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
       \field{extradatescope}{labelyear}
@@ -279,30 +282,30 @@
     \endentry
     \entry{Bento2018}{article}{}{}
       \name{author}{3}{}{%
-        {{hash=5b946c17db9866db4cd57e93398afb63}{%
+        {{hash=ea7975f0f746abe13edb7aa1d4cc62fe}{%
            family={Bento},
            familyi={B\bibinitperiod},
-           given={A.},
+           given={Antonio},
            giveni={A\bibinitperiod}}}%
-        {{hash=e0974c7b47284d6610cff70b5be2af8e}{%
+        {{hash=9a9de1da8e21d7fb8dda1d6b7dc94293}{%
            family={Roth},
            familyi={R\bibinitperiod},
-           given={K.},
+           given={Kevin},
            giveni={K\bibinitperiod}}}%
-        {{hash=e7a74b00bb4d110126917f99ba78dde3}{%
+        {{hash=8f5e9860e44b36683190975009de18c7}{%
            family={Zuo},
            familyi={Z\bibinitperiod},
-           given={Y.},
+           given={Yiou},
            giveni={Y\bibinitperiod}}}%
       }
-      \strng{namehash}{1247848c46b070ac15f16953ab540cb8}
-      \strng{fullhash}{9879b8ae6de8b0501f5b65ba77dabbb2}
-      \strng{fullhashraw}{9879b8ae6de8b0501f5b65ba77dabbb2}
-      \strng{bibnamehash}{9879b8ae6de8b0501f5b65ba77dabbb2}
-      \strng{authorbibnamehash}{9879b8ae6de8b0501f5b65ba77dabbb2}
-      \strng{authornamehash}{1247848c46b070ac15f16953ab540cb8}
-      \strng{authorfullhash}{9879b8ae6de8b0501f5b65ba77dabbb2}
-      \strng{authorfullhashraw}{9879b8ae6de8b0501f5b65ba77dabbb2}
+      \strng{namehash}{8c157284413ae15e968f70df498a98c1}
+      \strng{fullhash}{39c0a7c836fb17014a1155ca1cfdc620}
+      \strng{fullhashraw}{39c0a7c836fb17014a1155ca1cfdc620}
+      \strng{bibnamehash}{39c0a7c836fb17014a1155ca1cfdc620}
+      \strng{authorbibnamehash}{39c0a7c836fb17014a1155ca1cfdc620}
+      \strng{authornamehash}{8c157284413ae15e968f70df498a98c1}
+      \strng{authorfullhash}{39c0a7c836fb17014a1155ca1cfdc620}
+      \strng{authorfullhashraw}{39c0a7c836fb17014a1155ca1cfdc620}
       \field{sortinit}{B}
       \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
       \field{extradatescope}{labelyear}
@@ -311,35 +314,38 @@
       \field{labeltitlesource}{title}
       \field{journaltitle}{The Energy Journal}
       \field{number}{1}
-      \field{title}{Vehicle Lifetime and Scrappage Behavior: Trends in the U.S. Used Car Market}
+      \field{title}{Vehicle Lifetime and Scrappage Behavior: Trends in the {U.S.} Used Car Market}
       \field{volume}{39}
       \field{year}{2018}
-      \field{pages}{159\bibrangedash 183}
-      \range{pages}{25}
+      \field{pages}{159\bibrangedash 184}
+      \range{pages}{26}
+      \verb{doi}
+      \verb 10.5547/01956574.39.1.aben
+      \endverb
     \endentry
     \entry{Berkovec1985}{article}{}{}
       \name{author}{1}{}{%
-        {{hash=1c4ab04624202ea922dfbd83f2ee5e61}{%
+        {{hash=55f9000300ed2585aac7583a0c40c619}{%
            family={Berkovec},
            familyi={B\bibinitperiod},
-           given={J.},
+           given={James},
            giveni={J\bibinitperiod}}}%
       }
-      \strng{namehash}{1c4ab04624202ea922dfbd83f2ee5e61}
-      \strng{fullhash}{1c4ab04624202ea922dfbd83f2ee5e61}
-      \strng{fullhashraw}{1c4ab04624202ea922dfbd83f2ee5e61}
-      \strng{bibnamehash}{1c4ab04624202ea922dfbd83f2ee5e61}
-      \strng{authorbibnamehash}{1c4ab04624202ea922dfbd83f2ee5e61}
-      \strng{authornamehash}{1c4ab04624202ea922dfbd83f2ee5e61}
-      \strng{authorfullhash}{1c4ab04624202ea922dfbd83f2ee5e61}
-      \strng{authorfullhashraw}{1c4ab04624202ea922dfbd83f2ee5e61}
+      \strng{namehash}{55f9000300ed2585aac7583a0c40c619}
+      \strng{fullhash}{55f9000300ed2585aac7583a0c40c619}
+      \strng{fullhashraw}{55f9000300ed2585aac7583a0c40c619}
+      \strng{bibnamehash}{55f9000300ed2585aac7583a0c40c619}
+      \strng{authorbibnamehash}{55f9000300ed2585aac7583a0c40c619}
+      \strng{authornamehash}{55f9000300ed2585aac7583a0c40c619}
+      \strng{authorfullhash}{55f9000300ed2585aac7583a0c40c619}
+      \strng{authorfullhashraw}{55f9000300ed2585aac7583a0c40c619}
       \field{sortinit}{B}
       \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{RAND Journal of Economics}
+      \field{journaltitle}{The RAND Journal of Economics}
       \field{number}{2}
       \field{title}{New Car Sales and Used Car Stocks: A Model of the Automobile Market}
       \field{volume}{16}
@@ -349,35 +355,35 @@
     \endentry
     \entry{BHHH1974}{article}{}{}
       \name{author}{4}{}{%
-        {{hash=1b411b4090e3b482a1813b888ca049db}{%
+        {{hash=2a3dfa6839fe2516eb82b962b9a81194}{%
            family={Berndt},
            familyi={B\bibinitperiod},
-           given={E.},
-           giveni={E\bibinitperiod}}}%
-        {{hash=c68fb35e07f67dbcd0afe08e0cc05709}{%
+           given={E.\bibnamedelimi K.},
+           giveni={E\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+        {{hash=cd3b1084f1792206ec36558aaeb0f838}{%
            family={Hall},
            familyi={H\bibinitperiod},
-           given={B.},
-           giveni={B\bibinitperiod}}}%
-        {{hash=4a0a0032113a38962861013d43bd45f8}{%
+           given={B.\bibnamedelimi H.},
+           giveni={B\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{hash=0ec4129ae6989de619c4b274da9caa8c}{%
            family={Hall},
            familyi={H\bibinitperiod},
-           given={R.},
-           giveni={R\bibinitperiod}}}%
-        {{hash=3dae40b9f0e7615c2ca3a6444b4a2a7a}{%
+           given={R.\bibnamedelimi E.},
+           giveni={R\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+        {{hash=e96c6b7ededa5ff40fe33d2e82914989}{%
            family={Hausman},
            familyi={H\bibinitperiod},
-           given={J.},
-           giveni={J\bibinitperiod}}}%
+           given={J.\bibnamedelimi A.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
       }
-      \strng{namehash}{0d54591553e0d13d2676c92871697936}
-      \strng{fullhash}{65bbeef7e2b9145c2e029514cbfcfaab}
-      \strng{fullhashraw}{65bbeef7e2b9145c2e029514cbfcfaab}
-      \strng{bibnamehash}{65bbeef7e2b9145c2e029514cbfcfaab}
-      \strng{authorbibnamehash}{65bbeef7e2b9145c2e029514cbfcfaab}
-      \strng{authornamehash}{0d54591553e0d13d2676c92871697936}
-      \strng{authorfullhash}{65bbeef7e2b9145c2e029514cbfcfaab}
-      \strng{authorfullhashraw}{65bbeef7e2b9145c2e029514cbfcfaab}
+      \strng{namehash}{7f82e37a9d5b554f782e0222b0c58956}
+      \strng{fullhash}{3bd551b2115041de910a8da8fea6e9f4}
+      \strng{fullhashraw}{3bd551b2115041de910a8da8fea6e9f4}
+      \strng{bibnamehash}{3bd551b2115041de910a8da8fea6e9f4}
+      \strng{authorbibnamehash}{3bd551b2115041de910a8da8fea6e9f4}
+      \strng{authornamehash}{7f82e37a9d5b554f782e0222b0c58956}
+      \strng{authorfullhash}{3bd551b2115041de910a8da8fea6e9f4}
+      \strng{authorfullhashraw}{3bd551b2115041de910a8da8fea6e9f4}
       \field{sortinit}{B}
       \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
       \field{extradatescope}{labelyear}
@@ -394,30 +400,30 @@
     \endentry
     \entry{BLP1995}{article}{}{}
       \name{author}{3}{ul=1}{%
-        {{hash=c39c110390d84378ee2993c2657bb477}{%
+        {{hash=cb5bb70f75321fd27d7160c5224b258d}{%
            family={Berry},
            familyi={B\bibinitperiod},
-           given={S.},
+           given={Steven},
            giveni={S\bibinitperiod}}}%
-        {{hash=1631a65b1451121e05cbabc30e376051}{%
+        {{hash=482d9b8712705a27fa4e150cb662cfeb}{%
            family={Levinsohn},
            familyi={L\bibinitperiod},
-           given={J.},
+           given={James},
            giveni={J\bibinitperiod}}}%
-        {{hash=4a98d3a80e7f848ce1713b03539c616e}{%
+        {{hash=e5ca2972929372ecfef828a3c1eba9d7}{%
            family={Pakes},
            familyi={P\bibinitperiod},
-           given={A.},
+           given={Ariel},
            giveni={A\bibinitperiod}}}%
       }
-      \strng{namehash}{c95e543928a2b01fc3096159f395a177}
-      \strng{fullhash}{3dc3b73b19f0e92474bdf0ebd16fd298}
-      \strng{fullhashraw}{3dc3b73b19f0e92474bdf0ebd16fd298}
-      \strng{bibnamehash}{3dc3b73b19f0e92474bdf0ebd16fd298}
-      \strng{authorbibnamehash}{3dc3b73b19f0e92474bdf0ebd16fd298}
-      \strng{authornamehash}{c95e543928a2b01fc3096159f395a177}
-      \strng{authorfullhash}{3dc3b73b19f0e92474bdf0ebd16fd298}
-      \strng{authorfullhashraw}{3dc3b73b19f0e92474bdf0ebd16fd298}
+      \strng{namehash}{581e8f69bc7c66a1f20e47717e02f7be}
+      \strng{fullhash}{2fae5796c89fce0684591a3d53c243a7}
+      \strng{fullhashraw}{2fae5796c89fce0684591a3d53c243a7}
+      \strng{bibnamehash}{2fae5796c89fce0684591a3d53c243a7}
+      \strng{authorbibnamehash}{2fae5796c89fce0684591a3d53c243a7}
+      \strng{authornamehash}{581e8f69bc7c66a1f20e47717e02f7be}
+      \strng{authorfullhash}{2fae5796c89fce0684591a3d53c243a7}
+      \strng{authorfullhashraw}{2fae5796c89fce0684591a3d53c243a7}
       \field{sortinit}{B}
       \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
       \field{extradatescope}{labelyear}
@@ -434,27 +440,27 @@
     \endentry
     \entry{Berry1994}{article}{}{}
       \name{author}{1}{}{%
-        {{hash=cc968a2bee5fee4a58e7762612c72b5d}{%
+        {{hash=9341157d3b12defb14bd3360e88d4e52}{%
            family={Berry},
            familyi={B\bibinitperiod},
-           given={S.\bibnamedelimi T.},
+           given={Steven\bibnamedelima T.},
            giveni={S\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
       }
-      \strng{namehash}{cc968a2bee5fee4a58e7762612c72b5d}
-      \strng{fullhash}{cc968a2bee5fee4a58e7762612c72b5d}
-      \strng{fullhashraw}{cc968a2bee5fee4a58e7762612c72b5d}
-      \strng{bibnamehash}{cc968a2bee5fee4a58e7762612c72b5d}
-      \strng{authorbibnamehash}{cc968a2bee5fee4a58e7762612c72b5d}
-      \strng{authornamehash}{cc968a2bee5fee4a58e7762612c72b5d}
-      \strng{authorfullhash}{cc968a2bee5fee4a58e7762612c72b5d}
-      \strng{authorfullhashraw}{cc968a2bee5fee4a58e7762612c72b5d}
+      \strng{namehash}{9341157d3b12defb14bd3360e88d4e52}
+      \strng{fullhash}{9341157d3b12defb14bd3360e88d4e52}
+      \strng{fullhashraw}{9341157d3b12defb14bd3360e88d4e52}
+      \strng{bibnamehash}{9341157d3b12defb14bd3360e88d4e52}
+      \strng{authorbibnamehash}{9341157d3b12defb14bd3360e88d4e52}
+      \strng{authornamehash}{9341157d3b12defb14bd3360e88d4e52}
+      \strng{authorfullhash}{9341157d3b12defb14bd3360e88d4e52}
+      \strng{authorfullhashraw}{9341157d3b12defb14bd3360e88d4e52}
       \field{sortinit}{B}
       \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{RAND Journal of Economics}
+      \field{journaltitle}{The RAND Journal of Economics}
       \field{number}{2}
       \field{title}{Estimating Discrete-Choice Models of Product Differentiation}
       \field{volume}{25}
@@ -464,72 +470,75 @@
     \endentry
     \entry{Biglaiser2020}{article}{}{}
       \name{author}{4}{}{%
-        {{hash=fc052487a8400c5789eeda722aec80c3}{%
+        {{hash=843984741030480decde45fa6920f4d4}{%
            family={Biglaiser},
            familyi={B\bibinitperiod},
-           given={G.},
+           given={Gary},
            giveni={G\bibinitperiod}}}%
-        {{hash=6026ccfc90df3a5fa9c8628348d98cc0}{%
+        {{hash=7df818fca45095cc73f91eeeb29b8de2}{%
            family={Li},
            familyi={L\bibinitperiod},
-           given={F.},
+           given={Fei},
            giveni={F\bibinitperiod}}}%
-        {{hash=0a58dd071a9e1b4b83d4983f1385de1a}{%
+        {{hash=bdc42a18fa9d68a2474fc0e0f7d0cce8}{%
            family={Murry},
            familyi={M\bibinitperiod},
-           given={C.},
+           given={Charles},
            giveni={C\bibinitperiod}}}%
-        {{hash=288f1cb2dd384cb5e91127507559fdbc}{%
+        {{hash=4988a64027ce03d3225e768ad7d6721b}{%
            family={Zhou},
            familyi={Z\bibinitperiod},
-           given={Y.},
+           given={Yiyi},
            giveni={Y\bibinitperiod}}}%
       }
-      \strng{namehash}{5aa5f7e14fe33a9efe20d73158998506}
-      \strng{fullhash}{20f4a7651d5e8f245e3badb48272e742}
-      \strng{fullhashraw}{20f4a7651d5e8f245e3badb48272e742}
-      \strng{bibnamehash}{20f4a7651d5e8f245e3badb48272e742}
-      \strng{authorbibnamehash}{20f4a7651d5e8f245e3badb48272e742}
-      \strng{authornamehash}{5aa5f7e14fe33a9efe20d73158998506}
-      \strng{authorfullhash}{20f4a7651d5e8f245e3badb48272e742}
-      \strng{authorfullhashraw}{20f4a7651d5e8f245e3badb48272e742}
+      \strng{namehash}{e3658260d096f11c11e1d72837f725c5}
+      \strng{fullhash}{2776799b8e155399379484abda9f6b2e}
+      \strng{fullhashraw}{2776799b8e155399379484abda9f6b2e}
+      \strng{bibnamehash}{2776799b8e155399379484abda9f6b2e}
+      \strng{authorbibnamehash}{2776799b8e155399379484abda9f6b2e}
+      \strng{authornamehash}{e3658260d096f11c11e1d72837f725c5}
+      \strng{authorfullhash}{2776799b8e155399379484abda9f6b2e}
+      \strng{authorfullhashraw}{2776799b8e155399379484abda9f6b2e}
       \field{sortinit}{B}
       \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{RAND Journal of Economics}
+      \field{journaltitle}{The RAND Journal of Economics}
       \field{number}{3}
       \field{title}{Intermediaries and Product Quality in Used Car Markets}
       \field{volume}{51}
       \field{year}{2020}
       \field{pages}{905\bibrangedash 933}
       \range{pages}{29}
+      \verb{doi}
+      \verb 10.1111/1756-2171.12344
+      \endverb
     \endentry
     \entry{Blackwell1965}{article}{}{}
       \name{author}{1}{}{%
-        {{hash=6df1fd5208d31eea97540cb6c437a6ec}{%
+        {{hash=4a4097f6ada53bdd697b9a214e3305f2}{%
            family={Blackwell},
            familyi={B\bibinitperiod},
-           given={D.},
+           given={David},
            giveni={D\bibinitperiod}}}%
       }
-      \strng{namehash}{6df1fd5208d31eea97540cb6c437a6ec}
-      \strng{fullhash}{6df1fd5208d31eea97540cb6c437a6ec}
-      \strng{fullhashraw}{6df1fd5208d31eea97540cb6c437a6ec}
-      \strng{bibnamehash}{6df1fd5208d31eea97540cb6c437a6ec}
-      \strng{authorbibnamehash}{6df1fd5208d31eea97540cb6c437a6ec}
-      \strng{authornamehash}{6df1fd5208d31eea97540cb6c437a6ec}
-      \strng{authorfullhash}{6df1fd5208d31eea97540cb6c437a6ec}
-      \strng{authorfullhashraw}{6df1fd5208d31eea97540cb6c437a6ec}
+      \strng{namehash}{4a4097f6ada53bdd697b9a214e3305f2}
+      \strng{fullhash}{4a4097f6ada53bdd697b9a214e3305f2}
+      \strng{fullhashraw}{4a4097f6ada53bdd697b9a214e3305f2}
+      \strng{bibnamehash}{4a4097f6ada53bdd697b9a214e3305f2}
+      \strng{authorbibnamehash}{4a4097f6ada53bdd697b9a214e3305f2}
+      \strng{authornamehash}{4a4097f6ada53bdd697b9a214e3305f2}
+      \strng{authorfullhash}{4a4097f6ada53bdd697b9a214e3305f2}
+      \strng{authorfullhashraw}{4a4097f6ada53bdd697b9a214e3305f2}
       \field{sortinit}{B}
       \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Annals of Mathematical Statistics}
+      \field{journaltitle}{The Annals of Mathematical Statistics}
       \field{number}{1}
       \field{title}{Discounted Dynamic Programming}
       \field{volume}{36}
@@ -537,22 +546,75 @@
       \field{pages}{226\bibrangedash 235}
       \range{pages}{10}
     \endentry
-    \entry{Bulow1986}{article}{}{}
+    \entry{LethPetersenLowMeghir2026}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=201b803c1acac5e453b4e3a14b816b3b}{%
+           family={Blundell},
+           familyi={B\bibinitperiod},
+           given={Richard},
+           giveni={R\bibinitperiod}}}%
+        {{hash=2ae8208ee6107f41eb3149062fb8725c}{%
+           family={Gu},
+           familyi={G\bibinitperiod},
+           given={Ran},
+           giveni={R\bibinitperiod}}}%
+        {{hash=4607b5acfc969375365479b4e5b5cb67}{%
+           family={Leth-Petersen},
+           familyi={L\bibinithyphendelim P\bibinitperiod},
+           given={Søren},
+           giveni={S\bibinitperiod}}}%
+        {{hash=0a7a7e7b4696f6bcdc606c124b5525f6}{%
+           family={Low},
+           familyi={L\bibinitperiod},
+           given={Hamish},
+           giveni={H\bibinitperiod}}}%
+        {{hash=99abebe08a1fa906efa0f91c83b579ff}{%
+           family={Meghir},
+           familyi={M\bibinitperiod},
+           given={Costas},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{90a4ccf6b58d7a51c83f61412095db89}
+      \strng{fullhash}{4284d8cdcd238b7925cac954b1a6210b}
+      \strng{fullhashraw}{4284d8cdcd238b7925cac954b1a6210b}
+      \strng{bibnamehash}{4284d8cdcd238b7925cac954b1a6210b}
+      \strng{authorbibnamehash}{4284d8cdcd238b7925cac954b1a6210b}
+      \strng{authornamehash}{90a4ccf6b58d7a51c83f61412095db89}
+      \strng{authorfullhash}{4284d8cdcd238b7925cac954b1a6210b}
+      \strng{authorfullhashraw}{4284d8cdcd238b7925cac954b1a6210b}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Quantitative Economics}
+      \field{number}{1}
+      \field{title}{Durables and Lemons: Private Information and the Market for Cars}
+      \field{volume}{17}
+      \field{year}{2026}
+      \field{pages}{38\bibrangedash 91}
+      \range{pages}{54}
+      \verb{doi}
+      \verb 10.3982/QE1822
+      \endverb
+    \endentry
+    \entry{Bulow1982}{article}{}{}
       \name{author}{1}{}{%
-        {{hash=71636598537b3235e6ddf5d761cbc808}{%
+        {{hash=c7100751f25cafd32ed21b7ebae17f71}{%
            family={Bulow},
            familyi={B\bibinitperiod},
-           given={J.\bibnamedelimi I.},
+           given={Jeremy\bibnamedelima I.},
            giveni={J\bibinitperiod\bibinitdelim I\bibinitperiod}}}%
       }
-      \strng{namehash}{71636598537b3235e6ddf5d761cbc808}
-      \strng{fullhash}{71636598537b3235e6ddf5d761cbc808}
-      \strng{fullhashraw}{71636598537b3235e6ddf5d761cbc808}
-      \strng{bibnamehash}{71636598537b3235e6ddf5d761cbc808}
-      \strng{authorbibnamehash}{71636598537b3235e6ddf5d761cbc808}
-      \strng{authornamehash}{71636598537b3235e6ddf5d761cbc808}
-      \strng{authorfullhash}{71636598537b3235e6ddf5d761cbc808}
-      \strng{authorfullhashraw}{71636598537b3235e6ddf5d761cbc808}
+      \strng{namehash}{c7100751f25cafd32ed21b7ebae17f71}
+      \strng{fullhash}{c7100751f25cafd32ed21b7ebae17f71}
+      \strng{fullhashraw}{c7100751f25cafd32ed21b7ebae17f71}
+      \strng{bibnamehash}{c7100751f25cafd32ed21b7ebae17f71}
+      \strng{authorbibnamehash}{c7100751f25cafd32ed21b7ebae17f71}
+      \strng{authornamehash}{c7100751f25cafd32ed21b7ebae17f71}
+      \strng{authorfullhash}{c7100751f25cafd32ed21b7ebae17f71}
+      \strng{authorfullhashraw}{c7100751f25cafd32ed21b7ebae17f71}
       \field{extraname}{1}
       \field{sortinit}{B}
       \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
@@ -560,20 +622,23 @@
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Quarterly Journal of Economics}
-      \field{number}{4}
-      \field{title}{An Economic Theory of Planned Obsolescence}
-      \field{volume}{101}
-      \field{year}{1986}
-      \field{pages}{729\bibrangedash 749}
-      \range{pages}{21}
+      \field{journaltitle}{Journal of Political Economy}
+      \field{number}{2}
+      \field{title}{Durable-Goods Monopolists}
+      \field{volume}{90}
+      \field{year}{1982}
+      \field{pages}{314\bibrangedash 332}
+      \range{pages}{19}
+      \verb{doi}
+      \verb 10.1086/261058
+      \endverb
     \endentry
-    \entry{Bulow1982}{article}{}{}
+    \entry{Bulow1986}{article}{}{}
       \name{author}{1}{}{%
         {{hash=c7100751f25cafd32ed21b7ebae17f71}{%
            family={Bulow},
            familyi={B\bibinitperiod},
-           given={Jeremy\bibnamedelima I},
+           given={Jeremy\bibnamedelima I.},
            giveni={J\bibinitperiod\bibinitdelim I\bibinitperiod}}}%
       }
       \strng{namehash}{c7100751f25cafd32ed21b7ebae17f71}
@@ -591,23 +656,15 @@
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{abstract}{No abstract is available for this item.}
-      \field{journaltitle}{Journal of Political Economy}
-      \field{month}{4}
-      \field{number}{2}
-      \field{title}{Durable-Goods Monopolists}
-      \field{volume}{90}
-      \field{year}{1982}
-      \field{pages}{314\bibrangedash 332}
-      \range{pages}{19}
+      \field{journaltitle}{The Quarterly Journal of Economics}
+      \field{number}{4}
+      \field{title}{An Economic Theory of Planned Obsolescence}
+      \field{volume}{101}
+      \field{year}{1986}
+      \field{pages}{729\bibrangedash 749}
+      \range{pages}{21}
       \verb{doi}
-      \verb 10.1086/261058
-      \endverb
-      \verb{urlraw}
-      \verb https://ideas.repec.org/a/ucp/jpolec/v90y1982i2p314-32.html
-      \endverb
-      \verb{url}
-      \verb https://ideas.repec.org/a/ucp/jpolec/v90y1982i2p314-32.html
+      \verb 10.2307/1884176
       \endverb
     \endentry
     \entry{Coase1972}{article}{}{}
@@ -632,7 +689,7 @@
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Journal of Law and Economics}
+      \field{journaltitle}{The Journal of Law \& Economics}
       \field{number}{1}
       \field{title}{Durability and Monopoly}
       \field{volume}{15}
@@ -667,53 +724,43 @@
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{abstract}{We study the effects of durability and secondary markets on equilibrium firm behavior in the car market. We construct a dynamic oligopoly model of a differentiated product market to incorporate the equilibrium production dynamics that arise from the durability of the goods and their active trade in secondary markets. We derive an econometric model and estimate its parameters using data from the automobile industry over a 20-year period. Our estimates are used to provide a measure of the competitive importance of the secondary market.}
       \field{journaltitle}{The RAND Journal of Economics}
       \field{number}{2}
-      \field{title}{Durable-goods oligopoly with secondary markets: the case of automobiles}
+      \field{title}{Durable-Goods Oligopoly with Secondary Markets: The Case of Automobiles}
       \field{volume}{38}
       \field{year}{2007}
       \field{pages}{332\bibrangedash 354}
       \range{pages}{23}
       \verb{doi}
-      \verb https://doi.org/10.1111/j.1756-2171.2007.tb00071.x
-      \endverb
-      \verb{eprint}
-      \verb https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1756-2171.2007.tb00071.x
-      \endverb
-      \verb{urlraw}
-      \verb https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1756-2171.2007.tb00071.x
-      \endverb
-      \verb{url}
-      \verb https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1756-2171.2007.tb00071.x
+      \verb 10.1111/j.1756-2171.2007.tb00071.x
       \endverb
     \endentry
     \entry{FisherGrilichesKaysen1962}{article}{}{}
       \name{author}{3}{}{%
-        {{hash=ad15839a264fb047244d0feadbe9ba1b}{%
+        {{hash=b5545a6c1856f764ef0d77c8efce0d28}{%
            family={Fisher},
            familyi={F\bibinitperiod},
-           given={F.\bibnamedelimi M.},
+           given={Franklin\bibnamedelima M.},
            giveni={F\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
-        {{hash=99238176e4e75dc595eef9a92c97f7a7}{%
+        {{hash=0b16714425d7aa562ac2819815e47b87}{%
            family={Griliches},
            familyi={G\bibinitperiod},
-           given={Z.},
+           given={Zvi},
            giveni={Z\bibinitperiod}}}%
-        {{hash=5b54807371182c7094f9b0566a6ca5d9}{%
+        {{hash=ac3fe1975abea01be7bdcfefade4bc6e}{%
            family={Kaysen},
            familyi={K\bibinitperiod},
-           given={C.},
+           given={Carl},
            giveni={C\bibinitperiod}}}%
       }
-      \strng{namehash}{d0ebf1c6338dba5db48e7e072eb9a77c}
-      \strng{fullhash}{f41c7b8498a17838de9a92db138c279a}
-      \strng{fullhashraw}{f41c7b8498a17838de9a92db138c279a}
-      \strng{bibnamehash}{f41c7b8498a17838de9a92db138c279a}
-      \strng{authorbibnamehash}{f41c7b8498a17838de9a92db138c279a}
-      \strng{authornamehash}{d0ebf1c6338dba5db48e7e072eb9a77c}
-      \strng{authorfullhash}{f41c7b8498a17838de9a92db138c279a}
-      \strng{authorfullhashraw}{f41c7b8498a17838de9a92db138c279a}
+      \strng{namehash}{4d6bc59565faad9fac8d61919d764c74}
+      \strng{fullhash}{b2d930a4193e84db97ca18d20c702877}
+      \strng{fullhashraw}{b2d930a4193e84db97ca18d20c702877}
+      \strng{bibnamehash}{b2d930a4193e84db97ca18d20c702877}
+      \strng{authorbibnamehash}{b2d930a4193e84db97ca18d20c702877}
+      \strng{authornamehash}{4d6bc59565faad9fac8d61919d764c74}
+      \strng{authorfullhash}{b2d930a4193e84db97ca18d20c702877}
+      \strng{authorfullhashraw}{b2d930a4193e84db97ca18d20c702877}
       \field{sortinit}{F}
       \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
       \field{extradatescope}{labelyear}
@@ -727,40 +774,43 @@
       \field{year}{1962}
       \field{pages}{433\bibrangedash 451}
       \range{pages}{19}
+      \verb{doi}
+      \verb 10.1086/258697
+      \endverb
     \endentry
     \entry{Fishman1993}{article}{}{}
       \name{author}{3}{}{%
-        {{hash=e284039cfb331859f0614fdbdbc31cb8}{%
+        {{hash=6e9af6eac1cbd87353722e49355c2192}{%
            family={Fishman},
            familyi={F\bibinitperiod},
-           given={A.},
+           given={Arthur},
            giveni={A\bibinitperiod}}}%
-        {{hash=e5ca8f39da50aefe2a500229b4009a1f}{%
+        {{hash=c4937fa937a94fd7d6ceac0872db7b2e}{%
            family={Gandal},
            familyi={G\bibinitperiod},
-           given={N.},
+           given={Neil},
            giveni={N\bibinitperiod}}}%
-        {{hash=ef6073ab18350964659fb496f3b05211}{%
+        {{hash=e43a3040002bac56b64b09369c2c6bf9}{%
            family={Shy},
            familyi={S\bibinitperiod},
-           given={O.},
+           given={Oz},
            giveni={O\bibinitperiod}}}%
       }
-      \strng{namehash}{bf6bc1b07ec63145b58b1fc850973ede}
-      \strng{fullhash}{ed4db424762768b8be29c0b63aa8d29b}
-      \strng{fullhashraw}{ed4db424762768b8be29c0b63aa8d29b}
-      \strng{bibnamehash}{ed4db424762768b8be29c0b63aa8d29b}
-      \strng{authorbibnamehash}{ed4db424762768b8be29c0b63aa8d29b}
-      \strng{authornamehash}{bf6bc1b07ec63145b58b1fc850973ede}
-      \strng{authorfullhash}{ed4db424762768b8be29c0b63aa8d29b}
-      \strng{authorfullhashraw}{ed4db424762768b8be29c0b63aa8d29b}
+      \strng{namehash}{a262c68cbbc551bdf5a86cc59234d53d}
+      \strng{fullhash}{a993a65c329da6274ca531ab9b739998}
+      \strng{fullhashraw}{a993a65c329da6274ca531ab9b739998}
+      \strng{bibnamehash}{a993a65c329da6274ca531ab9b739998}
+      \strng{authorbibnamehash}{a993a65c329da6274ca531ab9b739998}
+      \strng{authornamehash}{a262c68cbbc551bdf5a86cc59234d53d}
+      \strng{authorfullhash}{a993a65c329da6274ca531ab9b739998}
+      \strng{authorfullhashraw}{a993a65c329da6274ca531ab9b739998}
       \field{sortinit}{F}
       \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Journal of Industrial Economics}
+      \field{journaltitle}{The Journal of Industrial Economics}
       \field{number}{4}
       \field{title}{Planned Obsolescence as an Engine of Technological Progress}
       \field{volume}{41}
@@ -770,20 +820,20 @@
     \endentry
     \entry{Fukasawa2025}{misc}{}{}
       \name{author}{1}{}{%
-        {{hash=8292c40029305b7995d236d5ebb898cb}{%
+        {{hash=0c5fc83659367471372cee71d4cde54e}{%
            family={Fukasawa},
            familyi={F\bibinitperiod},
-           given={T.},
+           given={Takeshi},
            giveni={T\bibinitperiod}}}%
       }
-      \strng{namehash}{8292c40029305b7995d236d5ebb898cb}
-      \strng{fullhash}{8292c40029305b7995d236d5ebb898cb}
-      \strng{fullhashraw}{8292c40029305b7995d236d5ebb898cb}
-      \strng{bibnamehash}{8292c40029305b7995d236d5ebb898cb}
-      \strng{authorbibnamehash}{8292c40029305b7995d236d5ebb898cb}
-      \strng{authornamehash}{8292c40029305b7995d236d5ebb898cb}
-      \strng{authorfullhash}{8292c40029305b7995d236d5ebb898cb}
-      \strng{authorfullhashraw}{8292c40029305b7995d236d5ebb898cb}
+      \strng{namehash}{0c5fc83659367471372cee71d4cde54e}
+      \strng{fullhash}{0c5fc83659367471372cee71d4cde54e}
+      \strng{fullhashraw}{0c5fc83659367471372cee71d4cde54e}
+      \strng{bibnamehash}{0c5fc83659367471372cee71d4cde54e}
+      \strng{authorbibnamehash}{0c5fc83659367471372cee71d4cde54e}
+      \strng{authornamehash}{0c5fc83659367471372cee71d4cde54e}
+      \strng{authorfullhash}{0c5fc83659367471372cee71d4cde54e}
+      \strng{authorfullhashraw}{0c5fc83659367471372cee71d4cde54e}
       \field{sortinit}{F}
       \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
       \field{extradatescope}{labelyear}
@@ -792,7 +842,7 @@
       \field{labeltitlesource}{title}
       \field{eprinttype}{arxiv}
       \field{note}{Documento de trabajo}
-      \field{title}{When Do Firms Sell High Durability Products? The Case of Light Bulb Industry}
+      \field{title}{When Do Firms Sell High Durability Products? {The} Case of Light Bulb Industry}
       \field{year}{2025}
       \verb{eprint}
       \verb 2503.23792
@@ -800,30 +850,30 @@
     \endentry
     \entry{GavazzaLizzeriRoketskiy2014}{article}{}{}
       \name{author}{3}{}{%
-        {{hash=e1e7494d62e68caef802db8818b9903b}{%
+        {{hash=8711d98dbb2ebea732f64150deaa6fd5}{%
            family={Gavazza},
            familyi={G\bibinitperiod},
-           given={A.},
+           given={Alessandro},
            giveni={A\bibinitperiod}}}%
-        {{hash=3c3d7892d1d428c2df4cb479d3f7045e}{%
+        {{hash=d9854c76a1ef975ca2d361f0ad9b5af7}{%
            family={Lizzeri},
            familyi={L\bibinitperiod},
-           given={A.},
+           given={Alessandro},
            giveni={A\bibinitperiod}}}%
-        {{hash=1640a204dbe61ecfa3c62b78404db3c7}{%
+        {{hash=b045ae4d8a5208d06ecb1b2d53998dc3}{%
            family={Roketskiy},
            familyi={R\bibinitperiod},
-           given={N.},
+           given={Nikita},
            giveni={N\bibinitperiod}}}%
       }
-      \strng{namehash}{25546e96bc48a9eaaa6b1c1f144914e8}
-      \strng{fullhash}{901fe7a6f63d5794a9374c2e97a7787f}
-      \strng{fullhashraw}{901fe7a6f63d5794a9374c2e97a7787f}
-      \strng{bibnamehash}{901fe7a6f63d5794a9374c2e97a7787f}
-      \strng{authorbibnamehash}{901fe7a6f63d5794a9374c2e97a7787f}
-      \strng{authornamehash}{25546e96bc48a9eaaa6b1c1f144914e8}
-      \strng{authorfullhash}{901fe7a6f63d5794a9374c2e97a7787f}
-      \strng{authorfullhashraw}{901fe7a6f63d5794a9374c2e97a7787f}
+      \strng{namehash}{792f42f90b4d83dfb1975de85534573b}
+      \strng{fullhash}{f69ba8f57b5125443064a0a00aba69b2}
+      \strng{fullhashraw}{f69ba8f57b5125443064a0a00aba69b2}
+      \strng{bibnamehash}{f69ba8f57b5125443064a0a00aba69b2}
+      \strng{authorbibnamehash}{f69ba8f57b5125443064a0a00aba69b2}
+      \strng{authornamehash}{792f42f90b4d83dfb1975de85534573b}
+      \strng{authorfullhash}{f69ba8f57b5125443064a0a00aba69b2}
+      \strng{authorfullhashraw}{f69ba8f57b5125443064a0a00aba69b2}
       \field{sortinit}{G}
       \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
       \field{extradatescope}{labelyear}
@@ -837,35 +887,38 @@
       \field{year}{2014}
       \field{pages}{3668\bibrangedash 3700}
       \range{pages}{33}
+      \verb{doi}
+      \verb 10.1257/aer.104.11.3668
+      \endverb
     \endentry
     \entry{GayleMiller2015}{article}{}{}
       \name{author}{2}{}{%
-        {{hash=58cf1eda8278f1a903540e2dad8aea29}{%
+        {{hash=01cddecd929a5db56ac4004c992d6542}{%
            family={Gayle},
            familyi={G\bibinitperiod},
-           given={G.-L.},
+           given={George-Levi},
            giveni={G\bibinithyphendelim L\bibinitperiod}}}%
-        {{hash=9623778f8ebf5101b002e5fda58fba69}{%
+        {{hash=75bc4bdaa018180c4dfd2967410d8edc}{%
            family={Miller},
            familyi={M\bibinitperiod},
-           given={R.\bibnamedelimi A.},
+           given={Robert\bibnamedelima A.},
            giveni={R\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
       }
-      \strng{namehash}{82bb79111194683488581d92885d1146}
-      \strng{fullhash}{82bb79111194683488581d92885d1146}
-      \strng{fullhashraw}{82bb79111194683488581d92885d1146}
-      \strng{bibnamehash}{82bb79111194683488581d92885d1146}
-      \strng{authorbibnamehash}{82bb79111194683488581d92885d1146}
-      \strng{authornamehash}{82bb79111194683488581d92885d1146}
-      \strng{authorfullhash}{82bb79111194683488581d92885d1146}
-      \strng{authorfullhashraw}{82bb79111194683488581d92885d1146}
+      \strng{namehash}{359616e811f231313544cc4a9c358c23}
+      \strng{fullhash}{359616e811f231313544cc4a9c358c23}
+      \strng{fullhashraw}{359616e811f231313544cc4a9c358c23}
+      \strng{bibnamehash}{359616e811f231313544cc4a9c358c23}
+      \strng{authorbibnamehash}{359616e811f231313544cc4a9c358c23}
+      \strng{authornamehash}{359616e811f231313544cc4a9c358c23}
+      \strng{authorfullhash}{359616e811f231313544cc4a9c358c23}
+      \strng{authorfullhashraw}{359616e811f231313544cc4a9c358c23}
       \field{sortinit}{G}
       \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Review of Economic Studies}
+      \field{journaltitle}{The Review of Economic Studies}
       \field{number}{3}
       \field{title}{Identifying and Testing Models of Managerial Compensation}
       \field{volume}{82}
@@ -875,40 +928,40 @@
     \endentry
     \entry{Gillingham2022}{article}{}{}
       \name{author}{5}{}{%
-        {{hash=cd2c567292555cbf5bfccc528b734ce4}{%
+        {{hash=ca807e4797b1d949450bee066eb4418e}{%
            family={Gillingham},
            familyi={G\bibinitperiod},
-           given={K.},
+           given={Kenneth},
            giveni={K\bibinitperiod}}}%
-        {{hash=d76e998b54f6ab320e38e35c3d760a46}{%
+        {{hash=cc05c096d27c1bc677d5225d44307490}{%
            family={Iskhakov},
            familyi={I\bibinitperiod},
-           given={F.},
+           given={Fedor},
            giveni={F\bibinitperiod}}}%
-        {{hash=f0a941bc048671b7768e1c407463d9f0}{%
+        {{hash=cee681c1cbf1f75e8a02a475b1569a82}{%
            family={Munk-Nielsen},
            familyi={M\bibinithyphendelim N\bibinitperiod},
-           given={A.},
+           given={Anders},
            giveni={A\bibinitperiod}}}%
-        {{hash=b9e1f12f1ba60760155e8c2c3c045250}{%
+        {{hash=d21cb42e5da1f3188f3684e88b665332}{%
            family={Rust},
            familyi={R\bibinitperiod},
-           given={J.},
+           given={John},
            giveni={J\bibinitperiod}}}%
-        {{hash=9c2985429819207fe6ae51bc8a820059}{%
+        {{hash=e02eb786825f54a3b8acc22cd274552d}{%
            family={Schjerning},
            familyi={S\bibinitperiod},
-           given={B.},
+           given={Bertel},
            giveni={B\bibinitperiod}}}%
       }
-      \strng{namehash}{e39f6abb05f2d1885a627bf5d4f4a699}
-      \strng{fullhash}{ba7385797aa80814691b5528fcadfd6d}
-      \strng{fullhashraw}{ba7385797aa80814691b5528fcadfd6d}
-      \strng{bibnamehash}{ba7385797aa80814691b5528fcadfd6d}
-      \strng{authorbibnamehash}{ba7385797aa80814691b5528fcadfd6d}
-      \strng{authornamehash}{e39f6abb05f2d1885a627bf5d4f4a699}
-      \strng{authorfullhash}{ba7385797aa80814691b5528fcadfd6d}
-      \strng{authorfullhashraw}{ba7385797aa80814691b5528fcadfd6d}
+      \strng{namehash}{fac8d9d9df878902a3d30402cae18939}
+      \strng{fullhash}{e6d09636f60a7c6a5122843f80349287}
+      \strng{fullhashraw}{e6d09636f60a7c6a5122843f80349287}
+      \strng{bibnamehash}{e6d09636f60a7c6a5122843f80349287}
+      \strng{authorbibnamehash}{e6d09636f60a7c6a5122843f80349287}
+      \strng{authornamehash}{fac8d9d9df878902a3d30402cae18939}
+      \strng{authorfullhash}{e6d09636f60a7c6a5122843f80349287}
+      \strng{authorfullhashraw}{e6d09636f60a7c6a5122843f80349287}
       \field{sortinit}{G}
       \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
       \field{extradatescope}{labelyear}
@@ -922,28 +975,73 @@
       \field{year}{2022}
       \field{pages}{2534\bibrangedash 2593}
       \range{pages}{60}
+      \verb{doi}
+      \verb 10.1086/720463
+      \endverb
+    \endentry
+    \entry{economist_refaccion}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=1ea28a84309d12b94d5286dcb24e744d}{%
+           family={González},
+           familyi={G\bibinitperiod},
+           given={Lilia},
+           giveni={L\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {El Economista}%
+      }
+      \strng{namehash}{1ea28a84309d12b94d5286dcb24e744d}
+      \strng{fullhash}{1ea28a84309d12b94d5286dcb24e744d}
+      \strng{fullhashraw}{1ea28a84309d12b94d5286dcb24e744d}
+      \strng{bibnamehash}{1ea28a84309d12b94d5286dcb24e744d}
+      \strng{authorbibnamehash}{1ea28a84309d12b94d5286dcb24e744d}
+      \strng{authornamehash}{1ea28a84309d12b94d5286dcb24e744d}
+      \strng{authorfullhash}{1ea28a84309d12b94d5286dcb24e744d}
+      \strng{authorfullhashraw}{1ea28a84309d12b94d5286dcb24e744d}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{14}
+      \field{langid}{spanish}
+      \field{month}{10}
+      \field{title}{Mercado de repuesto automotriz en {México} rebasará los 788,000 millones de pesos, estiman {INA} y {ARIDRA}}
+      \field{urlday}{1}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.eleconomista.com.mx/empresas/mercado-repuesto-automotriz-mexico-rebasara-788-000-millones-pesos-estiman-ina-aridra-20261014-838644.html
+      \endverb
+      \verb{url}
+      \verb https://www.eleconomista.com.mx/empresas/mercado-repuesto-automotriz-mexico-rebasara-788-000-millones-pesos-estiman-ina-aridra-20261014-838644.html
+      \endverb
     \endentry
     \entry{GowrisankaranRysman2012}{article}{}{}
       \name{author}{2}{}{%
-        {{hash=425ac8aa38e642befbc04a07ac6f17e9}{%
+        {{hash=0a50529a83288b6963d0a8cc885b0069}{%
            family={Gowrisankaran},
            familyi={G\bibinitperiod},
-           given={G.},
+           given={Gautam},
            giveni={G\bibinitperiod}}}%
-        {{hash=4381cc991a2f059fb1cb0c7a3619d96d}{%
+        {{hash=991e7efbdf6162f0285cf3bf62a32fb5}{%
            family={Rysman},
            familyi={R\bibinitperiod},
-           given={M.},
+           given={Marc},
            giveni={M\bibinitperiod}}}%
       }
-      \strng{namehash}{ae010d36cbe3457ec1e0a92929ece8b9}
-      \strng{fullhash}{ae010d36cbe3457ec1e0a92929ece8b9}
-      \strng{fullhashraw}{ae010d36cbe3457ec1e0a92929ece8b9}
-      \strng{bibnamehash}{ae010d36cbe3457ec1e0a92929ece8b9}
-      \strng{authorbibnamehash}{ae010d36cbe3457ec1e0a92929ece8b9}
-      \strng{authornamehash}{ae010d36cbe3457ec1e0a92929ece8b9}
-      \strng{authorfullhash}{ae010d36cbe3457ec1e0a92929ece8b9}
-      \strng{authorfullhashraw}{ae010d36cbe3457ec1e0a92929ece8b9}
+      \strng{namehash}{ca66256b8bbcfa857c0f8660387d4843}
+      \strng{fullhash}{ca66256b8bbcfa857c0f8660387d4843}
+      \strng{fullhashraw}{ca66256b8bbcfa857c0f8660387d4843}
+      \strng{bibnamehash}{ca66256b8bbcfa857c0f8660387d4843}
+      \strng{authorbibnamehash}{ca66256b8bbcfa857c0f8660387d4843}
+      \strng{authornamehash}{ca66256b8bbcfa857c0f8660387d4843}
+      \strng{authorfullhash}{ca66256b8bbcfa857c0f8660387d4843}
+      \strng{authorfullhashraw}{ca66256b8bbcfa857c0f8660387d4843}
       \field{sortinit}{G}
       \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
       \field{extradatescope}{labelyear}
@@ -960,32 +1058,32 @@
     \endentry
     \entry{GroutPark2005}{article}{}{}
       \name{author}{2}{}{%
-        {{hash=4e663b4131758b807d4393d8d99c535c}{%
+        {{hash=77306c93eca17ede4d577e7edb835c54}{%
            family={Grout},
            familyi={G\bibinitperiod},
-           given={P.\bibnamedelimi A.},
-           giveni={P\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
-        {{hash=a938c069ca3e8695f1c7e6b0340ad0b3}{%
+           given={Paul},
+           giveni={P\bibinitperiod}}}%
+        {{hash=2550f4f41b869fdd4880e2722e3f445a}{%
            family={Park},
            familyi={P\bibinitperiod},
-           given={I.-U.},
+           given={In-Uck},
            giveni={I\bibinithyphendelim U\bibinitperiod}}}%
       }
-      \strng{namehash}{7180fc18ae7eb0502263e1ff3830f094}
-      \strng{fullhash}{7180fc18ae7eb0502263e1ff3830f094}
-      \strng{fullhashraw}{7180fc18ae7eb0502263e1ff3830f094}
-      \strng{bibnamehash}{7180fc18ae7eb0502263e1ff3830f094}
-      \strng{authorbibnamehash}{7180fc18ae7eb0502263e1ff3830f094}
-      \strng{authornamehash}{7180fc18ae7eb0502263e1ff3830f094}
-      \strng{authorfullhash}{7180fc18ae7eb0502263e1ff3830f094}
-      \strng{authorfullhashraw}{7180fc18ae7eb0502263e1ff3830f094}
+      \strng{namehash}{a009b873f89743982a38a7c6da60a88e}
+      \strng{fullhash}{a009b873f89743982a38a7c6da60a88e}
+      \strng{fullhashraw}{a009b873f89743982a38a7c6da60a88e}
+      \strng{bibnamehash}{a009b873f89743982a38a7c6da60a88e}
+      \strng{authorbibnamehash}{a009b873f89743982a38a7c6da60a88e}
+      \strng{authornamehash}{a009b873f89743982a38a7c6da60a88e}
+      \strng{authorfullhash}{a009b873f89743982a38a7c6da60a88e}
+      \strng{authorfullhashraw}{a009b873f89743982a38a7c6da60a88e}
       \field{sortinit}{G}
       \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{RAND Journal of Economics}
+      \field{journaltitle}{The RAND Journal of Economics}
       \field{number}{3}
       \field{title}{Competitive Planned Obsolescence}
       \field{volume}{36}
@@ -1020,11 +1118,9 @@
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{abstract}{Over the past 25 years the longevity of automobiles has increased dramatically. We disentangle the rise in longevity into an embodied or inherentâ€durability effect and a disembodied effect (driven by the external environment, such as reduced accident rates or reductions in the prices of auto repair parts) and estimate these effects by year from 1950 through 1991. We find that the entire rise in auto longevity is due to some force disembodied from the cars themselves and offer some speculation about the nature of this external environment.}
-      \field{journaltitle}{Journal of Industrial Economics}
-      \field{month}{9}
+      \field{journaltitle}{The Journal of Industrial Economics}
       \field{number}{3}
-      \field{title}{Heredity or Environment: Why is Automobile Longevity Increasing?}
+      \field{title}{Heredity or Environment: Why Is Automobile Longevity Increasing?}
       \field{volume}{47}
       \field{year}{1999}
       \field{pages}{251\bibrangedash 261}
@@ -1032,34 +1128,28 @@
       \verb{doi}
       \verb 10.1111/1467-6451.00100
       \endverb
-      \verb{urlraw}
-      \verb https://ideas.repec.org/a/bla/jindec/v47y1999i3p251-261.html
-      \endverb
-      \verb{url}
-      \verb https://ideas.repec.org/a/bla/jindec/v47y1999i3p251-261.html
-      \endverb
     \endentry
     \entry{HendelLizzeri1999a}{article}{}{}
       \name{author}{2}{}{%
-        {{hash=9ad525dee4e2562150c9414a62c111f4}{%
+        {{hash=f5cd547800cc39153506a9348e5204c7}{%
            family={Hendel},
            familyi={H\bibinitperiod},
-           given={I.},
+           given={Igal},
            giveni={I\bibinitperiod}}}%
-        {{hash=3c3d7892d1d428c2df4cb479d3f7045e}{%
+        {{hash=d9854c76a1ef975ca2d361f0ad9b5af7}{%
            family={Lizzeri},
            familyi={L\bibinitperiod},
-           given={A.},
+           given={Alessandro},
            giveni={A\bibinitperiod}}}%
       }
-      \strng{namehash}{1c4001c5d0926928069dc384d42bf42c}
-      \strng{fullhash}{1c4001c5d0926928069dc384d42bf42c}
-      \strng{fullhashraw}{1c4001c5d0926928069dc384d42bf42c}
-      \strng{bibnamehash}{1c4001c5d0926928069dc384d42bf42c}
-      \strng{authorbibnamehash}{1c4001c5d0926928069dc384d42bf42c}
-      \strng{authornamehash}{1c4001c5d0926928069dc384d42bf42c}
-      \strng{authorfullhash}{1c4001c5d0926928069dc384d42bf42c}
-      \strng{authorfullhashraw}{1c4001c5d0926928069dc384d42bf42c}
+      \strng{namehash}{454c31aec84138ece1e1c01650f508fe}
+      \strng{fullhash}{454c31aec84138ece1e1c01650f508fe}
+      \strng{fullhashraw}{454c31aec84138ece1e1c01650f508fe}
+      \strng{bibnamehash}{454c31aec84138ece1e1c01650f508fe}
+      \strng{authorbibnamehash}{454c31aec84138ece1e1c01650f508fe}
+      \strng{authornamehash}{454c31aec84138ece1e1c01650f508fe}
+      \strng{authorfullhash}{454c31aec84138ece1e1c01650f508fe}
+      \strng{authorfullhashraw}{454c31aec84138ece1e1c01650f508fe}
       \field{extraname}{1}
       \field{sortinit}{H}
       \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
@@ -1068,7 +1158,7 @@
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{RAND Journal of Economics}
+      \field{journaltitle}{The RAND Journal of Economics}
       \field{number}{1}
       \field{title}{Interfering with Secondary Markets}
       \field{volume}{30}
@@ -1078,25 +1168,25 @@
     \endentry
     \entry{HendelLizzeri1999b}{article}{}{}
       \name{author}{2}{}{%
-        {{hash=9ad525dee4e2562150c9414a62c111f4}{%
+        {{hash=f5cd547800cc39153506a9348e5204c7}{%
            family={Hendel},
            familyi={H\bibinitperiod},
-           given={I.},
+           given={Igal},
            giveni={I\bibinitperiod}}}%
-        {{hash=3c3d7892d1d428c2df4cb479d3f7045e}{%
+        {{hash=d9854c76a1ef975ca2d361f0ad9b5af7}{%
            family={Lizzeri},
            familyi={L\bibinitperiod},
-           given={A.},
+           given={Alessandro},
            giveni={A\bibinitperiod}}}%
       }
-      \strng{namehash}{1c4001c5d0926928069dc384d42bf42c}
-      \strng{fullhash}{1c4001c5d0926928069dc384d42bf42c}
-      \strng{fullhashraw}{1c4001c5d0926928069dc384d42bf42c}
-      \strng{bibnamehash}{1c4001c5d0926928069dc384d42bf42c}
-      \strng{authorbibnamehash}{1c4001c5d0926928069dc384d42bf42c}
-      \strng{authornamehash}{1c4001c5d0926928069dc384d42bf42c}
-      \strng{authorfullhash}{1c4001c5d0926928069dc384d42bf42c}
-      \strng{authorfullhashraw}{1c4001c5d0926928069dc384d42bf42c}
+      \strng{namehash}{454c31aec84138ece1e1c01650f508fe}
+      \strng{fullhash}{454c31aec84138ece1e1c01650f508fe}
+      \strng{fullhashraw}{454c31aec84138ece1e1c01650f508fe}
+      \strng{bibnamehash}{454c31aec84138ece1e1c01650f508fe}
+      \strng{authorbibnamehash}{454c31aec84138ece1e1c01650f508fe}
+      \strng{authornamehash}{454c31aec84138ece1e1c01650f508fe}
+      \strng{authorfullhash}{454c31aec84138ece1e1c01650f508fe}
+      \strng{authorfullhashraw}{454c31aec84138ece1e1c01650f508fe}
       \field{extraname}{2}
       \field{sortinit}{H}
       \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
@@ -1112,6 +1202,9 @@
       \field{year}{1999}
       \field{pages}{1097\bibrangedash 1115}
       \range{pages}{19}
+      \verb{doi}
+      \verb 10.1257/aer.89.5.1097
+      \endverb
     \endentry
     \entry{HotzMiller1993}{article}{}{}
       \name{author}{2}{}{%
@@ -1140,24 +1233,13 @@
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{abstract}{This paper develops a new method for estimating the structural parameters of (discrete choice) dynamic programming problems. The method reduces the computational burden of estimating such models. We show the valuation functions characterizing the expected future utility associated with the choices often can be represented as an easily computed function of the state variables, structural parameters, and the probabilities of choosing alternative actions for states which are feasible in the future. Under certain conditions, nonparametric estimators of these probabilities can be formed from sample information on the relative frequencies of observed choices using observations with the same (or similar) state variables. Substituting the estimators for the true conditional choice probabilities in formulating optimal decision rules, we establish the consistency and asymptotic normality of the resulting structural parameter estimators. To illustrate our new method, we estimate a dynamic model of parental contraceptive choice and fertility using data from the National Fertility Survey.}
       \field{journaltitle}{The Review of Economic Studies}
-      \field{month}{None}
       \field{number}{3}
       \field{title}{Conditional Choice Probabilities and the Estimation of Dynamic Models}
       \field{volume}{60}
       \field{year}{1993}
       \field{pages}{497\bibrangedash 529}
       \range{pages}{33}
-      \verb{doi}
-      \verb None
-      \endverb
-      \verb{urlraw}
-      \verb https://ideas.repec.org/a/oup/restud/v60y1993i3p497-529..html
-      \endverb
-      \verb{url}
-      \verb https://ideas.repec.org/a/oup/restud/v60y1993i3p497-529..html
-      \endverb
     \endentry
     \entry{HuXin2024}{article}{}{}
       \name{author}{2}{}{%
@@ -1186,25 +1268,15 @@
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{abstract}{This paper develops identification and estimation methods for dynamic discrete choice models when agentsâ€™ actions are unobserved by econometricians. We provide conditions under which choice probabilities and latent state transition rules are nonparametrically identified with a continuous state variable in a single-agent dynamic discrete choice model. Our identification strategy from the baseline model can extend to models with serially correlated unobserved heterogeneity, cases in which choices are partially unavailable, and dynamic discrete games. We propose a sieve maximum likelihood estimator for primitives in agentsâ€™ utility functions and state transition rules. Monte Carlo simulation results support the validity of the proposed approach.}
+      \field{eid}{105806}
       \field{journaltitle}{Journal of Econometrics}
-      \field{month}{None}
       \field{number}{2}
-      \field{title}{Identification and estimation of dynamic structural models with unobserved choices}
+      \field{title}{Identification and Estimation of Dynamic Structural Models with Unobserved Choices}
       \field{volume}{242}
       \field{year}{2024}
-      \field{pages}{None}
-      \range{pages}{-1}
       \verb{doi}
       \verb 10.1016/j.jeconom.2024.105806
       \endverb
-      \verb{urlraw}
-      \verb https://ideas.repec.org/a/eee/econom/v242y2024i2s0304407624001520.html
-      \endverb
-      \verb{url}
-      \verb https://ideas.repec.org/a/eee/econom/v242y2024i2s0304407624001520.html
-      \endverb
-      \keyw{Dynamic discrete choice; Unobserved choice; Unobserved heterogeneity; Dynamic discrete game; Nonpara}
     \endentry
     \entry{IshiharaChing2019}{article}{}{}
       \name{author}{2}{}{%
@@ -1233,11 +1305,9 @@
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{abstract}{For information/digital products, the used goods market has been viewed as a threat by producers. However, it is not clear whether this view is justified because the used goods market also provides owners with an opportunity to sell their products. To investigate the impact of the used goods market on new goods sales, we collect a unique data set from the Japanese video game market. On the basis of the data, we develop and estimate a new dynamic structural model of consumersâ€™ buying and selling decisions. The estimation results show that potential buyersâ€™ consumption value from a game deteriorates by 50\% from the release week to the second week, and game ownersâ€™ consumption value deteriorates by 23\%â€“58\% after the first week of ownership, and the rate depends on game characteristics. Examination of the cross-price elasticities suggests that the elasticities tend to be high especially when the used-game inventory at retailers is low, but they quickly decrease as the inventory is accumulated. Using the estimates, we quantify the impact of eliminating the used game market on publishersâ€™ profits and consumer welfare. We find that holding the new-copy price at the observed level, this policy would increase publishersâ€™ profits by 7.3\% but reduce the consumer surplus by 0.9\%, resulting in an overall decrease in social surplus by 0.3\%. However, if firms adjust prices optimally, it would increase the profits by 26.8\% and also increase the consumer surplus by 1.4\% owing to lower new gameâ€™s prices. Overall, the social surplus increases by 2.7\%.}
       \field{journaltitle}{Marketing Science}
-      \field{month}{5}
       \field{number}{3}
-      \field{title}{Dynamic Demand for New and Used Durable Goods Without Physical Depreciation: The Case of Japanese Video Games}
+      \field{title}{Dynamic Demand for New and Used Durable Goods without Physical Depreciation: The Case of {Japanese} Video Games}
       \field{volume}{38}
       \field{year}{2019}
       \field{pages}{392\bibrangedash 416}
@@ -1245,50 +1315,43 @@
       \verb{doi}
       \verb 10.1287/mksc.2018.1142
       \endverb
-      \verb{urlraw}
-      \verb https://ideas.repec.org/a/inm/ormksc/v38y2019i3p392-416.html
-      \endverb
-      \verb{url}
-      \verb https://ideas.repec.org/a/inm/ormksc/v38y2019i3p392-416.html
-      \endverb
-      \keyw{information/digital products; durable goods; used goods market; demand estimation; dynamic programmi}
     \endentry
     \entry{Iskhakov2016}{article}{}{}
       \name{author}{5}{}{%
-        {{hash=d76e998b54f6ab320e38e35c3d760a46}{%
+        {{hash=cc05c096d27c1bc677d5225d44307490}{%
            family={Iskhakov},
            familyi={I\bibinitperiod},
-           given={F.},
+           given={Fedor},
            giveni={F\bibinitperiod}}}%
-        {{hash=a38fe2282e0ae708270c02346a36d08f}{%
+        {{hash=5ba41d910cff5f2417435f020e345d96}{%
            family={Lee},
            familyi={L\bibinitperiod},
-           given={J.},
+           given={Jinhyuk},
            giveni={J\bibinitperiod}}}%
-        {{hash=b9e1f12f1ba60760155e8c2c3c045250}{%
+        {{hash=d21cb42e5da1f3188f3684e88b665332}{%
            family={Rust},
            familyi={R\bibinitperiod},
-           given={J.},
+           given={John},
            giveni={J\bibinitperiod}}}%
-        {{hash=9c2985429819207fe6ae51bc8a820059}{%
+        {{hash=e02eb786825f54a3b8acc22cd274552d}{%
            family={Schjerning},
            familyi={S\bibinitperiod},
-           given={B.},
+           given={Bertel},
            giveni={B\bibinitperiod}}}%
-        {{hash=541fb63aeb2bc485dfb1ee2c2583c1ca}{%
+        {{hash=90d20dadc377f13a4e3d93db8513877c}{%
            family={Seo},
            familyi={S\bibinitperiod},
-           given={K.},
+           given={Kyoungwon},
            giveni={K\bibinitperiod}}}%
       }
-      \strng{namehash}{3abd46c1a56c067d78612818cabbe9a9}
-      \strng{fullhash}{c4a8d4ff3f28445b4bc8fc0e01baee1f}
-      \strng{fullhashraw}{c4a8d4ff3f28445b4bc8fc0e01baee1f}
-      \strng{bibnamehash}{c4a8d4ff3f28445b4bc8fc0e01baee1f}
-      \strng{authorbibnamehash}{c4a8d4ff3f28445b4bc8fc0e01baee1f}
-      \strng{authornamehash}{3abd46c1a56c067d78612818cabbe9a9}
-      \strng{authorfullhash}{c4a8d4ff3f28445b4bc8fc0e01baee1f}
-      \strng{authorfullhashraw}{c4a8d4ff3f28445b4bc8fc0e01baee1f}
+      \strng{namehash}{79c2fc40deca1065f833a375f56feae0}
+      \strng{fullhash}{52b4523cd091e913c4fcdd35d153f755}
+      \strng{fullhashraw}{52b4523cd091e913c4fcdd35d153f755}
+      \strng{bibnamehash}{52b4523cd091e913c4fcdd35d153f755}
+      \strng{authorbibnamehash}{52b4523cd091e913c4fcdd35d153f755}
+      \strng{authornamehash}{79c2fc40deca1065f833a375f56feae0}
+      \strng{authorfullhash}{52b4523cd091e913c4fcdd35d153f755}
+      \strng{authorfullhashraw}{52b4523cd091e913c4fcdd35d153f755}
       \field{sortinit}{I}
       \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
       \field{extradatescope}{labelyear}
@@ -1297,11 +1360,14 @@
       \field{labeltitlesource}{title}
       \field{journaltitle}{Econometrica}
       \field{number}{1}
-      \field{title}{Comment on `Constrained Optimization Approaches to Estimation of Structural Models'}
+      \field{title}{Comment on \enquote{Constrained Optimization Approaches to Estimation of Structural Models}}
       \field{volume}{84}
       \field{year}{2016}
       \field{pages}{365\bibrangedash 370}
       \range{pages}{6}
+      \verb{doi}
+      \verb 10.3982/ECTA12605
+      \endverb
     \endentry
     \entry{JinYangZhu2023}{article}{}{}
       \name{author}{3}{}{%
@@ -1335,9 +1401,7 @@
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{abstract}{The â€œright-to-repairâ€ (RTR) movement calls for government legislation that requires manufacturers to provide repair information, tools, and parts so that consumers can independently repair their own products with more ease. The initiative has gained global traction in recent years. Repair advocates argue that such legislation would break manufacturersâ€™ monopoly on the repair market and benefit consumers. They further contend that it would reduce the environmental impact by reducing e-waste and new production. Yet the RTR legislation may also trigger a price response in the product market as manufacturers try to mitigate the profit loss. This paper employs an analytical model to study the pricing, welfare, and environmental implications of RTR. We find that, as the RTR legislation continually lowers the independent repair cost, manufacturers may initially cut the new product price and then raise it. This nonmonotone price adjustment may further induce a nonmonotone change in consumer surplus, social welfare, and the environmental impact. Strikingly, the RTR legislation can potentially lead to a loseâ€“loseâ€“lose outcome that compromises manufacturer profit, reduces consumer surplus, and increases the environmental impact despite repair being made easier and more affordable.}
       \field{journaltitle}{Management Science}
-      \field{month}{2}
       \field{number}{2}
       \field{title}{Right to Repair: Pricing, Welfare, and Environmental Implications}
       \field{volume}{69}
@@ -1347,30 +1411,23 @@
       \verb{doi}
       \verb 10.1287/mnsc.2022.4401
       \endverb
-      \verb{urlraw}
-      \verb https://ideas.repec.org/a/inm/ormnsc/v69y2023i2p1017-1036.html
-      \endverb
-      \verb{url}
-      \verb https://ideas.repec.org/a/inm/ormnsc/v69y2023i2p1017-1036.html
-      \endverb
-      \keyw{sustainable operations; repair; durable goods; after-sales service; pricing; extended producer respo}
     \endentry
     \entry{Kennet1994}{article}{}{}
       \name{author}{1}{}{%
-        {{hash=3347002bb5f0fb788cf4089a16a7b6da}{%
+        {{hash=21f55cace1af571cfdd8ec0477c0cfb1}{%
            family={Kennet},
            familyi={K\bibinitperiod},
-           given={D.\bibnamedelimi M.},
+           given={D.\bibnamedelimi Mark},
            giveni={D\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
       }
-      \strng{namehash}{3347002bb5f0fb788cf4089a16a7b6da}
-      \strng{fullhash}{3347002bb5f0fb788cf4089a16a7b6da}
-      \strng{fullhashraw}{3347002bb5f0fb788cf4089a16a7b6da}
-      \strng{bibnamehash}{3347002bb5f0fb788cf4089a16a7b6da}
-      \strng{authorbibnamehash}{3347002bb5f0fb788cf4089a16a7b6da}
-      \strng{authornamehash}{3347002bb5f0fb788cf4089a16a7b6da}
-      \strng{authorfullhash}{3347002bb5f0fb788cf4089a16a7b6da}
-      \strng{authorfullhashraw}{3347002bb5f0fb788cf4089a16a7b6da}
+      \strng{namehash}{21f55cace1af571cfdd8ec0477c0cfb1}
+      \strng{fullhash}{21f55cace1af571cfdd8ec0477c0cfb1}
+      \strng{fullhashraw}{21f55cace1af571cfdd8ec0477c0cfb1}
+      \strng{bibnamehash}{21f55cace1af571cfdd8ec0477c0cfb1}
+      \strng{authorbibnamehash}{21f55cace1af571cfdd8ec0477c0cfb1}
+      \strng{authornamehash}{21f55cace1af571cfdd8ec0477c0cfb1}
+      \strng{authorfullhash}{21f55cace1af571cfdd8ec0477c0cfb1}
+      \strng{authorfullhashraw}{21f55cace1af571cfdd8ec0477c0cfb1}
       \field{sortinit}{K}
       \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
       \field{extradatescope}{labelyear}
@@ -1412,117 +1469,73 @@
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{abstract}{We prove the existence of stationary equilibrium in the primary and secondhand markets for an indivisible consumer durable in a general model with stochastic degradation and endogenous scrappage decisions.<br><small>(This abstract was borrowed from another version of this item.)</small>}
       \field{journaltitle}{Journal of Economic Dynamics and Control}
-      \field{month}{6}
       \field{number}{6}
-      \field{title}{Existence of stationary equilibrium in the markets for new and used durable goods}
+      \field{title}{Existence of Stationary Equilibrium in the Markets for New and Used Durable Goods}
       \field{volume}{26}
       \field{year}{2002}
       \field{pages}{1029\bibrangedash 1052}
       \range{pages}{24}
-      \verb{doi}
-      \verb None
-      \endverb
-      \verb{urlraw}
-      \verb https://ideas.repec.org/a/eee/dyncon/v26y2002i6p1029-1052.html
-      \endverb
-      \verb{url}
-      \verb https://ideas.repec.org/a/eee/dyncon/v26y2002i6p1029-1052.html
-      \endverb
     \endentry
     \entry{LeeLee1998}{article}{}{}
       \name{author}{2}{}{%
-        {{hash=e68a3de98ce4b8ca1127a8887a660013}{%
+        {{hash=aee4e353e79b90ee7e5a326cce4ab36d}{%
            family={Lee},
            familyi={L\bibinitperiod},
-           given={I.\bibnamedelimi H.},
+           given={In\bibnamedelima Ho},
            giveni={I\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
-        {{hash=a38fe2282e0ae708270c02346a36d08f}{%
+        {{hash=c555aad3b9330bdc41e50cb62af70794}{%
            family={Lee},
            familyi={L\bibinitperiod},
-           given={J.},
+           given={Jonghwa},
            giveni={J\bibinitperiod}}}%
       }
-      \strng{namehash}{cc468645c89e44aa5d9e6731733eebd9}
-      \strng{fullhash}{cc468645c89e44aa5d9e6731733eebd9}
-      \strng{fullhashraw}{cc468645c89e44aa5d9e6731733eebd9}
-      \strng{bibnamehash}{cc468645c89e44aa5d9e6731733eebd9}
-      \strng{authorbibnamehash}{cc468645c89e44aa5d9e6731733eebd9}
-      \strng{authornamehash}{cc468645c89e44aa5d9e6731733eebd9}
-      \strng{authorfullhash}{cc468645c89e44aa5d9e6731733eebd9}
-      \strng{authorfullhashraw}{cc468645c89e44aa5d9e6731733eebd9}
+      \strng{namehash}{ccfb06e5b84889d52c72c2803cc85c41}
+      \strng{fullhash}{ccfb06e5b84889d52c72c2803cc85c41}
+      \strng{fullhashraw}{ccfb06e5b84889d52c72c2803cc85c41}
+      \strng{bibnamehash}{ccfb06e5b84889d52c72c2803cc85c41}
+      \strng{authorbibnamehash}{ccfb06e5b84889d52c72c2803cc85c41}
+      \strng{authornamehash}{ccfb06e5b84889d52c72c2803cc85c41}
+      \strng{authorfullhash}{ccfb06e5b84889d52c72c2803cc85c41}
+      \strng{authorfullhashraw}{ccfb06e5b84889d52c72c2803cc85c41}
       \field{sortinit}{L}
       \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Journal of Industrial Economics}
+      \field{journaltitle}{The Journal of Industrial Economics}
       \field{number}{3}
       \field{title}{A Theory of Economic Obsolescence}
       \field{volume}{46}
       \field{year}{1998}
       \field{pages}{383\bibrangedash 401}
       \range{pages}{19}
-    \endentry
-    \entry{economist_refaccion}{online}{}{}
-      \name{author}{1}{}{%
-        {{hash=46fb1dcfed4a1f17b752e3da4c204116}{%
-           family={{Lilia González}},
-           familyi={L\bibinitperiod}}}%
-      }
-      \list{organization}{1}{%
-        {El Economista}%
-      }
-      \strng{namehash}{46fb1dcfed4a1f17b752e3da4c204116}
-      \strng{fullhash}{46fb1dcfed4a1f17b752e3da4c204116}
-      \strng{fullhashraw}{46fb1dcfed4a1f17b752e3da4c204116}
-      \strng{bibnamehash}{46fb1dcfed4a1f17b752e3da4c204116}
-      \strng{authorbibnamehash}{46fb1dcfed4a1f17b752e3da4c204116}
-      \strng{authornamehash}{46fb1dcfed4a1f17b752e3da4c204116}
-      \strng{authorfullhash}{46fb1dcfed4a1f17b752e3da4c204116}
-      \strng{authorfullhashraw}{46fb1dcfed4a1f17b752e3da4c204116}
-      \field{sortinit}{L}
-      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{title}{Mercado de repuesto automotriz en México rebasará los 788,000 millones de pesos, estiman INA y ARIDRA}
-      \field{urlday}{1}
-      \field{urlmonth}{12}
-      \field{urlyear}{2026}
-      \field{year}{2026}
-      \field{urldateera}{ce}
-      \verb{urlraw}
-      \verb https://www.eleconomista.com.mx/empresas/mercado-repuesto-automotriz-mexico-rebasara-788-000-millones-pesos-estiman-ina-aridra-20261014-838644.html
-      \endverb
-      \verb{url}
-      \verb https://www.eleconomista.com.mx/empresas/mercado-repuesto-automotriz-mexico-rebasara-788-000-millones-pesos-estiman-ina-aridra-20261014-838644.html
+      \verb{doi}
+      \verb 10.1111/1467-6451.00077
       \endverb
     \endentry
     \entry{LiuNocedal1989}{article}{}{}
       \name{author}{2}{}{%
-        {{hash=d9581e994f03d37a5285eabae0da578e}{%
+        {{hash=3773c3d5aaf3636d59b5d646468683ae}{%
            family={Liu},
            familyi={L\bibinitperiod},
-           given={D.\bibnamedelimi C.},
+           given={Dong\bibnamedelima C.},
            giveni={D\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
-        {{hash=a375d39ab0f7a753973e8e3564576d56}{%
+        {{hash=88a342d927bf795b0d92af8a5613da31}{%
            family={Nocedal},
            familyi={N\bibinitperiod},
-           given={J.},
+           given={Jorge},
            giveni={J\bibinitperiod}}}%
       }
-      \strng{namehash}{f1b70a2d7354f7fd2f598ddfb7f1f908}
-      \strng{fullhash}{f1b70a2d7354f7fd2f598ddfb7f1f908}
-      \strng{fullhashraw}{f1b70a2d7354f7fd2f598ddfb7f1f908}
-      \strng{bibnamehash}{f1b70a2d7354f7fd2f598ddfb7f1f908}
-      \strng{authorbibnamehash}{f1b70a2d7354f7fd2f598ddfb7f1f908}
-      \strng{authornamehash}{f1b70a2d7354f7fd2f598ddfb7f1f908}
-      \strng{authorfullhash}{f1b70a2d7354f7fd2f598ddfb7f1f908}
-      \strng{authorfullhashraw}{f1b70a2d7354f7fd2f598ddfb7f1f908}
+      \strng{namehash}{016da99314d2fb9b907bb0a91cc52ecd}
+      \strng{fullhash}{016da99314d2fb9b907bb0a91cc52ecd}
+      \strng{fullhashraw}{016da99314d2fb9b907bb0a91cc52ecd}
+      \strng{bibnamehash}{016da99314d2fb9b907bb0a91cc52ecd}
+      \strng{authorbibnamehash}{016da99314d2fb9b907bb0a91cc52ecd}
+      \strng{authornamehash}{016da99314d2fb9b907bb0a91cc52ecd}
+      \strng{authorfullhash}{016da99314d2fb9b907bb0a91cc52ecd}
+      \strng{authorfullhashraw}{016da99314d2fb9b907bb0a91cc52ecd}
       \field{sortinit}{L}
       \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
       \field{extradatescope}{labelyear}
@@ -1530,33 +1543,70 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Mathematical Programming}
-      \field{title}{On the Limited Memory BFGS Method for Large Scale Optimization}
+      \field{title}{On the Limited Memory {BFGS} Method for Large Scale Optimization}
       \field{volume}{45}
       \field{year}{1989}
       \field{pages}{503\bibrangedash 528}
       \range{pages}{26}
     \endentry
+    \entry{LS2004}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=514f234998109861e517950e12116811}{%
+           family={Ljungqvist},
+           familyi={L\bibinitperiod},
+           given={Lars},
+           giveni={L\bibinitperiod}}}%
+        {{hash=7befdd517ea754e0194ebd60f235f738}{%
+           family={Sargent},
+           familyi={S\bibinitperiod},
+           given={Thomas\bibnamedelima J.},
+           giveni={T\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cambridge, MA}%
+      }
+      \list{publisher}{1}{%
+        {MIT Press}%
+      }
+      \strng{namehash}{166970758136e74bebfd8c299112836a}
+      \strng{fullhash}{166970758136e74bebfd8c299112836a}
+      \strng{fullhashraw}{166970758136e74bebfd8c299112836a}
+      \strng{bibnamehash}{166970758136e74bebfd8c299112836a}
+      \strng{authorbibnamehash}{166970758136e74bebfd8c299112836a}
+      \strng{authornamehash}{166970758136e74bebfd8c299112836a}
+      \strng{authorfullhash}{166970758136e74bebfd8c299112836a}
+      \strng{authorfullhashraw}{166970758136e74bebfd8c299112836a}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{2}
+      \field{title}{Recursive Macroeconomic Theory}
+      \field{year}{2004}
+    \endentry
     \entry{MagnacThesmar2002}{article}{}{}
       \name{author}{2}{}{%
-        {{hash=3817096fd19b673cde697f0dfec9d0d6}{%
+        {{hash=3aa5457edaa8bff9fc08e661137df4bc}{%
            family={Magnac},
            familyi={M\bibinitperiod},
-           given={T.},
+           given={Thierry},
            giveni={T\bibinitperiod}}}%
-        {{hash=4172ca23c9583cfc30a833373f892cd7}{%
+        {{hash=2745c40357948ef4893843286a1021e3}{%
            family={Thesmar},
            familyi={T\bibinitperiod},
-           given={D.},
+           given={David},
            giveni={D\bibinitperiod}}}%
       }
-      \strng{namehash}{c0ef1eb17a3291635b33eda35d6c3099}
-      \strng{fullhash}{c0ef1eb17a3291635b33eda35d6c3099}
-      \strng{fullhashraw}{c0ef1eb17a3291635b33eda35d6c3099}
-      \strng{bibnamehash}{c0ef1eb17a3291635b33eda35d6c3099}
-      \strng{authorbibnamehash}{c0ef1eb17a3291635b33eda35d6c3099}
-      \strng{authornamehash}{c0ef1eb17a3291635b33eda35d6c3099}
-      \strng{authorfullhash}{c0ef1eb17a3291635b33eda35d6c3099}
-      \strng{authorfullhashraw}{c0ef1eb17a3291635b33eda35d6c3099}
+      \strng{namehash}{0591456e95b5511ee8eee5f82c01a7a0}
+      \strng{fullhash}{0591456e95b5511ee8eee5f82c01a7a0}
+      \strng{fullhashraw}{0591456e95b5511ee8eee5f82c01a7a0}
+      \strng{bibnamehash}{0591456e95b5511ee8eee5f82c01a7a0}
+      \strng{authorbibnamehash}{0591456e95b5511ee8eee5f82c01a7a0}
+      \strng{authornamehash}{0591456e95b5511ee8eee5f82c01a7a0}
+      \strng{authorfullhash}{0591456e95b5511ee8eee5f82c01a7a0}
+      \strng{authorfullhashraw}{0591456e95b5511ee8eee5f82c01a7a0}
       \field{sortinit}{M}
       \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
       \field{extradatescope}{labelyear}
@@ -1573,32 +1623,32 @@
     \endentry
     \entry{ManneringWinston1985}{article}{}{}
       \name{author}{2}{}{%
-        {{hash=7dc8077072b6f681dab38bb6f7e717db}{%
+        {{hash=4530102aed85606bfdecdfe7e1a5372d}{%
            family={Mannering},
            familyi={M\bibinitperiod},
-           given={F.},
+           given={Fred},
            giveni={F\bibinitperiod}}}%
-        {{hash=d56f56a0bc5b988d250c895ed4ec54a9}{%
+        {{hash=2e6c1434d850a10e7aef76d8bbba4773}{%
            family={Winston},
            familyi={W\bibinitperiod},
-           given={C.},
+           given={Clifford},
            giveni={C\bibinitperiod}}}%
       }
-      \strng{namehash}{5fa774c9700aaf7dd755e0b7247e211e}
-      \strng{fullhash}{5fa774c9700aaf7dd755e0b7247e211e}
-      \strng{fullhashraw}{5fa774c9700aaf7dd755e0b7247e211e}
-      \strng{bibnamehash}{5fa774c9700aaf7dd755e0b7247e211e}
-      \strng{authorbibnamehash}{5fa774c9700aaf7dd755e0b7247e211e}
-      \strng{authornamehash}{5fa774c9700aaf7dd755e0b7247e211e}
-      \strng{authorfullhash}{5fa774c9700aaf7dd755e0b7247e211e}
-      \strng{authorfullhashraw}{5fa774c9700aaf7dd755e0b7247e211e}
+      \strng{namehash}{4b8d9a121175d7368bc8ed2f41e1e1ba}
+      \strng{fullhash}{4b8d9a121175d7368bc8ed2f41e1e1ba}
+      \strng{fullhashraw}{4b8d9a121175d7368bc8ed2f41e1e1ba}
+      \strng{bibnamehash}{4b8d9a121175d7368bc8ed2f41e1e1ba}
+      \strng{authorbibnamehash}{4b8d9a121175d7368bc8ed2f41e1e1ba}
+      \strng{authornamehash}{4b8d9a121175d7368bc8ed2f41e1e1ba}
+      \strng{authorfullhash}{4b8d9a121175d7368bc8ed2f41e1e1ba}
+      \strng{authorfullhashraw}{4b8d9a121175d7368bc8ed2f41e1e1ba}
       \field{sortinit}{M}
       \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{RAND Journal of Economics}
+      \field{journaltitle}{The RAND Journal of Economics}
       \field{number}{2}
       \field{title}{A Dynamic Empirical Analysis of Household Vehicle Ownership and Utilization}
       \field{volume}{16}
@@ -1608,55 +1658,58 @@
     \endentry
     \entry{Manski1983}{article}{}{}
       \name{author}{1}{}{%
-        {{hash=a21546c10c5d0743137405eba6110674}{%
+        {{hash=af7d401f5054eb76507756b744b21667}{%
            family={Manski},
            familyi={M\bibinitperiod},
-           given={C.\bibnamedelimi F.},
+           given={Charles\bibnamedelima F.},
            giveni={C\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
       }
-      \strng{namehash}{a21546c10c5d0743137405eba6110674}
-      \strng{fullhash}{a21546c10c5d0743137405eba6110674}
-      \strng{fullhashraw}{a21546c10c5d0743137405eba6110674}
-      \strng{bibnamehash}{a21546c10c5d0743137405eba6110674}
-      \strng{authorbibnamehash}{a21546c10c5d0743137405eba6110674}
-      \strng{authornamehash}{a21546c10c5d0743137405eba6110674}
-      \strng{authorfullhash}{a21546c10c5d0743137405eba6110674}
-      \strng{authorfullhashraw}{a21546c10c5d0743137405eba6110674}
+      \strng{namehash}{af7d401f5054eb76507756b744b21667}
+      \strng{fullhash}{af7d401f5054eb76507756b744b21667}
+      \strng{fullhashraw}{af7d401f5054eb76507756b744b21667}
+      \strng{bibnamehash}{af7d401f5054eb76507756b744b21667}
+      \strng{authorbibnamehash}{af7d401f5054eb76507756b744b21667}
+      \strng{authornamehash}{af7d401f5054eb76507756b744b21667}
+      \strng{authorfullhash}{af7d401f5054eb76507756b744b21667}
+      \strng{authorfullhashraw}{af7d401f5054eb76507756b744b21667}
       \field{sortinit}{M}
       \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Transportation Research Part B}
+      \field{journaltitle}{Transportation Research Part B: Methodological}
       \field{number}{5}
-      \field{title}{Analysis of Equilibrium Automobile Holdings in Israel with Aggregate Discrete Choice Models}
+      \field{title}{Analysis of Equilibrium Automobile Holdings in {Israel} with Aggregate Discrete Choice Models}
       \field{volume}{17}
       \field{year}{1983}
       \field{pages}{373\bibrangedash 389}
       \range{pages}{17}
+      \verb{doi}
+      \verb 10.1016/0191-2615(83)90004-8
+      \endverb
     \endentry
     \entry{ManskiGoldin1983}{article}{}{}
       \name{author}{2}{}{%
-        {{hash=a21546c10c5d0743137405eba6110674}{%
+        {{hash=af7d401f5054eb76507756b744b21667}{%
            family={Manski},
            familyi={M\bibinitperiod},
-           given={C.\bibnamedelimi F.},
+           given={Charles\bibnamedelima F.},
            giveni={C\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
-        {{hash=ad8b7f43d1de32e6e7d7b8907207e094}{%
+        {{hash=54b5dc5f44fa9474285b55c3c7ac7dab}{%
            family={Goldin},
            familyi={G\bibinitperiod},
-           given={E.},
+           given={Ephraim},
            giveni={E\bibinitperiod}}}%
       }
-      \strng{namehash}{2d4bf0eb2a45e6ccf13f214112522aba}
-      \strng{fullhash}{2d4bf0eb2a45e6ccf13f214112522aba}
-      \strng{fullhashraw}{2d4bf0eb2a45e6ccf13f214112522aba}
-      \strng{bibnamehash}{2d4bf0eb2a45e6ccf13f214112522aba}
-      \strng{authorbibnamehash}{2d4bf0eb2a45e6ccf13f214112522aba}
-      \strng{authornamehash}{2d4bf0eb2a45e6ccf13f214112522aba}
-      \strng{authorfullhash}{2d4bf0eb2a45e6ccf13f214112522aba}
-      \strng{authorfullhashraw}{2d4bf0eb2a45e6ccf13f214112522aba}
+      \strng{namehash}{f0c713d73cc1efbb89621de1b73bf046}
+      \strng{fullhash}{f0c713d73cc1efbb89621de1b73bf046}
+      \strng{fullhashraw}{f0c713d73cc1efbb89621de1b73bf046}
+      \strng{bibnamehash}{f0c713d73cc1efbb89621de1b73bf046}
+      \strng{authorbibnamehash}{f0c713d73cc1efbb89621de1b73bf046}
+      \strng{authornamehash}{f0c713d73cc1efbb89621de1b73bf046}
+      \strng{authorfullhash}{f0c713d73cc1efbb89621de1b73bf046}
+      \strng{authorfullhashraw}{f0c713d73cc1efbb89621de1b73bf046}
       \field{sortinit}{M}
       \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
       \field{extradatescope}{labelyear}
@@ -1673,35 +1726,52 @@
     \endentry
     \entry{McFadden1978}{incollection}{}{}
       \name{author}{1}{}{%
-        {{hash=aefcc3d934879d869d3b57fa0bcf9a42}{%
+        {{hash=1327829299e572b76be93fafcdca8d7b}{%
            family={McFadden},
            familyi={M\bibinitperiod},
-           given={D.},
+           given={Daniel},
            giveni={D\bibinitperiod}}}%
       }
-      \true{moreeditor}
-      \name{editor}{1}{}{%
+      \name{editor}{4}{}{%
         {{hash=6b6178ffe3ad8969e4dd7288854ac3ef}{%
            family={Karlqvist},
            familyi={K\bibinitperiod},
            given={A.},
            giveni={A\bibinitperiod}}}%
+        {{hash=5e3efb30d0ac2889cfb42e333fa36e1d}{%
+           family={Lundqvist},
+           familyi={L\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod}}}%
+        {{hash=b700d29cae52659abfa48fb8746a9e18}{%
+           family={Snickars},
+           familyi={S\bibinitperiod},
+           given={F.},
+           giveni={F\bibinitperiod}}}%
+        {{hash=bdb8070a2415c11390bee88e01f4cf3d}{%
+           family={Weibull},
+           familyi={W\bibinitperiod},
+           given={J.\bibnamedelimi W.},
+           giveni={J\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Amsterdam}%
       }
       \list{publisher}{1}{%
         {North-Holland}%
       }
-      \strng{namehash}{aefcc3d934879d869d3b57fa0bcf9a42}
-      \strng{fullhash}{aefcc3d934879d869d3b57fa0bcf9a42}
-      \strng{fullhashraw}{aefcc3d934879d869d3b57fa0bcf9a42}
-      \strng{bibnamehash}{aefcc3d934879d869d3b57fa0bcf9a42}
-      \strng{authorbibnamehash}{aefcc3d934879d869d3b57fa0bcf9a42}
-      \strng{authornamehash}{aefcc3d934879d869d3b57fa0bcf9a42}
-      \strng{authorfullhash}{aefcc3d934879d869d3b57fa0bcf9a42}
-      \strng{authorfullhashraw}{aefcc3d934879d869d3b57fa0bcf9a42}
-      \strng{editorbibnamehash}{31cb0570bfb713d10a50b21612953a9c}
+      \strng{namehash}{1327829299e572b76be93fafcdca8d7b}
+      \strng{fullhash}{1327829299e572b76be93fafcdca8d7b}
+      \strng{fullhashraw}{1327829299e572b76be93fafcdca8d7b}
+      \strng{bibnamehash}{1327829299e572b76be93fafcdca8d7b}
+      \strng{authorbibnamehash}{1327829299e572b76be93fafcdca8d7b}
+      \strng{authornamehash}{1327829299e572b76be93fafcdca8d7b}
+      \strng{authorfullhash}{1327829299e572b76be93fafcdca8d7b}
+      \strng{authorfullhashraw}{1327829299e572b76be93fafcdca8d7b}
+      \strng{editorbibnamehash}{e0b199907515272679d9ae5466539934}
       \strng{editornamehash}{31cb0570bfb713d10a50b21612953a9c}
-      \strng{editorfullhash}{31cb0570bfb713d10a50b21612953a9c}
-      \strng{editorfullhashraw}{31cb0570bfb713d10a50b21612953a9c}
+      \strng{editorfullhash}{e0b199907515272679d9ae5466539934}
+      \strng{editorfullhashraw}{e0b199907515272679d9ae5466539934}
       \field{extraname}{1}
       \field{sortinit}{M}
       \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
@@ -1717,39 +1787,42 @@
     \endentry
     \entry{McFadden1981}{incollection}{}{}
       \name{author}{1}{}{%
-        {{hash=aefcc3d934879d869d3b57fa0bcf9a42}{%
+        {{hash=1327829299e572b76be93fafcdca8d7b}{%
            family={McFadden},
            familyi={M\bibinitperiod},
-           given={D.},
+           given={Daniel},
            giveni={D\bibinitperiod}}}%
       }
       \name{editor}{2}{}{%
-        {{hash=02a9733e69b999513c2400b3c2fa377c}{%
+        {{hash=af7d401f5054eb76507756b744b21667}{%
            family={Manski},
            familyi={M\bibinitperiod},
-           given={C.},
-           giveni={C\bibinitperiod}}}%
-        {{hash=aefcc3d934879d869d3b57fa0bcf9a42}{%
+           given={Charles\bibnamedelima F.},
+           giveni={C\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+        {{hash=1327829299e572b76be93fafcdca8d7b}{%
            family={McFadden},
            familyi={M\bibinitperiod},
-           given={D.},
+           given={Daniel},
            giveni={D\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cambridge, MA}%
       }
       \list{publisher}{1}{%
         {MIT Press}%
       }
-      \strng{namehash}{aefcc3d934879d869d3b57fa0bcf9a42}
-      \strng{fullhash}{aefcc3d934879d869d3b57fa0bcf9a42}
-      \strng{fullhashraw}{aefcc3d934879d869d3b57fa0bcf9a42}
-      \strng{bibnamehash}{aefcc3d934879d869d3b57fa0bcf9a42}
-      \strng{authorbibnamehash}{aefcc3d934879d869d3b57fa0bcf9a42}
-      \strng{authornamehash}{aefcc3d934879d869d3b57fa0bcf9a42}
-      \strng{authorfullhash}{aefcc3d934879d869d3b57fa0bcf9a42}
-      \strng{authorfullhashraw}{aefcc3d934879d869d3b57fa0bcf9a42}
-      \strng{editorbibnamehash}{4edcc7f5ede6964d29ca183b007ab8c5}
-      \strng{editornamehash}{4edcc7f5ede6964d29ca183b007ab8c5}
-      \strng{editorfullhash}{4edcc7f5ede6964d29ca183b007ab8c5}
-      \strng{editorfullhashraw}{4edcc7f5ede6964d29ca183b007ab8c5}
+      \strng{namehash}{1327829299e572b76be93fafcdca8d7b}
+      \strng{fullhash}{1327829299e572b76be93fafcdca8d7b}
+      \strng{fullhashraw}{1327829299e572b76be93fafcdca8d7b}
+      \strng{bibnamehash}{1327829299e572b76be93fafcdca8d7b}
+      \strng{authorbibnamehash}{1327829299e572b76be93fafcdca8d7b}
+      \strng{authornamehash}{1327829299e572b76be93fafcdca8d7b}
+      \strng{authorfullhash}{1327829299e572b76be93fafcdca8d7b}
+      \strng{authorfullhashraw}{1327829299e572b76be93fafcdca8d7b}
+      \strng{editorbibnamehash}{c032224eaa5e0c88ddd664e39e7bfd8d}
+      \strng{editornamehash}{c032224eaa5e0c88ddd664e39e7bfd8d}
+      \strng{editorfullhash}{c032224eaa5e0c88ddd664e39e7bfd8d}
+      \strng{editorfullhashraw}{c032224eaa5e0c88ddd664e39e7bfd8d}
       \field{extraname}{2}
       \field{sortinit}{M}
       \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
@@ -1757,7 +1830,7 @@
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{booktitle}{Structural Analysis of Discrete Data}
+      \field{booktitle}{Structural Analysis of Discrete Data with Econometric Applications}
       \field{title}{Econometric Models of Probabilistic Choice}
       \field{year}{1981}
       \field{pages}{198\bibrangedash 272}
@@ -1790,47 +1863,35 @@
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{abstract}{Most models of aggregate economic activity, like the standard neoclassical growth model, ignore the fact that equipment and structures are maintained and repaired. Once physical capital is purchased in these models, there are typically no more decisions made regarding its use. The theme of this article is that there is evidence to suggest that incorporating expenditures on the maintenance and repair of physical capital into models of aggregate economic activity will change the quantitative answers to some key questions that have been addressed with these models. This evidence is primarily from a little-used economywide survey in Canada. The survey shows that the activity of maintaining and repairing equipment and structures is an activity that is generally both large relative to investment and a substitute for investment to some extent?and to a large extent during some episodes.}
-      \field{journaltitle}{Quarterly Review}
-      \field{month}{None}
-      \field{number}{Fall}
-      \field{title}{Maintenance and repair: too big to ignore}
+      \field{journaltitle}{Federal Reserve Bank of Minneapolis Quarterly Review}
+      \field{number}{4}
+      \field{title}{Maintenance and Repair: Too Big to Ignore}
       \field{volume}{23}
       \field{year}{1999}
       \field{pages}{2\bibrangedash 13}
       \range{pages}{12}
-      \verb{doi}
-      \verb None
-      \endverb
-      \verb{urlraw}
-      \verb https://ideas.repec.org/a/fip/fedmqr/y1999ifallp2-13nv.23no.4.html
-      \endverb
-      \verb{url}
-      \verb https://ideas.repec.org/a/fip/fedmqr/y1999ifallp2-13nv.23no.4.html
-      \endverb
-      \keyw{Econometric models}
     \endentry
     \entry{MisraNair2011}{article}{}{}
       \name{author}{2}{}{%
-        {{hash=cef769c40f2bcb286c02207824594d92}{%
+        {{hash=c07fb2a9cbdcb390d4889feffe6dc98f}{%
            family={Misra},
            familyi={M\bibinitperiod},
-           given={S.},
+           given={Sanjog},
            giveni={S\bibinitperiod}}}%
-        {{hash=64828204baae1daa38629739dfa58c0d}{%
+        {{hash=6c970e213e90aa9ffbf4464d7e4243a2}{%
            family={Nair},
            familyi={N\bibinitperiod},
-           given={H.\bibnamedelimi S.},
+           given={Harikesh\bibnamedelima S.},
            giveni={H\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
       }
-      \strng{namehash}{3b2239b11c3ef1281ca3119c3dd18a1f}
-      \strng{fullhash}{3b2239b11c3ef1281ca3119c3dd18a1f}
-      \strng{fullhashraw}{3b2239b11c3ef1281ca3119c3dd18a1f}
-      \strng{bibnamehash}{3b2239b11c3ef1281ca3119c3dd18a1f}
-      \strng{authorbibnamehash}{3b2239b11c3ef1281ca3119c3dd18a1f}
-      \strng{authornamehash}{3b2239b11c3ef1281ca3119c3dd18a1f}
-      \strng{authorfullhash}{3b2239b11c3ef1281ca3119c3dd18a1f}
-      \strng{authorfullhashraw}{3b2239b11c3ef1281ca3119c3dd18a1f}
+      \strng{namehash}{0d732ed23243afcaa2619c5eab6c9384}
+      \strng{fullhash}{0d732ed23243afcaa2619c5eab6c9384}
+      \strng{fullhashraw}{0d732ed23243afcaa2619c5eab6c9384}
+      \strng{bibnamehash}{0d732ed23243afcaa2619c5eab6c9384}
+      \strng{authorbibnamehash}{0d732ed23243afcaa2619c5eab6c9384}
+      \strng{authornamehash}{0d732ed23243afcaa2619c5eab6c9384}
+      \strng{authorfullhash}{0d732ed23243afcaa2619c5eab6c9384}
+      \strng{authorfullhashraw}{0d732ed23243afcaa2619c5eab6c9384}
       \field{sortinit}{M}
       \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
       \field{extradatescope}{labelyear}
@@ -1844,58 +1905,139 @@
       \field{year}{2011}
       \field{pages}{211\bibrangedash 257}
       \range{pages}{47}
+      \verb{doi}
+      \verb 10.1007/s11129-011-9096-1
+      \endverb
+    \endentry
+    \entry{MoritaWaldman2004}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=642994abe6b52c2d5bca204a96c8c8cc}{%
+           family={Morita},
+           familyi={M\bibinitperiod},
+           given={Hodaka},
+           giveni={H\bibinitperiod}}}%
+        {{hash=aebbee27ef374ea21c8ece8d8162c8a6}{%
+           family={Waldman},
+           familyi={W\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{93135ad4558392add839fef34ce25268}
+      \strng{fullhash}{93135ad4558392add839fef34ce25268}
+      \strng{fullhashraw}{93135ad4558392add839fef34ce25268}
+      \strng{bibnamehash}{93135ad4558392add839fef34ce25268}
+      \strng{authorbibnamehash}{93135ad4558392add839fef34ce25268}
+      \strng{authornamehash}{93135ad4558392add839fef34ce25268}
+      \strng{authorfullhash}{93135ad4558392add839fef34ce25268}
+      \strng{authorfullhashraw}{93135ad4558392add839fef34ce25268}
+      \field{extraname}{1}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Economics \& Management Strategy}
+      \field{number}{2}
+      \field{title}{Durable Goods, Monopoly Maintenance, and Time Inconsistency}
+      \field{volume}{13}
+      \field{year}{2004}
+      \field{pages}{273\bibrangedash 302}
+      \range{pages}{30}
+      \verb{doi}
+      \verb 10.1111/j.1530-9134.2004.00011.x
+      \endverb
+    \endentry
+    \entry{MoritaWaldman2010}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=642994abe6b52c2d5bca204a96c8c8cc}{%
+           family={Morita},
+           familyi={M\bibinitperiod},
+           given={Hodaka},
+           giveni={H\bibinitperiod}}}%
+        {{hash=aebbee27ef374ea21c8ece8d8162c8a6}{%
+           family={Waldman},
+           familyi={W\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{93135ad4558392add839fef34ce25268}
+      \strng{fullhash}{93135ad4558392add839fef34ce25268}
+      \strng{fullhashraw}{93135ad4558392add839fef34ce25268}
+      \strng{bibnamehash}{93135ad4558392add839fef34ce25268}
+      \strng{authorbibnamehash}{93135ad4558392add839fef34ce25268}
+      \strng{authornamehash}{93135ad4558392add839fef34ce25268}
+      \strng{authorfullhash}{93135ad4558392add839fef34ce25268}
+      \strng{authorfullhashraw}{93135ad4558392add839fef34ce25268}
+      \field{extraname}{2}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{American Economic Journal: Microeconomics}
+      \field{number}{1}
+      \field{title}{Competition, Monopoly Maintenance, and Consumer Switching Costs}
+      \field{volume}{2}
+      \field{year}{2010}
+      \field{pages}{230\bibrangedash 255}
+      \range{pages}{26}
+      \verb{doi}
+      \verb 10.1257/mic.2.1.230
+      \endverb
     \endentry
     \entry{Parajuly2024}{article}{}{}
       \name{author}{8}{}{%
-        {{hash=ce42bf0882e6be4fc5f136420971d354}{%
+        {{hash=182d7540c8ec732f983bea14004ac9e8}{%
            family={Parajuly},
            familyi={P\bibinitperiod},
-           given={K.},
+           given={Keshav},
            giveni={K\bibinitperiod}}}%
-        {{hash=3c8e0fadac52a5ac272d8fd02cc6c59b}{%
+        {{hash=ae8c93cf8c3d4d5650f9f0760b810147}{%
            family={Green},
            familyi={G\bibinitperiod},
-           given={J.},
+           given={James},
            giveni={J\bibinitperiod}}}%
-        {{hash=90c669c081f411f39a94794438445f0e}{%
+        {{hash=c90f77c8ec55c1e61f5feaf415a69608}{%
            family={Richter},
            familyi={R\bibinitperiod},
-           given={J.},
+           given={Jessika},
            giveni={J\bibinitperiod}}}%
-        {{hash=08d82841fe870d331e86c665ce0f7f68}{%
+        {{hash=aa4a83405eb5652cfc269f0942daea0a}{%
            family={Johnson},
            familyi={J\bibinitperiod},
-           given={M.},
+           given={Michael},
            giveni={M\bibinitperiod}}}%
-        {{hash=4a4b222151bfe764da5c0467d92bab1b}{%
+        {{hash=c31d2820b19472ad1adf9c437c10be32}{%
            family={Rückschloss},
            familyi={R\bibinitperiod},
-           given={J.},
+           given={Jana},
            giveni={J\bibinitperiod}}}%
-        {{hash=12297f974aa59adb93631e4e89a02da0}{%
+        {{hash=38f3cc71cdd21639633001c4e1dcea34}{%
            family={Peeters},
            familyi={P\bibinitperiod},
-           given={J.},
+           given={Jef},
            giveni={J\bibinitperiod}}}%
-        {{hash=ba98ee160e69b1a586ea75cea86b75dd}{%
+        {{hash=1f756813133d276d413b0722882de749}{%
            family={Kuehr},
            familyi={K\bibinitperiod},
-           given={R.},
+           given={Ruediger},
            giveni={R\bibinitperiod}}}%
-        {{hash=19105e951f4e8913551eb52ac5725f28}{%
+        {{hash=2814dbaf96ba00d50e11884c6ba6b3e7}{%
            family={Fitzpatrick},
            familyi={F\bibinitperiod},
-           given={C.},
+           given={Colin},
            giveni={C\bibinitperiod}}}%
       }
-      \strng{namehash}{b75ac7d3cfbbb34b72437f65dff31954}
-      \strng{fullhash}{90f5b0c54136e05ef7766585318fa8c2}
-      \strng{fullhashraw}{90f5b0c54136e05ef7766585318fa8c2}
-      \strng{bibnamehash}{90f5b0c54136e05ef7766585318fa8c2}
-      \strng{authorbibnamehash}{90f5b0c54136e05ef7766585318fa8c2}
-      \strng{authornamehash}{b75ac7d3cfbbb34b72437f65dff31954}
-      \strng{authorfullhash}{90f5b0c54136e05ef7766585318fa8c2}
-      \strng{authorfullhashraw}{90f5b0c54136e05ef7766585318fa8c2}
+      \strng{namehash}{d37393393238804dfc1e09d034778602}
+      \strng{fullhash}{71b1b7f2a8fc6dab1d502a0bfdd99dca}
+      \strng{fullhashraw}{71b1b7f2a8fc6dab1d502a0bfdd99dca}
+      \strng{bibnamehash}{71b1b7f2a8fc6dab1d502a0bfdd99dca}
+      \strng{authorbibnamehash}{71b1b7f2a8fc6dab1d502a0bfdd99dca}
+      \strng{authornamehash}{d37393393238804dfc1e09d034778602}
+      \strng{authorfullhash}{71b1b7f2a8fc6dab1d502a0bfdd99dca}
+      \strng{authorfullhashraw}{71b1b7f2a8fc6dab1d502a0bfdd99dca}
       \field{sortinit}{P}
       \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
       \field{extradatescope}{labelyear}
@@ -1909,23 +2051,57 @@
       \field{year}{2024}
       \field{pages}{74\bibrangedash 86}
       \range{pages}{13}
+      \verb{doi}
+      \verb 10.1111/jiec.13451
+      \endverb
+    \endentry
+    \entry{perzanowski}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=35b9d310beb0514aa7bd0e432e6edb26}{%
+           family={Perzanowski},
+           familyi={P\bibinitperiod},
+           given={Aaron},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cambridge}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{35b9d310beb0514aa7bd0e432e6edb26}
+      \strng{fullhash}{35b9d310beb0514aa7bd0e432e6edb26}
+      \strng{fullhashraw}{35b9d310beb0514aa7bd0e432e6edb26}
+      \strng{bibnamehash}{35b9d310beb0514aa7bd0e432e6edb26}
+      \strng{authorbibnamehash}{35b9d310beb0514aa7bd0e432e6edb26}
+      \strng{authornamehash}{35b9d310beb0514aa7bd0e432e6edb26}
+      \strng{authorfullhash}{35b9d310beb0514aa7bd0e432e6edb26}
+      \strng{authorfullhashraw}{35b9d310beb0514aa7bd0e432e6edb26}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The Right to Repair: Reclaiming the Things We Own}
+      \field{year}{2022}
     \endentry
     \entry{Rust1985}{article}{}{}
       \name{author}{1}{}{%
-        {{hash=b9e1f12f1ba60760155e8c2c3c045250}{%
+        {{hash=d21cb42e5da1f3188f3684e88b665332}{%
            family={Rust},
            familyi={R\bibinitperiod},
-           given={J.},
+           given={John},
            giveni={J\bibinitperiod}}}%
       }
-      \strng{namehash}{b9e1f12f1ba60760155e8c2c3c045250}
-      \strng{fullhash}{b9e1f12f1ba60760155e8c2c3c045250}
-      \strng{fullhashraw}{b9e1f12f1ba60760155e8c2c3c045250}
-      \strng{bibnamehash}{b9e1f12f1ba60760155e8c2c3c045250}
-      \strng{authorbibnamehash}{b9e1f12f1ba60760155e8c2c3c045250}
-      \strng{authornamehash}{b9e1f12f1ba60760155e8c2c3c045250}
-      \strng{authorfullhash}{b9e1f12f1ba60760155e8c2c3c045250}
-      \strng{authorfullhashraw}{b9e1f12f1ba60760155e8c2c3c045250}
+      \strng{namehash}{d21cb42e5da1f3188f3684e88b665332}
+      \strng{fullhash}{d21cb42e5da1f3188f3684e88b665332}
+      \strng{fullhashraw}{d21cb42e5da1f3188f3684e88b665332}
+      \strng{bibnamehash}{d21cb42e5da1f3188f3684e88b665332}
+      \strng{authorbibnamehash}{d21cb42e5da1f3188f3684e88b665332}
+      \strng{authornamehash}{d21cb42e5da1f3188f3684e88b665332}
+      \strng{authorfullhash}{d21cb42e5da1f3188f3684e88b665332}
+      \strng{authorfullhashraw}{d21cb42e5da1f3188f3684e88b665332}
       \field{extraname}{1}
       \field{sortinit}{R}
       \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
@@ -1943,20 +2119,20 @@
     \endentry
     \entry{Rust1986}{article}{}{}
       \name{author}{1}{}{%
-        {{hash=b9e1f12f1ba60760155e8c2c3c045250}{%
+        {{hash=d21cb42e5da1f3188f3684e88b665332}{%
            family={Rust},
            familyi={R\bibinitperiod},
-           given={J.},
+           given={John},
            giveni={J\bibinitperiod}}}%
       }
-      \strng{namehash}{b9e1f12f1ba60760155e8c2c3c045250}
-      \strng{fullhash}{b9e1f12f1ba60760155e8c2c3c045250}
-      \strng{fullhashraw}{b9e1f12f1ba60760155e8c2c3c045250}
-      \strng{bibnamehash}{b9e1f12f1ba60760155e8c2c3c045250}
-      \strng{authorbibnamehash}{b9e1f12f1ba60760155e8c2c3c045250}
-      \strng{authornamehash}{b9e1f12f1ba60760155e8c2c3c045250}
-      \strng{authorfullhash}{b9e1f12f1ba60760155e8c2c3c045250}
-      \strng{authorfullhashraw}{b9e1f12f1ba60760155e8c2c3c045250}
+      \strng{namehash}{d21cb42e5da1f3188f3684e88b665332}
+      \strng{fullhash}{d21cb42e5da1f3188f3684e88b665332}
+      \strng{fullhashraw}{d21cb42e5da1f3188f3684e88b665332}
+      \strng{bibnamehash}{d21cb42e5da1f3188f3684e88b665332}
+      \strng{authorbibnamehash}{d21cb42e5da1f3188f3684e88b665332}
+      \strng{authornamehash}{d21cb42e5da1f3188f3684e88b665332}
+      \strng{authorfullhash}{d21cb42e5da1f3188f3684e88b665332}
+      \strng{authorfullhashraw}{d21cb42e5da1f3188f3684e88b665332}
       \field{extraname}{2}
       \field{sortinit}{R}
       \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
@@ -1966,7 +2142,7 @@
       \field{labeltitlesource}{title}
       \field{journaltitle}{Econometrica}
       \field{number}{1}
-      \field{title}{When Is It Optimal to Kill Off the Market for Used Durable Goods?}
+      \field{title}{When Is It Optimal to Kill off the Market for Used Durable Goods?}
       \field{volume}{54}
       \field{year}{1986}
       \field{pages}{65\bibrangedash 86}
@@ -1974,20 +2150,20 @@
     \endentry
     \entry{Rust1987}{article}{}{}
       \name{author}{1}{}{%
-        {{hash=b9e1f12f1ba60760155e8c2c3c045250}{%
+        {{hash=d21cb42e5da1f3188f3684e88b665332}{%
            family={Rust},
            familyi={R\bibinitperiod},
-           given={J.},
+           given={John},
            giveni={J\bibinitperiod}}}%
       }
-      \strng{namehash}{b9e1f12f1ba60760155e8c2c3c045250}
-      \strng{fullhash}{b9e1f12f1ba60760155e8c2c3c045250}
-      \strng{fullhashraw}{b9e1f12f1ba60760155e8c2c3c045250}
-      \strng{bibnamehash}{b9e1f12f1ba60760155e8c2c3c045250}
-      \strng{authorbibnamehash}{b9e1f12f1ba60760155e8c2c3c045250}
-      \strng{authornamehash}{b9e1f12f1ba60760155e8c2c3c045250}
-      \strng{authorfullhash}{b9e1f12f1ba60760155e8c2c3c045250}
-      \strng{authorfullhashraw}{b9e1f12f1ba60760155e8c2c3c045250}
+      \strng{namehash}{d21cb42e5da1f3188f3684e88b665332}
+      \strng{fullhash}{d21cb42e5da1f3188f3684e88b665332}
+      \strng{fullhashraw}{d21cb42e5da1f3188f3684e88b665332}
+      \strng{bibnamehash}{d21cb42e5da1f3188f3684e88b665332}
+      \strng{authorbibnamehash}{d21cb42e5da1f3188f3684e88b665332}
+      \strng{authornamehash}{d21cb42e5da1f3188f3684e88b665332}
+      \strng{authorfullhash}{d21cb42e5da1f3188f3684e88b665332}
+      \strng{authorfullhashraw}{d21cb42e5da1f3188f3684e88b665332}
       \field{extraname}{3}
       \field{sortinit}{R}
       \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
@@ -1997,7 +2173,7 @@
       \field{labeltitlesource}{title}
       \field{journaltitle}{Econometrica}
       \field{number}{5}
-      \field{title}{Optimal Replacement of GMC Bus Engines: An Empirical Model of Harold Zurcher}
+      \field{title}{Optimal Replacement of {GMC} Bus Engines: An Empirical Model of {Harold Zurcher}}
       \field{volume}{55}
       \field{year}{1987}
       \field{pages}{999\bibrangedash 1033}
@@ -2005,39 +2181,42 @@
     \endentry
     \entry{Rust1994}{incollection}{}{}
       \name{author}{1}{}{%
-        {{hash=b9e1f12f1ba60760155e8c2c3c045250}{%
+        {{hash=d21cb42e5da1f3188f3684e88b665332}{%
            family={Rust},
            familyi={R\bibinitperiod},
-           given={J.},
+           given={John},
            giveni={J\bibinitperiod}}}%
       }
       \name{editor}{2}{}{%
-        {{hash=0769b5a7874a042960f707cd5bc4f7ce}{%
+        {{hash=d491df6781389ebb4ef255c1ec0ca7ed}{%
            family={Engle},
            familyi={E\bibinitperiod},
-           given={R.},
-           giveni={R\bibinitperiod}}}%
-        {{hash=aefcc3d934879d869d3b57fa0bcf9a42}{%
+           given={Robert\bibnamedelima F.},
+           giveni={R\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+        {{hash=1327829299e572b76be93fafcdca8d7b}{%
            family={McFadden},
            familyi={M\bibinitperiod},
-           given={D.},
+           given={Daniel},
            giveni={D\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Amsterdam}%
       }
       \list{publisher}{1}{%
         {Elsevier}%
       }
-      \strng{namehash}{b9e1f12f1ba60760155e8c2c3c045250}
-      \strng{fullhash}{b9e1f12f1ba60760155e8c2c3c045250}
-      \strng{fullhashraw}{b9e1f12f1ba60760155e8c2c3c045250}
-      \strng{bibnamehash}{b9e1f12f1ba60760155e8c2c3c045250}
-      \strng{authorbibnamehash}{b9e1f12f1ba60760155e8c2c3c045250}
-      \strng{authornamehash}{b9e1f12f1ba60760155e8c2c3c045250}
-      \strng{authorfullhash}{b9e1f12f1ba60760155e8c2c3c045250}
-      \strng{authorfullhashraw}{b9e1f12f1ba60760155e8c2c3c045250}
-      \strng{editorbibnamehash}{b60dd7e0e50aca03bfbad8c5b7946fa0}
-      \strng{editornamehash}{b60dd7e0e50aca03bfbad8c5b7946fa0}
-      \strng{editorfullhash}{b60dd7e0e50aca03bfbad8c5b7946fa0}
-      \strng{editorfullhashraw}{b60dd7e0e50aca03bfbad8c5b7946fa0}
+      \strng{namehash}{d21cb42e5da1f3188f3684e88b665332}
+      \strng{fullhash}{d21cb42e5da1f3188f3684e88b665332}
+      \strng{fullhashraw}{d21cb42e5da1f3188f3684e88b665332}
+      \strng{bibnamehash}{d21cb42e5da1f3188f3684e88b665332}
+      \strng{authorbibnamehash}{d21cb42e5da1f3188f3684e88b665332}
+      \strng{authornamehash}{d21cb42e5da1f3188f3684e88b665332}
+      \strng{authorfullhash}{d21cb42e5da1f3188f3684e88b665332}
+      \strng{authorfullhashraw}{d21cb42e5da1f3188f3684e88b665332}
+      \strng{editorbibnamehash}{09a88371a45ebd3a35586d0c960b4e9e}
+      \strng{editornamehash}{09a88371a45ebd3a35586d0c960b4e9e}
+      \strng{editorfullhash}{09a88371a45ebd3a35586d0c960b4e9e}
+      \strng{editorfullhashraw}{09a88371a45ebd3a35586d0c960b4e9e}
       \field{extraname}{4}
       \field{sortinit}{R}
       \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
@@ -2046,7 +2225,7 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{booktitle}{Handbook of Econometrics}
-      \field{title}{Structural Estimation of Markov Decision Processes}
+      \field{title}{Structural Estimation of {Markov} Decision Processes}
       \field{volume}{4}
       \field{year}{1994}
       \field{pages}{3081\bibrangedash 3143}
@@ -2074,43 +2253,66 @@
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{abstract}{This article specifies and estimates a structural dynamic model of consumer demand for new and used durable goods. Its primary contribution is to provide an explicit estimation procedure for transaction costs. Identification of transaction costs is achieved from the variation in the share of consumers choosing to hold a given car type each period, and from the share of consumers choosing to purchase the same car type that period. Specifically, I estimate a random-coefficient discrete-choice model that incorporates a dynamic optimal stopping problem. I apply this model to evaluate the impact of scrappage subsidies on the Italian automobile market.}
       \field{journaltitle}{The RAND Journal of Economics}
       \field{number}{2}
-      \field{title}{Automobile replacement: a dynamic structural approach}
+      \field{title}{Automobile Replacement: A Dynamic Structural Approach}
       \field{volume}{42}
       \field{year}{2011}
       \field{pages}{266\bibrangedash 291}
       \range{pages}{26}
       \verb{doi}
-      \verb https://doi.org/10.1111/j.1756-2171.2011.00133.x
+      \verb 10.1111/j.1756-2171.2011.00133.x
       \endverb
-      \verb{eprint}
-      \verb https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1756-2171.2011.00133.x
-      \endverb
-      \verb{urlraw}
-      \verb https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1756-2171.2011.00133.x
-      \endverb
-      \verb{url}
-      \verb https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1756-2171.2011.00133.x
+    \endentry
+    \entry{Schmalensee1974}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=4a248c42806779a485fb89901cb0d821}{%
+           family={Schmalensee},
+           familyi={S\bibinitperiod},
+           given={Richard},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{4a248c42806779a485fb89901cb0d821}
+      \strng{fullhash}{4a248c42806779a485fb89901cb0d821}
+      \strng{fullhashraw}{4a248c42806779a485fb89901cb0d821}
+      \strng{bibnamehash}{4a248c42806779a485fb89901cb0d821}
+      \strng{authorbibnamehash}{4a248c42806779a485fb89901cb0d821}
+      \strng{authornamehash}{4a248c42806779a485fb89901cb0d821}
+      \strng{authorfullhash}{4a248c42806779a485fb89901cb0d821}
+      \strng{authorfullhashraw}{4a248c42806779a485fb89901cb0d821}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Review of Economic Studies}
+      \field{number}{2}
+      \field{title}{Market Structure, Durability, and Maintenance Effort}
+      \field{volume}{41}
+      \field{year}{1974}
+      \field{pages}{277\bibrangedash 287}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.2307/2296716
       \endverb
     \endentry
     \entry{Stolyarov2002}{article}{}{}
       \name{author}{1}{}{%
-        {{hash=c8ce5ad246ed0842a81bb60652d817c4}{%
+        {{hash=4f8daa2ac1ddcb226010c347697c4e73}{%
            family={Stolyarov},
            familyi={S\bibinitperiod},
-           given={D.},
+           given={Dmitriy},
            giveni={D\bibinitperiod}}}%
       }
-      \strng{namehash}{c8ce5ad246ed0842a81bb60652d817c4}
-      \strng{fullhash}{c8ce5ad246ed0842a81bb60652d817c4}
-      \strng{fullhashraw}{c8ce5ad246ed0842a81bb60652d817c4}
-      \strng{bibnamehash}{c8ce5ad246ed0842a81bb60652d817c4}
-      \strng{authorbibnamehash}{c8ce5ad246ed0842a81bb60652d817c4}
-      \strng{authornamehash}{c8ce5ad246ed0842a81bb60652d817c4}
-      \strng{authorfullhash}{c8ce5ad246ed0842a81bb60652d817c4}
-      \strng{authorfullhashraw}{c8ce5ad246ed0842a81bb60652d817c4}
+      \strng{namehash}{4f8daa2ac1ddcb226010c347697c4e73}
+      \strng{fullhash}{4f8daa2ac1ddcb226010c347697c4e73}
+      \strng{fullhashraw}{4f8daa2ac1ddcb226010c347697c4e73}
+      \strng{bibnamehash}{4f8daa2ac1ddcb226010c347697c4e73}
+      \strng{authorbibnamehash}{4f8daa2ac1ddcb226010c347697c4e73}
+      \strng{authornamehash}{4f8daa2ac1ddcb226010c347697c4e73}
+      \strng{authorfullhash}{4f8daa2ac1ddcb226010c347697c4e73}
+      \strng{authorfullhashraw}{4f8daa2ac1ddcb226010c347697c4e73}
       \field{sortinit}{S}
       \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
       \field{extradatescope}{labelyear}
@@ -2124,58 +2326,64 @@
       \field{year}{2002}
       \field{pages}{1390\bibrangedash 1413}
       \range{pages}{24}
+      \verb{doi}
+      \verb 10.1086/343745
+      \endverb
     \endentry
     \entry{Strausz2009}{article}{}{}
       \name{author}{1}{}{%
-        {{hash=295a0e265da18f4d16655787c4f4353f}{%
+        {{hash=8ddfb36c2a13a689c75a880205cc63bc}{%
            family={Strausz},
            familyi={S\bibinitperiod},
-           given={R.},
+           given={Roland},
            giveni={R\bibinitperiod}}}%
       }
-      \strng{namehash}{295a0e265da18f4d16655787c4f4353f}
-      \strng{fullhash}{295a0e265da18f4d16655787c4f4353f}
-      \strng{fullhashraw}{295a0e265da18f4d16655787c4f4353f}
-      \strng{bibnamehash}{295a0e265da18f4d16655787c4f4353f}
-      \strng{authorbibnamehash}{295a0e265da18f4d16655787c4f4353f}
-      \strng{authornamehash}{295a0e265da18f4d16655787c4f4353f}
-      \strng{authorfullhash}{295a0e265da18f4d16655787c4f4353f}
-      \strng{authorfullhashraw}{295a0e265da18f4d16655787c4f4353f}
+      \strng{namehash}{8ddfb36c2a13a689c75a880205cc63bc}
+      \strng{fullhash}{8ddfb36c2a13a689c75a880205cc63bc}
+      \strng{fullhashraw}{8ddfb36c2a13a689c75a880205cc63bc}
+      \strng{bibnamehash}{8ddfb36c2a13a689c75a880205cc63bc}
+      \strng{authorbibnamehash}{8ddfb36c2a13a689c75a880205cc63bc}
+      \strng{authornamehash}{8ddfb36c2a13a689c75a880205cc63bc}
+      \strng{authorfullhash}{8ddfb36c2a13a689c75a880205cc63bc}
+      \strng{authorfullhashraw}{8ddfb36c2a13a689c75a880205cc63bc}
       \field{sortinit}{S}
       \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Economic Journal}
+      \field{journaltitle}{The Economic Journal}
       \field{number}{540}
       \field{title}{Planned Obsolescence as an Incentive Device for Unobservable Quality}
       \field{volume}{119}
       \field{year}{2009}
       \field{pages}{1405\bibrangedash 1421}
       \range{pages}{17}
+      \verb{doi}
+      \verb 10.1111/j.1468-0297.2009.02290.x
+      \endverb
     \endentry
     \entry{SuJudd2012}{article}{}{}
       \name{author}{2}{}{%
-        {{hash=445c59686baabd147e98fc25cd563c09}{%
+        {{hash=895aec53142beef16dd2592a05e8b53f}{%
            family={Su},
            familyi={S\bibinitperiod},
-           given={C.-L.},
+           given={Che-Lin},
            giveni={C\bibinithyphendelim L\bibinitperiod}}}%
-        {{hash=a0c1dbffa6ac0b33b9dca081186d0965}{%
+        {{hash=7fa8c147c0c943e5602616a80ff907a9}{%
            family={Judd},
            familyi={J\bibinitperiod},
-           given={K.\bibnamedelimi L.},
+           given={Kenneth\bibnamedelima L.},
            giveni={K\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
       }
-      \strng{namehash}{03b73893d1c060a89f1216a878e9afa9}
-      \strng{fullhash}{03b73893d1c060a89f1216a878e9afa9}
-      \strng{fullhashraw}{03b73893d1c060a89f1216a878e9afa9}
-      \strng{bibnamehash}{03b73893d1c060a89f1216a878e9afa9}
-      \strng{authorbibnamehash}{03b73893d1c060a89f1216a878e9afa9}
-      \strng{authornamehash}{03b73893d1c060a89f1216a878e9afa9}
-      \strng{authorfullhash}{03b73893d1c060a89f1216a878e9afa9}
-      \strng{authorfullhashraw}{03b73893d1c060a89f1216a878e9afa9}
+      \strng{namehash}{385204ef12949b80c4a6cd633fcba682}
+      \strng{fullhash}{385204ef12949b80c4a6cd633fcba682}
+      \strng{fullhashraw}{385204ef12949b80c4a6cd633fcba682}
+      \strng{bibnamehash}{385204ef12949b80c4a6cd633fcba682}
+      \strng{authorbibnamehash}{385204ef12949b80c4a6cd633fcba682}
+      \strng{authornamehash}{385204ef12949b80c4a6cd633fcba682}
+      \strng{authorfullhash}{385204ef12949b80c4a6cd633fcba682}
+      \strng{authorfullhashraw}{385204ef12949b80c4a6cd633fcba682}
       \field{sortinit}{S}
       \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
       \field{extradatescope}{labelyear}
@@ -2189,13 +2397,16 @@
       \field{year}{2012}
       \field{pages}{2213\bibrangedash 2230}
       \range{pages}{18}
+      \verb{doi}
+      \verb 10.3982/ECTA7925
+      \endverb
     \endentry
     \entry{Su1975}{article}{}{}
       \name{author}{1}{}{%
         {{hash=a8608439e63435f59f1e3d3833037de9}{%
            family={Su},
            familyi={S\bibinitperiod},
-           given={Teddy\bibnamedelima T},
+           given={Teddy\bibnamedelima T.},
            giveni={T\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
       }
       \strng{namehash}{a8608439e63435f59f1e3d3833037de9}
@@ -2212,41 +2423,30 @@
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{abstract}{No abstract is available for this item.}
       \field{journaltitle}{American Economic Review}
-      \field{month}{3}
       \field{number}{1}
       \field{title}{Durability of Consumption Goods Reconsidered}
       \field{volume}{65}
       \field{year}{1975}
       \field{pages}{148\bibrangedash 157}
       \range{pages}{10}
-      \verb{doi}
-      \verb None
-      \endverb
-      \verb{urlraw}
-      \verb https://ideas.repec.org/a/aea/aecrev/v65y1975i1p148-57.html
-      \endverb
-      \verb{url}
-      \verb https://ideas.repec.org/a/aea/aecrev/v65y1975i1p148-57.html
-      \endverb
     \endentry
     \entry{Swan1970}{article}{}{}
       \name{author}{1}{}{%
-        {{hash=fe59a67c88fb7f1f72c9a7ac16be1d0a}{%
+        {{hash=a7120393553150a0cab2bb0c8fc1e3cb}{%
            family={Swan},
            familyi={S\bibinitperiod},
-           given={P.\bibnamedelimi L.},
+           given={Peter\bibnamedelima L.},
            giveni={P\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
       }
-      \strng{namehash}{fe59a67c88fb7f1f72c9a7ac16be1d0a}
-      \strng{fullhash}{fe59a67c88fb7f1f72c9a7ac16be1d0a}
-      \strng{fullhashraw}{fe59a67c88fb7f1f72c9a7ac16be1d0a}
-      \strng{bibnamehash}{fe59a67c88fb7f1f72c9a7ac16be1d0a}
-      \strng{authorbibnamehash}{fe59a67c88fb7f1f72c9a7ac16be1d0a}
-      \strng{authornamehash}{fe59a67c88fb7f1f72c9a7ac16be1d0a}
-      \strng{authorfullhash}{fe59a67c88fb7f1f72c9a7ac16be1d0a}
-      \strng{authorfullhashraw}{fe59a67c88fb7f1f72c9a7ac16be1d0a}
+      \strng{namehash}{a7120393553150a0cab2bb0c8fc1e3cb}
+      \strng{fullhash}{a7120393553150a0cab2bb0c8fc1e3cb}
+      \strng{fullhashraw}{a7120393553150a0cab2bb0c8fc1e3cb}
+      \strng{bibnamehash}{a7120393553150a0cab2bb0c8fc1e3cb}
+      \strng{authorbibnamehash}{a7120393553150a0cab2bb0c8fc1e3cb}
+      \strng{authornamehash}{a7120393553150a0cab2bb0c8fc1e3cb}
+      \strng{authorfullhash}{a7120393553150a0cab2bb0c8fc1e3cb}
+      \strng{authorfullhashraw}{a7120393553150a0cab2bb0c8fc1e3cb}
       \field{extraname}{1}
       \field{sortinit}{S}
       \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
@@ -2264,20 +2464,20 @@
     \endentry
     \entry{Swan1972}{article}{}{}
       \name{author}{1}{}{%
-        {{hash=fe59a67c88fb7f1f72c9a7ac16be1d0a}{%
+        {{hash=a7120393553150a0cab2bb0c8fc1e3cb}{%
            family={Swan},
            familyi={S\bibinitperiod},
-           given={P.\bibnamedelimi L.},
+           given={Peter\bibnamedelima L.},
            giveni={P\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
       }
-      \strng{namehash}{fe59a67c88fb7f1f72c9a7ac16be1d0a}
-      \strng{fullhash}{fe59a67c88fb7f1f72c9a7ac16be1d0a}
-      \strng{fullhashraw}{fe59a67c88fb7f1f72c9a7ac16be1d0a}
-      \strng{bibnamehash}{fe59a67c88fb7f1f72c9a7ac16be1d0a}
-      \strng{authorbibnamehash}{fe59a67c88fb7f1f72c9a7ac16be1d0a}
-      \strng{authornamehash}{fe59a67c88fb7f1f72c9a7ac16be1d0a}
-      \strng{authorfullhash}{fe59a67c88fb7f1f72c9a7ac16be1d0a}
-      \strng{authorfullhashraw}{fe59a67c88fb7f1f72c9a7ac16be1d0a}
+      \strng{namehash}{a7120393553150a0cab2bb0c8fc1e3cb}
+      \strng{fullhash}{a7120393553150a0cab2bb0c8fc1e3cb}
+      \strng{fullhashraw}{a7120393553150a0cab2bb0c8fc1e3cb}
+      \strng{bibnamehash}{a7120393553150a0cab2bb0c8fc1e3cb}
+      \strng{authorbibnamehash}{a7120393553150a0cab2bb0c8fc1e3cb}
+      \strng{authornamehash}{a7120393553150a0cab2bb0c8fc1e3cb}
+      \strng{authorfullhash}{a7120393553150a0cab2bb0c8fc1e3cb}
+      \strng{authorfullhashraw}{a7120393553150a0cab2bb0c8fc1e3cb}
       \field{extraname}{2}
       \field{sortinit}{S}
       \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
@@ -2292,23 +2492,26 @@
       \field{year}{1972}
       \field{pages}{575\bibrangedash 585}
       \range{pages}{11}
+      \verb{doi}
+      \verb 10.1086/259906
+      \endverb
     \endentry
     \entry{Waldman1993}{article}{}{}
       \name{author}{1}{}{%
-        {{hash=267fce6fc1414e23117c86b8052a0b3e}{%
+        {{hash=aebbee27ef374ea21c8ece8d8162c8a6}{%
            family={Waldman},
            familyi={W\bibinitperiod},
-           given={M.},
+           given={Michael},
            giveni={M\bibinitperiod}}}%
       }
-      \strng{namehash}{267fce6fc1414e23117c86b8052a0b3e}
-      \strng{fullhash}{267fce6fc1414e23117c86b8052a0b3e}
-      \strng{fullhashraw}{267fce6fc1414e23117c86b8052a0b3e}
-      \strng{bibnamehash}{267fce6fc1414e23117c86b8052a0b3e}
-      \strng{authorbibnamehash}{267fce6fc1414e23117c86b8052a0b3e}
-      \strng{authornamehash}{267fce6fc1414e23117c86b8052a0b3e}
-      \strng{authorfullhash}{267fce6fc1414e23117c86b8052a0b3e}
-      \strng{authorfullhashraw}{267fce6fc1414e23117c86b8052a0b3e}
+      \strng{namehash}{aebbee27ef374ea21c8ece8d8162c8a6}
+      \strng{fullhash}{aebbee27ef374ea21c8ece8d8162c8a6}
+      \strng{fullhashraw}{aebbee27ef374ea21c8ece8d8162c8a6}
+      \strng{bibnamehash}{aebbee27ef374ea21c8ece8d8162c8a6}
+      \strng{authorbibnamehash}{aebbee27ef374ea21c8ece8d8162c8a6}
+      \strng{authornamehash}{aebbee27ef374ea21c8ece8d8162c8a6}
+      \strng{authorfullhash}{aebbee27ef374ea21c8ece8d8162c8a6}
+      \strng{authorfullhashraw}{aebbee27ef374ea21c8ece8d8162c8a6}
       \field{extraname}{1}
       \field{sortinit}{W}
       \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
@@ -2316,7 +2519,7 @@
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Quarterly Journal of Economics}
+      \field{journaltitle}{The Quarterly Journal of Economics}
       \field{number}{1}
       \field{title}{A New Perspective on Planned Obsolescence}
       \field{volume}{108}
@@ -2326,20 +2529,20 @@
     \endentry
     \entry{Waldman1996}{article}{}{}
       \name{author}{1}{}{%
-        {{hash=267fce6fc1414e23117c86b8052a0b3e}{%
+        {{hash=aebbee27ef374ea21c8ece8d8162c8a6}{%
            family={Waldman},
            familyi={W\bibinitperiod},
-           given={M.},
+           given={Michael},
            giveni={M\bibinitperiod}}}%
       }
-      \strng{namehash}{267fce6fc1414e23117c86b8052a0b3e}
-      \strng{fullhash}{267fce6fc1414e23117c86b8052a0b3e}
-      \strng{fullhashraw}{267fce6fc1414e23117c86b8052a0b3e}
-      \strng{bibnamehash}{267fce6fc1414e23117c86b8052a0b3e}
-      \strng{authorbibnamehash}{267fce6fc1414e23117c86b8052a0b3e}
-      \strng{authornamehash}{267fce6fc1414e23117c86b8052a0b3e}
-      \strng{authorfullhash}{267fce6fc1414e23117c86b8052a0b3e}
-      \strng{authorfullhashraw}{267fce6fc1414e23117c86b8052a0b3e}
+      \strng{namehash}{aebbee27ef374ea21c8ece8d8162c8a6}
+      \strng{fullhash}{aebbee27ef374ea21c8ece8d8162c8a6}
+      \strng{fullhashraw}{aebbee27ef374ea21c8ece8d8162c8a6}
+      \strng{bibnamehash}{aebbee27ef374ea21c8ece8d8162c8a6}
+      \strng{authorbibnamehash}{aebbee27ef374ea21c8ece8d8162c8a6}
+      \strng{authornamehash}{aebbee27ef374ea21c8ece8d8162c8a6}
+      \strng{authorfullhash}{aebbee27ef374ea21c8ece8d8162c8a6}
+      \strng{authorfullhashraw}{aebbee27ef374ea21c8ece8d8162c8a6}
       \field{extraname}{2}
       \field{sortinit}{W}
       \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
@@ -2347,9 +2550,9 @@
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{RAND Journal of Economics}
+      \field{journaltitle}{The RAND Journal of Economics}
       \field{number}{3}
-      \field{title}{Planned Obsolescence and the R\&D Decision}
+      \field{title}{Planned Obsolescence and the {R\&D} Decision}
       \field{volume}{27}
       \field{year}{1996}
       \field{pages}{583\bibrangedash 595}
@@ -2357,20 +2560,20 @@
     \endentry
     \entry{Waldman2003}{article}{}{}
       \name{author}{1}{}{%
-        {{hash=267fce6fc1414e23117c86b8052a0b3e}{%
+        {{hash=aebbee27ef374ea21c8ece8d8162c8a6}{%
            family={Waldman},
            familyi={W\bibinitperiod},
-           given={M.},
+           given={Michael},
            giveni={M\bibinitperiod}}}%
       }
-      \strng{namehash}{267fce6fc1414e23117c86b8052a0b3e}
-      \strng{fullhash}{267fce6fc1414e23117c86b8052a0b3e}
-      \strng{fullhashraw}{267fce6fc1414e23117c86b8052a0b3e}
-      \strng{bibnamehash}{267fce6fc1414e23117c86b8052a0b3e}
-      \strng{authorbibnamehash}{267fce6fc1414e23117c86b8052a0b3e}
-      \strng{authornamehash}{267fce6fc1414e23117c86b8052a0b3e}
-      \strng{authorfullhash}{267fce6fc1414e23117c86b8052a0b3e}
-      \strng{authorfullhashraw}{267fce6fc1414e23117c86b8052a0b3e}
+      \strng{namehash}{aebbee27ef374ea21c8ece8d8162c8a6}
+      \strng{fullhash}{aebbee27ef374ea21c8ece8d8162c8a6}
+      \strng{fullhashraw}{aebbee27ef374ea21c8ece8d8162c8a6}
+      \strng{bibnamehash}{aebbee27ef374ea21c8ece8d8162c8a6}
+      \strng{authorbibnamehash}{aebbee27ef374ea21c8ece8d8162c8a6}
+      \strng{authornamehash}{aebbee27ef374ea21c8ece8d8162c8a6}
+      \strng{authorfullhash}{aebbee27ef374ea21c8ece8d8162c8a6}
+      \strng{authorfullhashraw}{aebbee27ef374ea21c8ece8d8162c8a6}
       \field{extraname}{3}
       \field{sortinit}{W}
       \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
@@ -2385,13 +2588,11 @@
       \field{year}{2003}
       \field{pages}{131\bibrangedash 154}
       \range{pages}{24}
+      \verb{doi}
+      \verb 10.1257/089533003321164985
+      \endverb
     \endentry
   \enddatalist
-  \missing{LS2004}
-  \missing{MoritaWaldman2004}
-  \missing{MoritaWaldman2010}
-  \missing{Schmalensee1974}
-  \missing{perzanowski}
 \endrefsection
 \endinput
 

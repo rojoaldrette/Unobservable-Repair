@@ -10,7 +10,7 @@
 \contentsline {section}{\numberline {2.6}Contribución}{11}{}%
 \contentsline {chapter}{\numberline {3}Modelo}{12}{}%
 \contentsline {section}{\numberline {3.1}Panorama general del modelo}{12}{}%
-\contentsline {section}{\numberline {3.2}Modelo base: Gillingham (2021)}{13}{}%
+\contentsline {section}{\numberline {3.2}Modelo base \blx@tocontentsinit {0}\textcite {Gillingham2022}}{13}{}%
 \contentsline {section}{\numberline {3.3}Entorno y agentes}{15}{}%
 \contentsline {section}{\numberline {3.4}Acciones, información y estados}{17}{}%
 \contentsline {section}{\numberline {3.5}Tecnología: envejecimiento, avería y desgaste}{18}{}%
@@ -53,5 +53,5 @@
 \contentsline {paragraph}{Matriz de transición del desgaste.}{61}{}%
 \contentsline {chapter}{\numberline {D}Contribuciones a la verosimilitud}{63}{}%
 \contentsline {chapter}{\numberline {E}Verosimilitud por celdas}{64}{}%
-\contentsline {chapter}{\numberline {F}Probabilidades de elección del equilibrio simulado}{65}{}%
+\contentsline {chapter}{\numberline {F}Probabilidades de elección simuladas}{65}{}%
 \contentsline {chapter}{Referencias}{69}{}%
