@@ -1,0 +1,14 @@
+@article{ad4592b9-03d8-32e1-8056-3f16c0443201,
+ ISSN = {00129682, 14680262},
+ URL = {http://www.jstor.org/stable/1914157},
+ abstract = {It is commonly believed that textbook publishers attempt to "kill off" competition from used textbooks through yearly edition changes. In the context of Wicksell's model of durable goods, Peter Swan has shown that such "planned obsolescence" is never optimal: a monopolist seller of durable goods maximizes profits by setting product durability equal to the competitive or socially optimal level, and efficiently extracts consumer surplus through sales price alone. This paper formulates a monopolist seller's choice of price and durability as the solution to a Stackelberg game between the monopolist and consumers. We employ a new equilibrium model of a durable goods market which, unlike Wicksell's model, recognizes that scrappage of durables is endogenously determined. We show that with endogenous scrappage, consumers have a substitution possibility which constrains the profits of a monopolist seller. This constraint on profits causes the monopolist to distort durability from the socially optimal level. We derive conditions under which this distortion takes its most extreme form: the monopolist kills off competition from used durables by producing new assets of zero durability.},
+ author = {John Rust},
+ journal = {Econometrica},
+ number = {1},
+ pages = {65--86},
+ publisher = {[Wiley, Econometric Society]},
+ title = {When is it Optimal to Kill off the Market for Used Durable Goods?},
+ urldate = {2026-12-04},
+ volume = {54},
+ year = {1986}
+}

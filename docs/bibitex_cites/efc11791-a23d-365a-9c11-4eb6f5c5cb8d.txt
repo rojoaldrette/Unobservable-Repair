@@ -1,0 +1,14 @@
+@article{efc11791-a23d-365a-9c11-4eb6f5c5cb8d,
+ ISSN = {07416261},
+ URL = {http://www.jstor.org/stable/2555410},
+ abstract = {This article develops a short-run general equilibrium model of the automobile market by combining a discrete choice model of consumer automobile demand with simple models of new automobile production and used vehicle scrappage. The theoretical model allows an unlimited degree of heterogeneity of both consumers and automobiles, with equilibrium defined as aggregate demand equal to supply for every vehicle type. Econometric estimates of the scrappage and demand functions are then used to create a simulation model of the automobile market, which is used to provide forecasts of automobile sales, stocks, and scrappage for the 1978-1990 period.},
+ author = {James Berkovec},
+ journal = {The RAND Journal of Economics},
+ number = {2},
+ pages = {195--214},
+ publisher = {[RAND Corporation, Wiley]},
+ title = {New Car Sales and Used Car Stocks: A Model of the Automobile Market},
+ urldate = {2026-12-04},
+ volume = {16},
+ year = {1985}
+}

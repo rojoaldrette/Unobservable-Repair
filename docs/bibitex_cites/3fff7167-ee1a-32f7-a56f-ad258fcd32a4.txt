@@ -1,0 +1,14 @@
+@article{3fff7167-ee1a-32f7-a56f-ad258fcd32a4,
+ ISSN = {00411655, 15265447},
+ URL = {http://www.jstor.org/stable/25768106},
+ abstract = {It has been suggested that a used car is scrapped when its price net of repair costs falls below its scrap value. This simple hypothesis captures the essence of the important idea that the life spans of durable goods are determined by both economic and technical considerations. We present empirical evidence based on an explicit econometric model of the scrappage decision. Analyzing make-model-vintage specific scrappage rates in Israel for 1979, we find that the hypothesized inverse relationship between price and scrappage probability exists and is of striking magnitude. This finding, when combined with the fact that new car prices in Israel are almost triple CIF prices, may explain why the median life expectancy of a vehicle in Israel is so much longer than that of a similar vehicle in Western Europe or the United States.},
+ author = {CHARLES F. MANSKI and EPHRAIM GOLDIN},
+ journal = {Transportation Science},
+ number = {4},
+ pages = {365--375},
+ publisher = {INFORMS},
+ title = {An Econometric Analysis of Automobile Scrappage},
+ urldate = {2026-12-04},
+ volume = {17},
+ year = {1983}
+}

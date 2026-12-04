@@ -1,0 +1,15 @@
+@article{602cd41d-8ec0-3bcd-bad9-8866cea48e82,
+ ISSN = {00223808, 1537534X},
+ URL = {http://www.jstor.org/stable/10.1086/316096},
+ abstract = {This paper studies the effects of subsidies on durable goods markets. In particular, we focus on a recent policy in France in which the governments of Balladur and Juppé subsidized the replacement of old cars with new ones. To study this policy, we construct a dynamic stochastic discrete choice model of car ownership at the household level. The resulting decision rules and equilibrium conditions are used to estimate the underlying parameters of the model using aggregate data. These policy functions are used to evaluate the short‐ and long‐run effects of the French policies. We find that these policies do stimulate the automobile sector in the short run but, through the induced changes in the cross‐sectional distribution of car ages, create the basis for subsequent low activity. Further, while these policies increase government revenues in the short run, revenues in the long run are lower relative to a baseline without intervention.},
+ author = {Jérôme Adda and Russell Cooper},
+ journal = {Journal of Political Economy},
+ number = {4},
+ pages = {778--806},
+ publisher = {The University of Chicago Press},
+ title = {Balladurette and Juppette: A Discrete Analysis of Scrapping
+Subsidies},
+ urldate = {2026-12-04},
+ volume = {108},
+ year = {2000}
+}

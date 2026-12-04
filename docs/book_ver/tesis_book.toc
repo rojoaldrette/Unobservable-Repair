@@ -22,49 +22,36 @@
 \contentsline {section}{\numberline {3.8}Mercado y agregación}{23}{}%
 \contentsline {section}{\numberline {3.9}Equilibrio}{24}{}%
 \contentsline {section}{\numberline {3.10}Diferencias con \blx@tocontentsinit {0}\textcite {Gillingham2022}}{25}{}%
-\contentsline {section}{\numberline {3.11}Suposiciones clave}{25}{}%
-\contentsline {section}{\numberline {3.12}Estados y decisiones del consumidor}{27}{}%
-\contentsline {section}{\numberline {3.13}Modelo de elección dinámico de los consumidores}{30}{}%
-\contentsline {subsection}{\numberline {3.13.1}Funciones de valor por decisión}{31}{}%
-\contentsline {paragraph}{Reparación.}{31}{}%
-\contentsline {paragraph}{Intercambio.}{32}{}%
-\contentsline {subsection}{\numberline {3.13.2}El operador de Bellman}{33}{}%
-\contentsline {paragraph}{Existencia y unicidad.}{33}{}%
-\contentsline {section}{\numberline {3.14}Probabilidades}{33}{}%
-\contentsline {section}{\numberline {3.15}Equilibrio}{36}{}%
-\contentsline {subsection}{\numberline {3.15.1}Precios y distribuciones}{36}{}%
-\contentsline {subsection}{\numberline {3.15.2}Matriz de intercambio}{38}{}%
-\contentsline {subsection}{\numberline {3.15.3}Matriz de transición física}{40}{}%
-\contentsline {subsection}{\numberline {3.15.4}Matriz de transición del coeficiente de avería}{41}{}%
-\contentsline {section}{\numberline {3.16}Equilibrio con consumidores heterogéneos}{44}{}%
-\contentsline {chapter}{\numberline {4}Modelo econométrico}{45}{}%
-\contentsline {section}{\numberline {4.1}Datos}{45}{}%
-\contentsline {section}{\numberline {4.2}Parámetros a estimar}{46}{}%
-\contentsline {section}{\numberline {4.3}Máxima verosilimitud}{46}{}%
-\contentsline {subsection}{\numberline {4.3.1}Versión por celdas}{48}{}%
-\contentsline {section}{\numberline {4.4}Identificación de la reparación no observada}{48}{}%
-\contentsline {chapter}{\numberline {5}Equilibrio simulado}{50}{}%
-\contentsline {section}{\numberline {5.1}Cálculo del equilibrio}{59}{}%
-\contentsline {chapter}{\numberline {6}Diseño de Monte Carlo}{61}{}%
-\contentsline {section}{\numberline {6.1}La economía simulada}{61}{}%
-\contentsline {subsection}{\numberline {6.1.1}Cálculo del equilibrio}{64}{}%
-\contentsline {section}{\numberline {6.2}Generación de los datos}{64}{}%
-\contentsline {section}{\numberline {6.3}Estimadores}{65}{}%
-\contentsline {subsection}{\numberline {6.3.1}Maximización}{66}{}%
-\contentsline {chapter}{\numberline {7}Resultados}{67}{}%
-\contentsline {section}{\numberline {7.1}Estimación de parámetros estructurales por diseño}{67}{}%
-\contentsline {section}{\numberline {7.2}Equilibrios estimados}{71}{}%
-\contentsline {section}{\numberline {7.3}Estimación de reparación no observada}{73}{}%
-\contentsline {subsection}{\numberline {7.3.1}Mezcla observada}{74}{}%
-\contentsline {chapter}{\numberline {8}Limitaciones y extensiones}{76}{}%
-\contentsline {chapter}{\numberline {9}Conclusiones}{79}{}%
-\contentsline {chapter}{\numberline {A}Demostración de la proposición~\ref {prop:bellman}}{81}{}%
-\contentsline {chapter}{\numberline {B}Probabilidades de elección}{82}{}%
-\contentsline {chapter}{\numberline {C}Demanda, oferta y matrices de transición}{84}{}%
-\contentsline {paragraph}{Precios y distribuciones.}{84}{}%
-\contentsline {paragraph}{Matriz de la etapa de cambio.}{85}{}%
-\contentsline {paragraph}{Matriz de transición física.}{87}{}%
-\contentsline {paragraph}{Matriz de transición del desgaste.}{87}{}%
-\contentsline {chapter}{\numberline {D}Contribuciones a la verosimilitud}{89}{}%
-\contentsline {chapter}{\numberline {E}Verosimilitud por celdas}{90}{}%
-\contentsline {chapter}{Referencias}{91}{}%
+\contentsline {chapter}{\numberline {4}Modelo econométrico}{26}{}%
+\contentsline {section}{\numberline {4.1}Datos}{26}{}%
+\contentsline {section}{\numberline {4.2}Parámetros a estimar}{27}{}%
+\contentsline {section}{\numberline {4.3}Máxima verosilimitud}{27}{}%
+\contentsline {subsection}{\numberline {4.3.1}Versión por celdas}{29}{}%
+\contentsline {section}{\numberline {4.4}Identificación de la reparación no observada}{29}{}%
+\contentsline {chapter}{\numberline {5}Diseño de Monte Carlo}{31}{}%
+\contentsline {section}{\numberline {5.1}La economía simulada}{31}{}%
+\contentsline {section}{\numberline {5.2}Equilibrio simulado}{34}{}%
+\contentsline {subsection}{\numberline {5.2.1}Precios y distribución}{34}{}%
+\contentsline {subsection}{\numberline {5.2.2}Probabilidades de elección}{37}{}%
+\contentsline {section}{\numberline {5.3}Cálculo del equilibrio}{38}{}%
+\contentsline {section}{\numberline {5.4}Generación de los datos}{38}{}%
+\contentsline {section}{\numberline {5.5}Estimadores}{39}{}%
+\contentsline {subsection}{\numberline {5.5.1}Maximización}{40}{}%
+\contentsline {chapter}{\numberline {6}Resultados}{41}{}%
+\contentsline {section}{\numberline {6.1}Estimación de parámetros estructurales por diseño}{41}{}%
+\contentsline {section}{\numberline {6.2}Equilibrios estimados}{45}{}%
+\contentsline {section}{\numberline {6.3}Estimación de reparación no observada}{47}{}%
+\contentsline {subsection}{\numberline {6.3.1}Mezcla observada}{48}{}%
+\contentsline {chapter}{\numberline {7}Limitaciones y extensiones}{50}{}%
+\contentsline {chapter}{\numberline {8}Conclusiones}{53}{}%
+\contentsline {chapter}{\numberline {A}Demostración de la proposición~\ref {prop:bellman}}{55}{}%
+\contentsline {chapter}{\numberline {B}Probabilidades de elección}{56}{}%
+\contentsline {chapter}{\numberline {C}Demanda, oferta y matrices de transición}{58}{}%
+\contentsline {paragraph}{Precios y distribuciones.}{58}{}%
+\contentsline {paragraph}{Matriz de la etapa de cambio.}{59}{}%
+\contentsline {paragraph}{Matriz de transición física.}{61}{}%
+\contentsline {paragraph}{Matriz de transición del desgaste.}{61}{}%
+\contentsline {chapter}{\numberline {D}Contribuciones a la verosimilitud}{63}{}%
+\contentsline {chapter}{\numberline {E}Verosimilitud por celdas}{64}{}%
+\contentsline {chapter}{\numberline {F}Probabilidades de elección del equilibrio simulado}{65}{}%
+\contentsline {chapter}{Referencias}{69}{}%

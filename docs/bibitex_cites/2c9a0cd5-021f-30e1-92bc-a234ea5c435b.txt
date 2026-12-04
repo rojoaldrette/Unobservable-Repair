@@ -1,0 +1,13 @@
+@article{2c9a0cd5-021f-30e1-92bc-a234ea5c435b,
+ ISSN = {00335533, 15314650},
+ URL = {http://www.jstor.org/stable/2118504},
+ author = {Michael Waldman},
+ journal = {The Quarterly Journal of Economics},
+ number = {1},
+ pages = {273--283},
+ publisher = {Oxford University Press},
+ title = {A New Perspective on Planned Obsolescence},
+ urldate = {2026-12-04},
+ volume = {108},
+ year = {1993}
+}

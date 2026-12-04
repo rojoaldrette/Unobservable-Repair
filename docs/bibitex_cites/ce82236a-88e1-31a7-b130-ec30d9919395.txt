@@ -1,0 +1,14 @@
+@article{ce82236a-88e1-31a7-b130-ec30d9919395,
+ ISSN = {00129682, 14680262},
+ URL = {http://www.jstor.org/stable/2171802},
+ abstract = {This paper develops techniques for empirically analyzing demand and supply in differentiated products markets and then applies these techniques to analyze equilibrium in the U.S. automobile industry. Our primary goal is to present a framework which enables one to obtain estimates of demand and cost parameters for a class of oligopolistic differentiated products markets. These estimates can be obtained using only widely available product-level and aggregate consumer-level data, and they are consistent with a structural model of equilibrium in an oligopolistic industry. When we apply the techniques developed here to the U.S. automobile market, we obtain cost and demand parameters for (essentially) all models marketed over a twenty year period.},
+ author = {Steven Berry and James Levinsohn and Ariel Pakes},
+ journal = {Econometrica},
+ number = {4},
+ pages = {841--890},
+ publisher = {[Wiley, Econometric Society]},
+ title = {Automobile Prices in Market Equilibrium},
+ urldate = {2026-12-04},
+ volume = {63},
+ year = {1995}
+}

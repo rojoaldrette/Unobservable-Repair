@@ -1,0 +1,13 @@
+@article{fd0bf650-8d3f-3aba-b54e-797d20d7412c,
+ ISSN = {00222186, 15375285},
+ URL = {http://www.jstor.org/stable/725018},
+ author = {R. H. Coase},
+ journal = {The Journal of Law & Economics},
+ number = {1},
+ pages = {143--149},
+ publisher = {[University of Chicago Press, Booth School of Business, University of Chicago, University of Chicago Law School]},
+ title = {Durability and Monopoly},
+ urldate = {2026-12-04},
+ volume = {15},
+ year = {1972}
+}

@@ -1,0 +1,13 @@
+@article{a878a9e8-c669-3178-9ba1-debdf46e2a89,
+ ISSN = {00129682, 14680262},
+ URL = {http://www.jstor.org/stable/2692293},
+ author = {Thierry Magnac and David Thesmar},
+ journal = {Econometrica},
+ number = {2},
+ pages = {801--816},
+ publisher = {[Wiley, Econometric Society]},
+ title = {Identifying Dynamic Discrete Decision Processes},
+ urldate = {2026-12-04},
+ volume = {70},
+ year = {2002}
+}

@@ -1,0 +1,14 @@
+@article{dfd0cd97-61a6-3a11-b2c7-10207fe6ca90,
+ ISSN = {07416261},
+ URL = {http://www.jstor.org/stable/2555411},
+ abstract = {In this article we develop a dynamic model of household vehicle ownership and utilization behavior by using data that were generated before, during, and after the 1979 energy crisis. The principal empirical findings are that households have maintained a distinct preference for American over foreign cars, but also have strong brand loyalties. The results suggest that notwithstanding recent financial trends, U.S. firms must continue to make technological improvements in their vehicles and must combat the brand loyalty that has developed for foreign vehicles if the domestic automobile industry is to be viable at the present scale of operations.},
+ author = {Fred Mannering and Clifford Winston},
+ journal = {The RAND Journal of Economics},
+ number = {2},
+ pages = {215--236},
+ publisher = {[RAND Corporation, Wiley]},
+ title = {A Dynamic Empirical Analysis of Household Vehicle Ownership and Utilization},
+ urldate = {2026-12-04},
+ volume = {16},
+ year = {1985}
+}

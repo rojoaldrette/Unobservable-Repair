@@ -1,0 +1,13 @@
+@article{6e8955dd-d32c-317f-a6ca-ad56c385bca8,
+ ISSN = {00028282},
+ URL = {http://www.jstor.org/stable/1818288},
+ author = {Peter L. Swan},
+ journal = {The American Economic Review},
+ number = {5},
+ pages = {884--894},
+ publisher = {American Economic Association},
+ title = {Durability of Consumption Goods},
+ urldate = {2026-12-04},
+ volume = {60},
+ year = {1970}
+}

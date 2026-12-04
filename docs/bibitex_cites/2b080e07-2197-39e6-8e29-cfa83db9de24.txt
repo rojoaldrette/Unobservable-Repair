@@ -1,0 +1,14 @@
+@article{2b080e07-2197-39e6-8e29-cfa83db9de24,
+ ISSN = {00335533, 15314650},
+ URL = {http://www.jstor.org/stable/1879431},
+ abstract = {I. Introduction, 488.--II. The model with automobiles as an example, 489.--III. Examples and applications, 492.--IV. Counteracting institutions, 499.--V. Conclusion, 500.},
+ author = {George A. Akerlof},
+ journal = {The Quarterly Journal of Economics},
+ number = {3},
+ pages = {488--500},
+ publisher = {Oxford University Press},
+ title = {The Market for "Lemons": Quality Uncertainty and the Market Mechanism},
+ urldate = {2026-12-04},
+ volume = {84},
+ year = {1970}
+}
