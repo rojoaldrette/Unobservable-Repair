@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.8.28)  3 DEC 2026 22:54
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.8.28)  3 DEC 2026 23:01
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -713,8 +713,19 @@ Package csquotes Info: Checking for multilingual support...
 Package csquotes Info: ... found 'babel' package.
 Package csquotes Info: Adjusting default style.
 Package csquotes Info: Redefining alias 'default' -> 'spanish'.
+ (./tesis_book.aux
+LaTeX Info: Redefining \. on input line 10.
+LaTeX Info: Redefining \% on input line 10.
+Package babel Info: 'spanish' activates 'spanish' shorthands.
+(babel)             Reported on input line 10.
 
-No file tesis_book.aux.
+
+LaTeX Warning: Label `fig:decision-tree' multiply defined.
+
+
+LaTeX Warning: Label `tab:parametros' multiply defined.
+
+)
 \openout1 = `tesis_book.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 37.
@@ -733,9 +744,7 @@ LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 37.
 LaTeX Font Info:    ... okay on input line 37.
 LaTeX Info: Redefining \. on input line 37.
 LaTeX Info: Redefining \% on input line 37.
-Package babel Info: 'spanish' activates 'spanish' shorthands.
-(babel)             Reported on input line 37.
-(c:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+ (c:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
 \scratchcounter=\count466
 \scratchdimen=\dimen300
@@ -838,23 +847,31 @@ Overfull \hbox (7.60558pt too wide) in paragraph at lines 46--48
 
 [1
 
+] (./tesis_book.toc
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 5.
+ (c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 5.
+ (c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+) [2
+
 ]
-No file tesis_book.toc.
+LaTeX Info: Redefining \. on input line 68.
+LaTeX Info: Redefining \% on input line 68.
+Package babel Info: 'spanish' activates 'spanish' shorthands.
+(babel)             Reported on input line 68.
+ [3])
 \tf@toc=\write5
 \openout5 = `tesis_book.toc'.
 
-[2
-
-]
+LaTeX Info: Redefining \. on input line 50.
+LaTeX Info: Redefining \% on input line 50.
+ [4]
 Cap\'{\i }tulo 1.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 54.
-(c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
-File: umsa.fd 2013/01/14 v3.01 AMS symbols A
-)
-LaTeX Font Info:    Trying to load font information for U+msb on input line 54.
- (c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
-File: umsb.fd 2013/01/14 v3.01 AMS symbols B
-)
 
 LaTeX Warning: Citation 'economist_refaccion' on page 1 undefined on input line 54.
 
@@ -867,8 +884,6 @@ LaTeX Warning: Citation 'perzanowski' on page 1 undefined on input line 56.
 ]
 LaTeX Info: Redefining \. on input line 65.
 LaTeX Info: Redefining \% on input line 65.
-Package babel Info: 'spanish' activates 'spanish' shorthands.
-(babel)             Reported on input line 65.
  [2]
 LaTeX Info: Redefining \. on input line 74.
 LaTeX Info: Redefining \% on input line 74.
@@ -934,28 +949,18 @@ LaTeX Info: Redefining \% on input line 200.
 LaTeX Info: Redefining \. on input line 213.
 LaTeX Info: Redefining \% on input line 213.
  [16]
-
-LaTeX Warning: Reference `fig:decision-tree' on page 17 undefined on input line 225.
-
 LaTeX Info: Redefining \. on input line 278.
 LaTeX Info: Redefining \% on input line 278.
-[17]
+ [17]
 LaTeX Info: Redefining \. on input line 286.
 LaTeX Info: Redefining \% on input line 286.
  [18]
 LaTeX Info: Redefining \. on input line 304.
 LaTeX Info: Redefining \% on input line 304.
  [19]
-
-LaTeX Warning: Reference `eq:preferencias' on page 20 undefined on input line 322.
-
 LaTeX Info: Redefining \. on input line 325.
 LaTeX Info: Redefining \% on input line 325.
-[20]
-
-LaTeX Warning: Reference `eq:vr' on page 21 undefined on input line 341.
-
-
+ [20]
 Overfull \hbox (11.15683pt too wide) detected at line 346
 []\OML/cmm/m/it/10.95 ^^W[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 x\OT1/cmr/m/n/10.95 ) = \OML/cmm/m/it/10.95 ^^V[]P[] \OMS/cmsy/m/n/10.95 ^^@ \OML/cmm/m/it/10.95 T[];  ^^W[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 x\OT1/cmr/m/n/10.95 ) = \OML/cmm/m/it/10.95 ^^V[][][];  B[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 h\OT1/cmr/m/n/10.95 ) = \OML/cmm/m/it/10.95 u[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 h\OT1/cmr/m/n/10.95 ) \OMS/cmsy/m/n/10.95 ^^@ \OML/cmm/m/it/10.95 ^^V[]P[] \OMS/cmsy/m/n/10.95 ^^@ \OML/cmm/m/it/10.95 T[] \OT1/cmr/m/n/10.95 + \OML/cmm/m/it/10.95 v[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 h\OT1/cmr/m/n/10.95 )
  []
@@ -963,45 +968,25 @@ Overfull \hbox (11.15683pt too wide) detected at line 346
 LaTeX Info: Redefining \. on input line 354.
 LaTeX Info: Redefining \% on input line 354.
 [21]
-
-LaTeX Warning: Reference `eq:V' on page 22 undefined on input line 359.
-
-
-LaTeX Warning: Reference `eq:EV-def' on page 22 undefined on input line 359.
-
-
-LaTeX Warning: Reference `eq:vr' on page 22 undefined on input line 363.
-
-
-LaTeX Warning: Reference `eq:v-decision' on page 22 undefined on input line 363.
-
-
-LaTeX Warning: Reference `eq:Gamma' on page 22 undefined on input line 371.
-
-
-LaTeX Warning: Reference `eq:v-decision' on page 22 undefined on input line 371.
-
 LaTeX Info: Redefining \. on input line 372.
 LaTeX Info: Redefining \% on input line 372.
-[22]
+ [22]
+LaTeX Info: Redefining \. on input line 386.
+LaTeX Info: Redefining \% on input line 386.
+ [23]
 
-LaTeX Warning: Reference `eq:pr' on page 23 undefined on input line 382.
+LaTeX Warning: Citation 'LS2004' on page 24 undefined on input line 386.
 
 
-LaTeX Warning: Citation 'LS2004' on page 23 undefined on input line 386.
-
-LaTeX Info: Redefining \. on input line 387.
-LaTeX Info: Redefining \% on input line 387.
-[23]
 Overfull \hbox (11.52849pt too wide) in paragraph at lines 396--397
 []\T1/cmr/m/n/10.95 el mer-ca-do de ca-da co-che usa-do se va-cía: $\OML/cmm/m/it/10.95 ED\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 P; q\OT1/cmr/m/n/10.95 ) = [][] \OML/cmm/m/it/10.95 f[] ED[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 P; q[]\OT1/cmr/m/n/10.95 ) =
  []
 
-LaTeX Info: Redefining \. on input line 404.
-LaTeX Info: Redefining \% on input line 404.
+LaTeX Info: Redefining \. on input line 403.
+LaTeX Info: Redefining \% on input line 403.
 [24]
-LaTeX Info: Redefining \. on input line 423.
-LaTeX Info: Redefining \% on input line 423.
+LaTeX Info: Redefining \. on input line 421.
+LaTeX Info: Redefining \% on input line 421.
  [25]
 LaTeX Info: Redefining \. on input line 434.
 LaTeX Info: Redefining \% on input line 434.
@@ -1012,8 +997,8 @@ LaTeX Info: Redefining \% on input line 444.
 LaTeX Info: Redefining \. on input line 456.
 LaTeX Info: Redefining \% on input line 456.
  [28]
-LaTeX Info: Redefining \. on input line 523.
-LaTeX Info: Redefining \% on input line 523.
+LaTeX Info: Redefining \. on input line 520.
+LaTeX Info: Redefining \% on input line 520.
  [29]
 Overfull \hbox (12.37686pt too wide) detected at line 529
 [][]
@@ -1108,9 +1093,6 @@ LaTeX Info: Redefining \% on input line 882.
  [44]
 Cap\'{\i }tulo 4.
 
-LaTeX Warning: Reference `tab:observables' on page 45 undefined on input line 891.
-
-
 LaTeX Warning: Reference `sec:identificacion' on page 45 undefined on input line 919.
 
 [45
@@ -1127,28 +1109,16 @@ Overfull \hbox (3.86134pt too wide) detected at line 945
 []\OML/cmm/m/it/10.95 l[] \OT1/cmr/m/n/10.95 = [] +[]1 \OMS/cmsy/m/n/10.95 ^^@ \OML/cmm/m/it/10.95 s[] [] :
  []
 
-
-LaTeX Warning: Reference `eq:LL' on page 47 undefined on input line 958.
-
 LaTeX Info: Redefining \. on input line 959.
 LaTeX Info: Redefining \% on input line 959.
 [47]
-
-LaTeX Warning: Reference `ap:celdas' on page 48 undefined on input line 960.
-
-
-LaTeX Warning: Reference `eq:Z' on page 48 undefined on input line 969.
-
 LaTeX Info: Redefining \. on input line 973.
 LaTeX Info: Redefining \% on input line 973.
-[48]
+ [48]
 LaTeX Info: Redefining \. on input line 980.
 LaTeX Info: Redefining \% on input line 980.
  [49]
 Cap\'{\i }tulo 5.
-
-LaTeX Warning: Reference `tab:parametros' on page 50 undefined on input line 990.
-
 [50
 
 ]
@@ -1158,12 +1128,12 @@ LaTeX Info: Redefining \% on input line 1032.
 LaTeX Info: Redefining \. on input line 1034.
 LaTeX Info: Redefining \% on input line 1034.
  [52]
-<figuras/fig9_desgaste_edad.pdf, id=340, 409.08081pt x 205.78883pt>
+<figuras/fig9_desgaste_edad.pdf, id=347, 409.08081pt x 205.78883pt>
 File: figuras/fig9_desgaste_edad.pdf Graphic file (type pdf)
 <use figuras/fig9_desgaste_edad.pdf>
 Package pdftex.def Info: figuras/fig9_desgaste_edad.pdf  used on input line 1040.
 (pdftex.def)             Requested size: 360.0pt x 181.10414pt.
-<figuras/fig8_reparar_desgaste.pdf, id=341, 416.2752pt x 184.10782pt>
+<figuras/fig8_reparar_desgaste.pdf, id=348, 416.2752pt x 184.10782pt>
 File: figuras/fig8_reparar_desgaste.pdf Graphic file (type pdf)
 <use figuras/fig8_reparar_desgaste.pdf>
 Package pdftex.def Info: figuras/fig8_reparar_desgaste.pdf  used on input line 1049.
@@ -1171,7 +1141,7 @@ Package pdftex.def Info: figuras/fig8_reparar_desgaste.pdf  used on input line 1
 LaTeX Info: Redefining \. on input line 1054.
 LaTeX Info: Redefining \% on input line 1054.
  [53 <./figuras/fig9_desgaste_edad.pdf>]
-<figuras/fig10_precios_verdad.pdf, id=376, 419.88837pt x 335.87482pt>
+<figuras/fig10_precios_verdad.pdf, id=383, 419.88837pt x 335.87482pt>
 File: figuras/fig10_precios_verdad.pdf Graphic file (type pdf)
 <use figuras/fig10_precios_verdad.pdf>
 Package pdftex.def Info: figuras/fig10_precios_verdad.pdf  used on input line 1057.
@@ -1179,7 +1149,7 @@ Package pdftex.def Info: figuras/fig10_precios_verdad.pdf  used on input line 10
 LaTeX Info: Redefining \. on input line 1061.
 LaTeX Info: Redefining \% on input line 1061.
  [54 <./figuras/fig8_reparar_desgaste.pdf>]
-<figuras/fig11_distribucion_verdad.pdf, id=410, 419.8464pt x 509.32285pt>
+<figuras/fig11_distribucion_verdad.pdf, id=417, 419.8464pt x 509.32285pt>
 File: figuras/fig11_distribucion_verdad.pdf Graphic file (type pdf)
 <use figuras/fig11_distribucion_verdad.pdf>
 Package pdftex.def Info: figuras/fig11_distribucion_verdad.pdf  used on input line 1067.
@@ -1187,7 +1157,7 @@ Package pdftex.def Info: figuras/fig11_distribucion_verdad.pdf  used on input li
 LaTeX Info: Redefining \. on input line 1071.
 LaTeX Info: Redefining \% on input line 1071.
  [55 <./figuras/fig10_precios_verdad.pdf>]
-<figuras/fig13a_ccp_mantener.pdf, id=435, 430.12296pt x 509.32285pt>
+<figuras/fig13a_ccp_mantener.pdf, id=442, 430.12296pt x 509.32285pt>
 File: figuras/fig13a_ccp_mantener.pdf Graphic file (type pdf)
 <use figuras/fig13a_ccp_mantener.pdf>
 Package pdftex.def Info: figuras/fig13a_ccp_mantener.pdf  used on input line 1086.
@@ -1195,7 +1165,7 @@ Package pdftex.def Info: figuras/fig13a_ccp_mantener.pdf  used on input line 108
 LaTeX Info: Redefining \. on input line 1090.
 LaTeX Info: Redefining \% on input line 1090.
  [56 <./figuras/fig11_distribucion_verdad.pdf>]
-<figuras/fig13b_ccp_vender.pdf, id=464, 430.12296pt x 509.32285pt>
+<figuras/fig13b_ccp_vender.pdf, id=472, 430.12296pt x 509.32285pt>
 File: figuras/fig13b_ccp_vender.pdf Graphic file (type pdf)
 <use figuras/fig13b_ccp_vender.pdf>
 Package pdftex.def Info: figuras/fig13b_ccp_vender.pdf  used on input line 1097.
@@ -1203,7 +1173,7 @@ Package pdftex.def Info: figuras/fig13b_ccp_vender.pdf  used on input line 1097.
 LaTeX Info: Redefining \. on input line 1101.
 LaTeX Info: Redefining \% on input line 1101.
  [57 <./figuras/fig13a_ccp_mantener.pdf>]
-<figuras/fig13c_ccp_chatarrizar.pdf, id=511, 430.12296pt x 509.32285pt>
+<figuras/fig13c_ccp_chatarrizar.pdf, id=519, 430.12296pt x 509.32285pt>
 File: figuras/fig13c_ccp_chatarrizar.pdf Graphic file (type pdf)
 <use figuras/fig13c_ccp_chatarrizar.pdf>
 Package pdftex.def Info: figuras/fig13c_ccp_chatarrizar.pdf  used on input line 1107.
@@ -1221,27 +1191,15 @@ Cap\'{\i }tulo 6.
 [61
 
 ]
-
-LaTeX Warning: Reference `tab:parametros' on page 62 undefined on input line 1146.
-
-
-LaTeX Warning: Reference `eq:pendiente' on page 62 undefined on input line 1180.
-
 LaTeX Info: Redefining \. on input line 1192.
 LaTeX Info: Redefining \% on input line 1192.
-[62]
+ [62]
 LaTeX Info: Redefining \. on input line 1199.
 LaTeX Info: Redefining \% on input line 1199.
  [63]
-
-LaTeX Warning: Reference `eq:pendiente' on page 64 undefined on input line 1199.
-
 LaTeX Info: Redefining \. on input line 1220.
 LaTeX Info: Redefining \% on input line 1220.
-[64]
-
-LaTeX Warning: Reference `tab:parametros' on page 65 undefined on input line 1238.
-
+ [64]
 
 LaTeX Warning: Citation 'LiuNocedal1989' on page 65 undefined on input line 1245.
 
@@ -1267,7 +1225,7 @@ Cap\'{\i }tulo 7.
 LaTeX Warning: Float too large for page by 9.1163pt on input line 71.
 
 )
-<figuras/fig3a_dispersion_comunes.pdf, id=631, 373.52927pt x 410.30946pt>
+<figuras/fig3a_dispersion_comunes.pdf, id=638, 373.52927pt x 410.30946pt>
 File: figuras/fig3a_dispersion_comunes.pdf Graphic file (type pdf)
 <use figuras/fig3a_dispersion_comunes.pdf>
 Package pdftex.def Info: figuras/fig3a_dispersion_comunes.pdf  used on input line 1273.
@@ -1278,22 +1236,15 @@ LaTeX Info: Redefining \% on input line 1282.
 LaTeX Info: Redefining \. on input line 1282.
 LaTeX Info: Redefining \% on input line 1282.
  [69] (./tablas/tab_propios.tex)
-<figuras/fig3b_dispersion_propios.pdf, id=694, 367.38533pt x 189.16327pt>
+<figuras/fig3b_dispersion_propios.pdf, id=703, 367.38533pt x 189.16327pt>
 File: figuras/fig3b_dispersion_propios.pdf Graphic file (type pdf)
 <use figuras/fig3b_dispersion_propios.pdf>
 Package pdftex.def Info: figuras/fig3b_dispersion_propios.pdf  used on input line 1288.
 (pdftex.def)             Requested size: 360.0pt x 185.36427pt.
-
-
-LaTeX Warning: Reference `fig:dispersion_comun' on page 70 undefined on input line 1290.
-
-
-LaTeX Warning: Reference `fig:dispersion_comun' on page 70 undefined on input line 1290.
-
 LaTeX Info: Redefining \. on input line 1293.
 LaTeX Info: Redefining \% on input line 1293.
-[70]
-<figuras/fig4_precios.pdf, id=700, 462.65585pt x 350.57976pt>
+ [70]
+<figuras/fig4_precios.pdf, id=707, 462.65585pt x 350.57976pt>
 File: figuras/fig4_precios.pdf Graphic file (type pdf)
 <use figuras/fig4_precios.pdf>
 Package pdftex.def Info: figuras/fig4_precios.pdf  used on input line 1303.
@@ -1304,7 +1255,7 @@ LaTeX Info: Redefining \% on input line 1308.
 LaTeX Info: Redefining \. on input line 1313.
 LaTeX Info: Redefining \% on input line 1313.
  [72 <./figuras/fig4_precios.pdf>]
-<figuras/fig5_poblacion.pdf, id=797, 462.65585pt x 350.57976pt>
+<figuras/fig5_poblacion.pdf, id=804, 462.65585pt x 350.57976pt>
 File: figuras/fig5_poblacion.pdf Graphic file (type pdf)
 <use figuras/fig5_poblacion.pdf>
 Package pdftex.def Info: figuras/fig5_poblacion.pdf  used on input line 1316.
@@ -1312,12 +1263,12 @@ Package pdftex.def Info: figuras/fig5_poblacion.pdf  used on input line 1316.
 LaTeX Info: Redefining \. on input line 1329.
 LaTeX Info: Redefining \% on input line 1329.
  [73 <./figuras/fig5_poblacion.pdf>]
-<figuras/fig6_reparar_edad.pdf, id=858, 416.2752pt x 205.78883pt>
+<figuras/fig6_reparar_edad.pdf, id=865, 416.2752pt x 205.78883pt>
 File: figuras/fig6_reparar_edad.pdf Graphic file (type pdf)
 <use figuras/fig6_reparar_edad.pdf>
 Package pdftex.def Info: figuras/fig6_reparar_edad.pdf  used on input line 1332.
 (pdftex.def)             Requested size: 360.0pt x 177.97661pt.
-<figuras/fig7a_mezcla_observada.pdf, id=859, 416.2752pt x 198.56183pt>
+<figuras/fig7a_mezcla_observada.pdf, id=866, 416.2752pt x 198.56183pt>
 File: figuras/fig7a_mezcla_observada.pdf Graphic file (type pdf)
 <use figuras/fig7a_mezcla_observada.pdf>
 Package pdftex.def Info: figuras/fig7a_mezcla_observada.pdf  used on input line 1346.
@@ -1325,21 +1276,14 @@ Package pdftex.def Info: figuras/fig7a_mezcla_observada.pdf  used on input line 
 LaTeX Info: Redefining \. on input line 1350.
 LaTeX Info: Redefining \% on input line 1350.
  [74 <./figuras/fig6_reparar_edad.pdf>]
-<figuras/fig7b_componentes.pdf, id=904, 416.2752pt x 176.88083pt>
+<figuras/fig7b_componentes.pdf, id=912, 416.2752pt x 176.88083pt>
 File: figuras/fig7b_componentes.pdf Graphic file (type pdf)
 <use figuras/fig7b_componentes.pdf>
 Package pdftex.def Info: figuras/fig7b_componentes.pdf  used on input line 1356.
 (pdftex.def)             Requested size: 360.0pt x 152.97551pt.
-
-
-LaTeX Warning: Reference `fig:mezcla' on page 75 undefined on input line 1357.
-
-
-LaTeX Warning: Reference `fig:mezcla' on page 75 undefined on input line 1357.
-
 LaTeX Info: Redefining \. on input line 1364.
 LaTeX Info: Redefining \% on input line 1364.
-[75 <./figuras/fig7a_mezcla_observada.pdf> <./figuras/fig7b_componentes.pdf>]
+ [75 <./figuras/fig7a_mezcla_observada.pdf> <./figuras/fig7b_componentes.pdf>]
 Cap\'{\i }tulo 8.
 [76
 
@@ -1358,12 +1302,6 @@ LaTeX Info: Redefining \. on input line 1393.
 LaTeX Info: Redefining \% on input line 1393.
  [80]
 Ap\'{e}ndice A.
-
-LaTeX Warning: Reference `prop:bellman' on page 81 undefined on input line 1393.
-
-
-LaTeX Warning: Reference `eq:vr' on page 81 undefined on input line 1402.
-
 [81
 
 ]
@@ -1371,62 +1309,42 @@ Ap\'{e}ndice B.
 [82
 
 ]
+LaTeX Info: Redefining \. on input line 1444.
+LaTeX Info: Redefining \% on input line 1444.
+ [83]
+Ap\'{e}ndice C.
+[84
 
-LaTeX Warning: Reference `eq:pr' on page 83 undefined on input line 1439.
-
-c:/Users/rorya/Desktop/COLMEX/TESIS/Tesis/tesis_final_1/docs/book_ver/tesis_book.tex:1444: Undefined control sequence.
-l.1444 \chepter
-               {Demanda, oferta y matrices de transiciÃ³n}\label{ap:matrices}
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-LaTeX Info: Redefining \. on input line 1455.
-LaTeX Info: Redefining \% on input line 1455.
-[83]
-LaTeX Info: Redefining \. on input line 1501.
-LaTeX Info: Redefining \% on input line 1501.
- [84]
+]
+LaTeX Info: Redefining \. on input line 1514.
+LaTeX Info: Redefining \% on input line 1514.
+ [85]
 Overfull \hbox (15.3255pt too wide) detected at line 1550
 \OT1/cmr/m/n/10.95 ^^A[] = [] \OML/cmm/m/it/10.95 ;  \OT1/cmr/m/n/10.95 ^^A[] = [] \OML/cmm/m/it/10.95 ;
  []
 
-LaTeX Info: Redefining \. on input line 1552.
-LaTeX Info: Redefining \% on input line 1552.
-[85]
-LaTeX Info: Redefining \. on input line 1585.
-LaTeX Info: Redefining \% on input line 1585.
- [86]
+LaTeX Info: Redefining \. on input line 1564.
+LaTeX Info: Redefining \% on input line 1564.
+[86]
 Overfull \hbox (2.1443pt too wide) in paragraph at lines 1590--1591
  \T1/cmr/bx/n/10.95 Ma-triz de tran-si-ción del des-gas-te.[] \T1/cmr/m/n/10.95 Aquí nos dis-tin-gui-mos de []Gi-llingham
  []
 
-
-LaTeX Warning: Reference `eq:Z' on page 87 undefined on input line 1616.
-
-LaTeX Info: Redefining \. on input line 1624.
-LaTeX Info: Redefining \% on input line 1624.
+LaTeX Info: Redefining \. on input line 1607.
+LaTeX Info: Redefining \% on input line 1607.
 [87]
 LaTeX Info: Redefining \. on input line 1633.
 LaTeX Info: Redefining \% on input line 1633.
  [88]
-Ap\'{e}ndice C.
-
-LaTeX Warning: Reference `eq:l-chatarra' on page 89 undefined on input line 1641.
-
+Ap\'{e}ndice D.
 [89
 
 ]
-Ap\'{e}ndice D.
+Ap\'{e}ndice E.
 
 Overfull \hbox (12.24884pt too wide) in paragraph at lines 1650--1651
 \T1/cmr/m/n/10.95 es-tá va-cío cuan-do $\OML/cmm/m/it/10.95 e[] \OT1/cmr/m/n/10.95 = (\OML/cmm/m/it/10.95 D \OT1/cmr/m/n/10.95 = 1)$\T1/cmr/m/n/10.95 . Una cel-da es $\OML/cmm/m/it/10.95 c \OT1/cmr/m/n/10.95 = []\OML/cmm/m/it/10.95 m; ^^\; ^^N[]; e[]; w[]; ^^N[][]$\T1/cmr/m/n/10.95 .
  []
-
-
-LaTeX Warning: Reference `eq:LL' on page 90 undefined on input line 1657.
 
 [90
 
@@ -1489,7 +1407,7 @@ L3 programming layer <2026-08-10>
 LaTeX Warning: There were undefined references.
 
 
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+LaTeX Warning: There were multiply-defined labels.
 
 
 Package biblatex Warning: Please (re)run Biber on the file:
@@ -1501,18 +1419,18 @@ Package logreq Info: Writing requests to 'tesis_book.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 27453 strings out of 467099
- 555768 string characters out of 5412502
- 1425269 words of memory out of 5000000
- 56348 multiletter control sequences out of 15000+600000
- 657056 words of font info for 105 fonts, out of 8000000 for 9000
+ 27658 strings out of 467099
+ 558177 string characters out of 5412502
+ 1430574 words of memory out of 5000000
+ 56548 multiletter control sequences out of 15000+600000
+ 657746 words of font info for 106 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 92i,20n,104p,2377b,2957s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex9.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx0900.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1000.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1095.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1440.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx2074.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx2488.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfcc1095.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm0600.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm0700.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm0800.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm0900.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1728.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfsl1095.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfss0800.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfti0900.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfti1000.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfti1095.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1095.pfb>
-Output written on tesis_book.pdf (98 pages, 1808109 bytes).
+ 92i,20n,104p,2377b,3697s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex9.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx0900.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1000.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1095.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1440.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx2074.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx2488.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfcc1095.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm0600.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm0700.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm0800.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm0900.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1728.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfsl1095.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfss0800.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfti0900.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfti1000.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfti1095.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1095.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfxc1095.pfb>
+Output written on tesis_book.pdf (100 pages, 1825074 bytes).
 PDF statistics:
- 1175 PDF objects out of 1200 (max. 8388607)
- 763 compressed objects within 8 object streams
+ 1186 PDF objects out of 1200 (max. 8388607)
+ 770 compressed objects within 8 object streams
  0 named destinations out of 1000 (max. 500000)
  467 words of extra memory for PDF output out of 10000 (max. 10000000)
 

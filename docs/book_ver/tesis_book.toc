@@ -60,10 +60,11 @@
 \contentsline {chapter}{\numberline {9}Conclusiones}{79}{}%
 \contentsline {chapter}{\numberline {A}Demostración de la proposición~\ref {prop:bellman}}{81}{}%
 \contentsline {chapter}{\numberline {B}Probabilidades de elección}{82}{}%
-\contentsline {paragraph}{Precios y distribuciones.}{83}{}%
-\contentsline {paragraph}{Matriz de la etapa de cambio.}{84}{}%
-\contentsline {paragraph}{Matriz de transición física.}{86}{}%
+\contentsline {chapter}{\numberline {C}Demanda, oferta y matrices de transición}{84}{}%
+\contentsline {paragraph}{Precios y distribuciones.}{84}{}%
+\contentsline {paragraph}{Matriz de la etapa de cambio.}{85}{}%
+\contentsline {paragraph}{Matriz de transición física.}{87}{}%
 \contentsline {paragraph}{Matriz de transición del desgaste.}{87}{}%
-\contentsline {chapter}{\numberline {C}Contribuciones a la verosimilitud}{89}{}%
-\contentsline {chapter}{\numberline {D}Verosimilitud por celdas}{90}{}%
+\contentsline {chapter}{\numberline {D}Contribuciones a la verosimilitud}{89}{}%
+\contentsline {chapter}{\numberline {E}Verosimilitud por celdas}{90}{}%
 \contentsline {chapter}{Referencias}{91}{}%
