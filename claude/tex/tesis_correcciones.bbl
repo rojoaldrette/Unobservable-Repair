@@ -1430,6 +1430,43 @@
       \field{pages}{503\bibrangedash 528}
       \range{pages}{26}
     \endentry
+    \entry{LS2004}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=514f234998109861e517950e12116811}{%
+           family={Ljungqvist},
+           familyi={L\bibinitperiod},
+           given={Lars},
+           giveni={L\bibinitperiod}}}%
+        {{hash=7befdd517ea754e0194ebd60f235f738}{%
+           family={Sargent},
+           familyi={S\bibinitperiod},
+           given={Thomas\bibnamedelima J.},
+           giveni={T\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cambridge, MA}%
+      }
+      \list{publisher}{1}{%
+        {MIT Press}%
+      }
+      \strng{namehash}{166970758136e74bebfd8c299112836a}
+      \strng{fullhash}{166970758136e74bebfd8c299112836a}
+      \strng{fullhashraw}{166970758136e74bebfd8c299112836a}
+      \strng{bibnamehash}{166970758136e74bebfd8c299112836a}
+      \strng{authorbibnamehash}{166970758136e74bebfd8c299112836a}
+      \strng{authornamehash}{166970758136e74bebfd8c299112836a}
+      \strng{authorfullhash}{166970758136e74bebfd8c299112836a}
+      \strng{authorfullhashraw}{166970758136e74bebfd8c299112836a}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{2}
+      \field{title}{Recursive Macroeconomic Theory}
+      \field{year}{2004}
+    \endentry
     \entry{MagnacThesmar2002}{article}{}{}
       \name{author}{2}{}{%
         {{hash=3817096fd19b673cde697f0dfec9d0d6}{%
@@ -2065,44 +2102,6 @@
       \field{year}{1974}
       \field{pages}{277\bibrangedash 287}
       \range{pages}{11}
-    \endentry
-    \entry{SLP1989}{book}{}{}
-      \name{author}{3}{}{%
-        {{hash=54076121fd2a2ec0e76aa2628dfed95d}{%
-           family={Stokey},
-           familyi={S\bibinitperiod},
-           given={N.\bibnamedelimi L.},
-           giveni={N\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
-        {{hash=03c2f49b0d2db428ed94d386078c3f7c}{%
-           family={Lucas},
-           familyi={L\bibinitperiod},
-           given={R.\bibnamedelimi E.},
-           giveni={R\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
-        {{hash=439a99f9032b31e6e56631fdc7966a55}{%
-           family={Prescott},
-           familyi={P\bibinitperiod},
-           given={E.\bibnamedelimi C.},
-           giveni={E\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
-      }
-      \list{publisher}{1}{%
-        {Harvard University Press}%
-      }
-      \strng{namehash}{1f1a76c509dcea15ab5156ea20465a70}
-      \strng{fullhash}{094dad3c8a09ea73cf8eddfcce9bc62b}
-      \strng{fullhashraw}{094dad3c8a09ea73cf8eddfcce9bc62b}
-      \strng{bibnamehash}{094dad3c8a09ea73cf8eddfcce9bc62b}
-      \strng{authorbibnamehash}{094dad3c8a09ea73cf8eddfcce9bc62b}
-      \strng{authornamehash}{1f1a76c509dcea15ab5156ea20465a70}
-      \strng{authorfullhash}{094dad3c8a09ea73cf8eddfcce9bc62b}
-      \strng{authorfullhashraw}{094dad3c8a09ea73cf8eddfcce9bc62b}
-      \field{sortinit}{S}
-      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{title}{Recursive Methods in Economic Dynamics}
-      \field{year}{1989}
     \endentry
     \entry{Stolyarov2002}{article}{}{}
       \name{author}{1}{}{%

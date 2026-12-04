@@ -426,7 +426,7 @@ Para cada tipo de hogar, las probabilidades de elección describen cómo se muev
 La demanda de un coche usado $(j,a,w)$, $D_{jaw}(P,q)$, es la masa de hogares que lo compran, sumando sobre los estados de los que vienen; la oferta, $S_{jaw}(P,q)$, es la masa de dueños de ese coche que se deshacen de él y lo venden en lugar de chatarrizarlo. El exceso de demanda es $ED(P,q)=D(P,q)-S(P,q)$, sumado sobre los tipos de hogar con sus pesos $f_\tau$. Las definiciones formales de $D$, $S$, $\Omega$, $Q$ y $A$ están en el apéndice~\ref{ap:matrices}.
 \end{correccion}
 
-\corr{Para precios dados, $\Omega(P,R)QA(P,R)$ es una matriz estocástica de dimensión finita. Como todas las probabilidades de elección son estrictamente positivas, desde cualquier estado se llega con probabilidad positiva al estado sin coche en un periodo, y de ahí se puede permanecer sin coche; por tanto, la cadena tiene una sola clase recurrente y es aperiódica, y por el teorema fundamental de las cadenas de Markov tiene una distribución invariante única $q=q\,\Omega(P,R)QA(P,R)$, a la que converge $q_0\big(\Omega(P,R)QA(P,R)\big)^k$ desde cualquier $q_0$ \parencite[teorema 1]{Gillingham2022}; véase también \textcite[cap. 11]{SLP1989}. Agregar la matriz $A$ no cambia el argumento, porque solo usa que las probabilidades de elección son positivas.}
+Para precios dados, $\Omega(P,R)QA(P,R)$ es una matriz estocástica de dimensión finita, pues es el producto de tres matrices estocásticas. Además, todas sus entradas son estrictamente positivas. Como todas las probabilidades de elección son estrictamente positivas, desde cualquier estado el hogar puede, con probabilidad positiva, quedarse sin coche o comprar un coche nuevo o usado de cualquier marca y edad. Las columnas de los estados terminal y sin coche coinciden con las de $\Omega(P,R)Q$, porque $A$ actúa sobre ellos como la identidad; se llega a ellos al descomponerse el coche, con probabilidad $s(w)>0$, o al quedarse sin coche. Para un coche activo, $(\Omega QA)_{x,(j,a,w')}=\sum_w(\Omega Q)_{x,(j,a,w)}\,Z(w'\mid j,a-1,w)$. El primer factor es positivo para algún $w$, porque desde cualquier estado se compra un coche de marca $j$ y edad $a-1$ que sobrevive con probabilidad $1-s(w)>0$. El segundo es positivo para todo $w'$, porque $Z$ es una mezcla convexa de densidades $f(\cdot\mid r)$ que asignan masa positiva a cada punto de la malla. Así, desde cualquier estado se llega a cualquier otro en un solo periodo con probabilidad positiva, y la cadena tiene una distribución invariante única $q=q\,\Omega(P,R)QA(P,R)$, a la que converge $q_0\big(\Omega(P,R)QA(P,R)\big)^k$ desde cualquier distribución inicial $q_0$ \parencite[teorema~1]{Gillingham2022}; véase también \textcite[sec.~2.2.2, teorema~1, p.~33]{LS2004}.
 
 \subsection{Equilibrio}\label{sec:equilibrio}
 
@@ -504,15 +504,13 @@ Choques idiosincráticos $\epsilon$ & sí & no \\
 
 \nota{se eliminó el párrafo de comparación con BLP; queda una nota al pie en la sección 4.3}
 
-\subsection{\corr{Parámetros a estimar}}
+\subsection{Parámetros a estimar}
 
-\begin{correccion}
 El vector de parámetros a estimar es
 \[
 \theta=\Big(\underbrace{\mu_\tau,\;u_{0,\tau j},\;u_{1,\tau j},\;u_w}_{\text{preferencias}},\;\underbrace{T_{b,\tau},\;T^{\emptyset}_{b,\tau},\;T_s,\;\sigma_D}_{\text{costos de transacción}},\;\underbrace{\alpha_{0j},\;\alpha_{1j}}_{\text{avería}},\;\underbrace{{\color{red}\gamma_j},\;\kappa,\;\sigma_\eta}_{\text{desgaste}},\;\underbrace{\sigma_r}_{\text{reparación}}\Big),
 \]
 para todos los tipos $\tau$ y marcas $j$. Están fijos el factor de descuento $\beta$, las escalas $\sigma$, $\sigma_y$ y $\sigma_w$, y son datos los precios de los coches nuevos $\overline{P}_j$, los de chatarra $\underline{P}_j$ y los de reparación $R_m$. Los precios de los usados no se observan ni se estiman como parámetros libres: se sustituyen por los precios de equilibrio que implica el modelo, $P_m(\theta)$.
-\end{correccion}
 
 \subsection{Máxima verosimilitud}
 
@@ -670,7 +668,7 @@ En cada régimen $m$ simulamos un panel de $N=10{,}000$ hogares distintos, la mi
 
 Del panel completo guardamos todo lo que pasó, incluyendo las variables que en la realidad no se observan, y construimos los distintos diseños borrando columnas. Así, las diferencias entre diseños se deben solo a la información y no a la muestra.
 
-\subsection{Estimadores}\label{sec:estimadores}
+\subsection{Estimadores}
 
 Sobre el mismo panel estimamos cuatro modelos:
 \begin{center}
@@ -688,9 +686,8 @@ Gillingham & \rc{Sin reparación} \parencite{Gillingham2022} & \multicolumn{2}{c
 \end{tabular}
 \end{adjustbox}
 \end{center}
-\nota{la etiqueta ``Aldrette (2026)'' se cambió por una descripción de cada diseño}
 
-En todos los diseños se observa, por hogar y año, el tipo, el régimen, el estado $(j,a,w)$, el resultado (mantener, vender o chatarrizar, comprar o no y qué coche con qué $w$) y el $w'$ del coche si sobrevive. Los precios de los usados nunca se observan. El diseño 1 es una verosimilitud sin mezclas: $\kappa$, ${\color{red}\gamma_j}$ y $\sigma_\eta$ salen de las transiciones de $w$ condicionales en $r$, $\sigma_r$ de cómo responde la tasa de reparación a $R_m$, y la curva de accidentes de los accidentes observados. El diseño 2 es la pregunta central: no se observa $r$ y la transición observada de $w$ es la mezcla $Z$. El diseño 3 es la verosimilitud de la sección anterior, que además mezcla accidentes y chatarrización voluntaria, como en el registro danés que usan Gillingham et al. (2022). Las comparaciones de interés son el diseño 1 contra el 2 (el costo de no observar la reparación) y el 2 contra el 3 (el costo adicional de no distinguir el motivo de salida).
+En todos los diseños se observa, por hogar y año, el tipo, el régimen, el estado $(j,a,w)$, el resultado (mantener, vender o chatarrizar, comprar o no y qué coche con qué $w$) y el $w'$ del coche si sobrevive. Los precios de los usados nunca se observan. El diseño 1 es una verosimilitud sin mezclas: $\kappa$, $\gamma_j$ y $\sigma_\eta$ salen de las transiciones de $w$ condicionales en $r$, $\sigma_r$ de cómo responde la tasa de reparación a $R_m$, y la curva de accidentes de los accidentes observados. El diseño 2 es la pregunta central: no se observa $r$ y la transición observada de $w$ es la mezcla $Z$. El diseño 3 es la verosimilitud de la sección anterior, que además mezcla accidentes y chatarrización voluntaria, como en el registro danés que usan Gillingham et al. (2022). Las comparaciones de interés son el diseño 1 contra el 2 (el costo de no observar la reparación) y el 2 contra el 3 (el costo adicional de no distinguir el motivo de salida).
 
 Para el estimador de Gillingham, transformamos el panel al espacio de estados de su modelo (marca y edad, sin $w$ ni $r$) y estimamos su modelo con una verosimilitud que observa el motivo de salida (accidente o chatarrización voluntaria), igual que el diseño 2. No usamos la verosimilitud del paper, que no observa el motivo, porque sin los años de inspección no existe variación suficiente que separe la mezcla de la chatarrización exógena y la probabilidad de accidentes, pues esta última tiene una forma funcional logit. Nuestros diseños logran separar esta mezcla sin necesidad de la variación traída de los años de inspección a cambio de la variación traída por las decisiones de reparación y el nivel de desgaste observado. \corr{Como su modelo está mal especificado para estos datos, su estimador no converge a los parámetros verdaderos sino a los \textit{pseudo-verdaderos} \parencite{White1982}: los valores que maximizan la log-verosimilitud esperada del modelo de Gillingham cuando los datos vienen de nuestro modelo, es decir, los de la versión del modelo de Gillingham que mejor aproxima a la economía con reparación. La diferencia entre esos valores y los verdaderos es el sesgo de ignorar la reparación.} Gillingham estima 20 parámetros: los de la tabla \ref{tab:parametros} salvo los de desgaste y reparación.
 
@@ -850,51 +847,189 @@ y $\Pi(r=1\mid h)$ dada por \eqref{eq:pr}. La decisión de chatarrizar y la de r
 \section{\corr{Demanda, oferta y matrices de transición}}\label{ap:matrices}
 %=====================================================================
 
-\nota{subsecciones ``Precios y distribuciones'', ``Matriz de intercambio'', ``Matriz de transición física'' y ``Matriz de transición del coeficiente de avería'' movidas desde el cuerpo; el texto es el mismo salvo las sustituciones globales}
+\nota{subsecciones ``Precios y distribuciones'', ``Matriz de intercambio'', ``Matriz de transición física'' y ``Matriz de transición del coeficiente de avería'' movidas desde el cuerpo, con su desarrollo completo; el texto es el mismo salvo las sustituciones globales}
 
-\paragraph{Precios y distribuciones.} El vector de precios del mercado secundario incluye solo coches activos
-\[\adjustbox{max width=\textwidth}{$\displaystyle P=(P_1,\dots,P_J)\in\mathbb{R}^{J(\bar{a}-1)W},\qquad P_j=(P_{j,1,w_1},\dots,P_{j,1,w_W},\dots,P_{j,\bar{a}-1,w_1},\dots,P_{j,\bar{a}-1,w_W})$}\]
-Sea $0\le q_{jaw}\le 1$ la fracción de hogares que inician el periodo con $(j,a,w)$. Entonces
-\[\adjustbox{max width=\textwidth}{$\displaystyle q=(q_1,\dots,q_J,q_{\emptyset}),\quad q_j=(q_{j,1,w_1},\dots,q_{j,\bar{a}-1,w_W},\,q_{j\bar{a}})\in\mathbb{R}^{(\bar{a}-1)W+1},\qquad q\in\mathbb{R}^{n},\; n=J(\bar{a}-1)W+J+1 .$}\]
-La demanda del coche usado $(j,a,w)$ y su oferta son
-\[\adjustbox{max width=\textwidth}{$\displaystyle D_{jaw}(P,q)=\Pi(j,a,w\mid\emptyset,P)q_{\emptyset}+\sum_{i=1}^{J}\Big[\sum_{d=1}^{\bar{a}}\sum_{y=w_1}^{w_W}\Pi(j,a,w\mid i,d,y,P)q_{idy}\Big],\qquad
-S_{jaw}(P,q)=(1-\Pi(K\mid j,a,w,P))(1-\Pi(D=1\mid j,a,w,P))q_{jaw}.$}\]
+\paragraph{Precios y distribuciones.} Recordemos que los precios de los coches nuevos $\overline{P}_j$ y los de chatarra $\underline{P}_j$ son exógenos. Los precios del mercado secundario son endógenos y los coches de edad $\bar{a}$ no se pueden intercambiar. Como el desgaste $w$ es continuo, lo discretizamos en $W$ puntos. El $w$ de los coches nuevos es fijo ($w=0$) y los coches terminales no tienen $w$, así que tanto el coche nuevo $(j,0)$ como el terminal $(j,\bar{a})$ son un solo estado por marca. El vector de precios del mercado secundario incluye solo coches activos:
+\[
+\begin{aligned}
+P&=(P_1,\dots,P_J)\in\mathbb{R}^{J(\bar{a}-1)W},\\
+P_j&=(P_{j,1,w_1},\dots,P_{j,1,w_W},\dots,P_{j,\bar{a}-1,w_1},\dots,P_{j,\bar{a}-1,w_W}).
+\end{aligned}
+\]
+Sea $0\le q_{jaw}\le 1$ la fracción de hogares que inician el periodo con $(j,a,w)$, antes de la etapa de cambio. El vector $q$ resume la distribución de la masa unitaria de hogares sobre todos los estados:
+\[
+q=(q_1,\dots,q_J,q_{\emptyset}),\qquad q_j=(q_{j,1,w_1},\dots,q_{j,\bar{a}-1,w_W},\,q_{j\bar{a}})\in\mathbb{R}^{(\bar{a}-1)W+1},
+\]
+de modo que $q\in\mathbb{R}^{n}$, con $n=J(\bar{a}-1)W+J+1$. Sus entradas suman uno.
 
-Usamos el ordenamiento de \textcite{Gillingham2022}: el hueco que deja el coche terminal en los estados de inicio de periodo lo ocupa el coche nuevo en los estados \rc{de posesión}. Para cada marca $j$, las filas de $\Omega$ son $(j,1,\cdot),\dots,(j,\bar{a}-1,\cdot),(j,\bar{a})$ y las columnas $(j,1,\cdot),\dots,(j,\bar{a}-1,\cdot),(j,0)$, donde $(j,a,\cdot)$ denota el bloque de $W$ niveles de desgaste. Con esto $\Omega$, $Q$ y $A$ son cuadradas de $n\times n$.
+La demanda del coche usado $(j,a,w)$ es la masa de hogares que lo compran, sumando sobre los estados de los que vienen:
+\[
+\begin{aligned}
+D_{jaw}(P,q)=\;&\Pi(j,a,w\mid\emptyset,P)\,q_{\emptyset}\\
+&+\sum_{i=1}^{J}\Big[\sum_{d=1}^{\bar{a}}\sum_{y=w_1}^{w_W}\Pi(j,a,w\mid i,d,y,P)\,q_{idy}\Big].
+\end{aligned}
+\]
+La oferta está compuesta por los dueños que no mantienen ni chatarrizan su coche:
+\[
+S_{jaw}(P,q)=\big(1-\Pi(K\mid j,a,w,P)\big)\big(1-\Pi(D=1\mid j,a,w,P)\big)\,q_{jaw}.
+\]
+Vectorizando, el exceso de demanda es $ED(P,q)=D(P,q)-S(P,q)$, y en equilibrio $ED(P,q)=0$.
 
-\paragraph{Matriz de la etapa de cambio.}
-\[\adjustbox{max width=\textwidth}{$\displaystyle 
+La distribución evoluciona en tres fases, cada una descrita por una matriz de transición: la etapa de cambio, $\Omega(P,R)$; la fase física, $Q$; y la fase de desgaste, $A(P,R)$. Usamos el ordenamiento de \textcite{Gillingham2022}: el hueco que deja el coche terminal en los estados de inicio de periodo lo ocupa el coche nuevo en los estados \rc{de posesión}. Así, para cada marca $j$,
+\begin{itemize}
+    \item inicio de periodo (filas de $\Omega$): $(j,1,\cdot),\dots,(j,\bar{a}-1,\cdot),\;(j,\bar{a})$;
+    \item posesión (columnas de $\Omega$): $(j,1,\cdot),\dots,(j,\bar{a}-1,\cdot),\;(j,0)$,
+\end{itemize}
+donde $(j,a,\cdot)$ denota el bloque de $W$ niveles de desgaste. Con esto $\Omega$, $Q$ y $A$ son cuadradas de $n\times n$.
+
+\paragraph{Matriz de la etapa de cambio.} $\Omega(P,R)$, de $n\times n$, es
+\[
 \Omega(P,R)=\begin{pmatrix}
     \Delta_{11}+\Lambda_{1} & \Delta_{12} & \dots & \Delta_{1J} & \Delta_{1\emptyset} \\
+    \Delta_{21} & \Delta_{22}+\Lambda_2 & \dots & \Delta_{2J} & \Delta_{2\emptyset} \\
     \vdots & \vdots & \ddots & \vdots & \vdots \\
     \Delta_{J1} & \Delta_{J2} & \dots & \Delta_{JJ}+\Lambda_{J} & \Delta_{J\emptyset} \\
     \Delta_{\emptyset 1} & \Delta_{\emptyset 2} & \dots & \Delta_{\emptyset J} & \Pi(\emptyset \mid \emptyset)
-\end{pmatrix},\qquad
+\end{pmatrix}
+\]
+(omitimos el argumento $(P,R)$ de los bloques). $\Omega$ depende de $R$ porque el valor de cada posesión incluye el de la etapa de reparación, $I\big(\sigma_r,v_1(h),v_0(h)\big)$.
+
+Un bloque de cambio $\Delta_{ji}$ es de $((\bar{a}-1)W+1)\times((\bar{a}-1)W+1)$:
+\[
 \Delta_{ji}=
 \begin{pmatrix}
     \Psi(i,1\mid j,1) & \dots & \Psi(i,\bar{a}-1 \mid j, 1) & \psi(i, 0 \mid j, 1) \\
     \vdots & \ddots & \vdots & \vdots \\
     \Psi(i,1\mid j, \bar{a}-1) & \dots & \Psi(i,\bar{a}-1 \mid j, \bar{a} - 1) & \psi(i,0 \mid j, \bar{a} - 1) \\
     \phi(i,1 \mid j, \bar{a}) & \dots & \phi(i,\bar{a}-1 \mid j, \bar{a}) & \Pi(i,0 \mid j, \bar{a})
-\end{pmatrix}
-$}\]
-$\Omega$ depende de $R$ porque el valor de cada posesión incluye el de la etapa de reparación. $\Psi(i,b\mid j,a)$, de $W\times W$, tiene entradas $\Pi(i,b,y\mid j,a,w)$ (fila $w$, columna $y$); $\psi(i,0\mid j,a)$, de $W\times 1$, entradas $\Pi(i,0\mid j,a,w)$; $\phi(i,b\mid j,\bar{a})$, de $1\times W$, entradas $\Pi(i,b,y\mid j,\bar{a})$. El bloque de mantener es diagonal por bloques, $\Lambda_j=\mathrm{diag}\big(\Xi(K\mid j,1),\dots,\Xi(K\mid j,\bar a-1),0\big)$ con $\Xi(K\mid j,a)=\mathrm{diag}\big(\Pi(K\mid j,a,w_1),\dots,\Pi(K\mid j,a,w_W)\big)$. La última columna, $\Delta_{j\emptyset}$, tiene las probabilidades de quedarse sin coche, y la última fila, $\Delta_{\emptyset i}$, las de comprar desde el estado sin coche. Las probabilidades de cambio ya suman sobre vender o chatarrizar, y las de mantener sobre reparar. El producto $q\Omega(P,R)$ es la distribución de posesiones.
+\end{pmatrix}.
+\]
+Los subbloques tienen tamaños distintos según el origen y el destino:
+\begin{itemize}
+    \item $\Psi(i,b\mid j,a)$, de $W\times W$: de un activo a un usado, con entradas $\Pi(i,b,y\mid j,a,w)$ (fila $w$, columna $y$),
+    \[
+    \Psi(i,b \mid j, a)=
+    \begin{pmatrix}
+        \Pi(i,b,w_1\mid j,a,w_1) & \dots & \Pi(i,b,w_W\mid j,a,w_1)\\
+        \vdots & \ddots & \vdots \\
+        \Pi(i,b,w_1\mid j,a,w_W) & \dots & \Pi(i,b,w_W\mid j,a,w_W)
+    \end{pmatrix};
+    \]
+    \item $\psi(i,0\mid j,a)$, de $W\times 1$: de un activo a un nuevo, con entradas $\Pi(i,0\mid j,a,w)$;
+    \item $\phi(i,b\mid j,\bar{a})$, de $1\times W$: de un terminal a un usado, con entradas $\Pi(i,b,y\mid j,\bar{a})$;
+    \item $\Pi(i,0\mid j,\bar{a})$: de un terminal a un nuevo.
+\end{itemize}
 
-\paragraph{Matriz de transición física.} $Q=\mathrm{diag}(Q_1,\dots,Q_J,1)$, con
-\[\adjustbox{max width=\textwidth}{$\displaystyle 
+El bloque de mantener es diagonal por bloques, y el coche terminal no se puede mantener:
+\[
+\Lambda_j=
+\begin{pmatrix}
+    \Xi(K\mid j, 1) & \dots & 0 & 0\\
+    \vdots & \ddots & \vdots & \vdots\\
+    0 & \dots & \Xi(K\mid j, \bar{a}-1) & 0\\
+    0 & \dots & 0 & 0
+\end{pmatrix},
+\]
+con cada subbloque de mantener, de $W\times W$, dado por
+\[
+\Xi(K\mid j, a) =
+\begin{pmatrix}
+    \Pi(K \mid j, a, w_1) & \dots & 0\\
+    \vdots & \ddots & \vdots \\
+    0 & \dots & \Pi(K \mid j, a, w_W)
+\end{pmatrix}.
+\]
+
+La última columna y la última fila son
+\[
+\Delta_{j \emptyset}=\begin{pmatrix}
+    \psi(\emptyset \mid j, 1)\\
+    \vdots \\
+    \psi(\emptyset \mid j, \bar{a}-1)\\
+    \Pi(\emptyset \mid j, \bar{a})
+\end{pmatrix},
+\qquad
+\Delta_{\emptyset i}=\begin{pmatrix}
+    \phi(i, 1 \mid \emptyset), \dots, \phi(i, \bar{a}-1 \mid \emptyset),\; \Pi(i, 0 \mid \emptyset)
+\end{pmatrix},
+\]
+con $\psi(\emptyset\mid j,a)$ de $W\times1$ (entradas $\Pi(\emptyset\mid j,a,w)$) y $\phi(i,b\mid\emptyset)$ de $1\times W$ (entradas $\Pi(i,b,y\mid\emptyset)$).
+
+Las probabilidades de elección son estrictamente positivas para distribuciones GEV no degeneradas; las de cambio aparecen en toda la matriz y las de mantener en la diagonal. La última fila tiene las probabilidades de comprar desde el estado sin coche, la última columna las de quedarse sin coche y la esquina inferior derecha la de permanecer sin coche. Las probabilidades de cambio ya suman sobre vender o chatarrizar el coche anterior, y las de mantener sobre reparar. El producto $q\,\Omega(P,R)$ es la distribución de posesiones.
+
+\paragraph{Matriz de transición física.} Después de la etapa de cambio, los hogares usan su coche, algunos coches se descomponen y todos envejecen. En esta fase $w$ no cambia; solo cambia la edad. La matriz $Q$ es diagonal por bloques de marca:
+\[
+Q=
+\begin{pmatrix}
+    Q_1 & \dots & 0 & 0 \\
+    \vdots & \ddots& \vdots & \vdots \\
+    0 & \dots & Q_J & 0 \\
+    0 & \dots & 0 & 1
+\end{pmatrix}.
+\]
+Cada $Q_j$ es de $((\bar{a}-1)W+1)\times((\bar{a}-1)W+1)$. Sus filas son las posesiones $(j,1,\cdot),\dots,(j,\bar{a}-1,\cdot),(j,0)$ y sus columnas los estados de inicio del siguiente periodo $(j,1,\cdot),\dots,(j,\bar{a}-1,\cdot),(j,\bar{a})$:
+\[
 Q_j=\begin{pmatrix}
     0 & \bar{S}_{j1} & 0 & \dots & 0 & \mathbf{s}_{j1} \\
-    \vdots & \vdots & \ddots & \ddots & \vdots & \vdots \\
+    0 & 0 & \bar{S}_{j2} & \dots & 0 & \mathbf{s}_{j2} \\
+    \vdots & \vdots & \vdots & \ddots & \vdots & \vdots \\
     0 & 0 & 0 & \dots & \bar{S}_{j,\bar{a}-2} & \mathbf{s}_{j,\bar{a}-2} \\
     0 & 0 & 0 & \dots & 0 & \mathbf{1} \\
     (1-s(j,0,0))\,e_{0}' & 0 & 0 & \dots & 0 & s(j,0,0)
-\end{pmatrix},\qquad
-\bar{S}_{ja}=\mathrm{diag}\big(1-s(j,a,w_1),\dots,1-s(j,a,w_W)\big),\quad
-\mathbf{s}_{ja}=\big(s(j,a,w_k)\big)_{k=1}^{W}
-$}\]
-y $e_{0}'$ el vector fila con un uno en la posición de $w=0$. Un coche de edad $a$ pasa a $a+1$ con el mismo $w$ con probabilidad $1-s(j,a,w)$ y llega a la terminal con probabilidad $s(j,a,w)$; los de edad $\bar{a}-1$ llegan a la terminal con certeza, y el nuevo pasa a $(j,1,0)$ o se descompone.
+\end{pmatrix},
+\]
+donde
+\[
+\bar{S}_{ja}=\begin{pmatrix}
+   1-s(j,a,w_1) & \dots & 0 \\
+   \vdots & \ddots & \vdots \\
+   0 & \dots & 1-s(j,a,w_W)
+\end{pmatrix},
+\qquad
+\mathbf{s}_{ja}=\begin{pmatrix} s(j,a,w_1)\\ \vdots \\ s(j,a,w_W)\end{pmatrix},
+\]
+$\mathbf{1}$ es el vector columna de unos de $W\times1$ y $e_{0}'$ es el vector fila de $1\times W$ con un uno en la posición de $w=0$.
 
-\paragraph{Matriz de transición del desgaste.} $A=\mathrm{diag}(B_1,\dots,B_J,1)$ con $B_j=\mathrm{diag}(C_{j1},\dots,C_{j,\bar a-1},1)$, donde cada $C_{ja}$ es de $W\times W$ con entradas $Z(w'\mid j,a-1,w)$ (fila $w$, columna $w'$), para $a=2,\dots,\bar a-1$, y $Z$ es la mezcla \eqref{eq:Z}. Los coches que llegan a la edad 1 eran nuevos y no se reparan, así que $C_{j1}$ tiene entradas $f(w'\mid j,0,w,r=0)$. Escribir la fase física como $QA$ (primero envejecer o descomponerse, luego mover $w$) es válido porque la probabilidad de descomponerse en el periodo depende del $w$ actual y no de la decisión de reparar. El producto $\Omega(P,R)QA(P,R)$ es la matriz de transición de un periodo entre estados de inicio de periodo, la misma cuyo producto por $\beta$ es el jacobiano del operador de Bellman.
+Las primeras $\bar{a}-2$ filas de bloques describen un coche de edad $a$ que, con probabilidad $1-s(j,a,w)$, pasa a la edad $a+1$ con el mismo $w$ (por eso $\bar{S}_{ja}$ es diagonal) y, con probabilidad $s(j,a,w)$, llega a la edad terminal. Los coches de edad $\bar{a}-1$ llegan a la terminal con certeza. La última fila es el coche nuevo, que pasa a $(j,1,0)$ o se descompone. A diferencia de \textcite{Gillingham2022}, la probabilidad de avería no depende solo de la marca y la edad, sino también del desgaste. El producto $q\,\Omega(P,R)Q$ es la distribución después de que los coches se usaron en el periodo.
+
+\paragraph{Matriz de transición del desgaste.} Aquí nos distinguimos de \textcite{Gillingham2022} con la matriz $A(P,R)$, que mueve el desgaste de los coches que sobreviven. Es de $n\times n$:
+\[
+A=
+\begin{pmatrix}
+    B_1 & \dots & 0 & 0 \\
+    \vdots & \ddots& \vdots & \vdots \\
+    0 & \dots & B_J & 0 \\
+    0 & \dots & 0 & 1
+\end{pmatrix},
+\qquad
+B_j=
+\begin{pmatrix}
+    C_{j1} & \dots & 0 & 0 \\
+    \vdots & \ddots & \vdots & \vdots \\
+    0 & \dots & C_{j,\bar{a}-1} & 0\\
+    0 & \dots & 0 & 1
+\end{pmatrix}.
+\]
+$A$ actúa sobre los estados de inicio de periodo, ya envejecidos por $Q$. Cada $C_{ja}$ es de $W\times W$, y el $1$ final de $B_j$ es el estado terminal, que no tiene $w$. Para un coche que llega a la edad $a\ge 2$, la decisión de reparar se tomó cuando tenía edad $a-1$. Para $a=2,\dots,\bar{a}-1$,
+\[
+C_{ja}=\begin{pmatrix}
+   Z(w_1\mid j,a-1,w_1) & \dots & Z(w_W\mid j,a-1,w_1)\\
+   \vdots & \ddots & \vdots\\
+   Z(w_1\mid j,a-1,w_W) & \dots & Z(w_W\mid j,a-1,w_W)
+\end{pmatrix},
+\]
+donde $Z$ es la mezcla \eqref{eq:Z},
+\[
+\begin{aligned}
+Z(w'\mid j,a,w)=\;&\Pi(r=1\mid j,a,w,P,R)\,f(w'\mid j,a,w,r=1)\\
+&+\big(1-\Pi(r=1\mid j,a,w,P,R)\big)\,f(w'\mid j,a,w,r=0).
+\end{aligned}
+\]
+Es la probabilidad de que el coche $(j,a,w)$, comprado o mantenido en la etapa de cambio y envejecido en $Q$, pase al desgaste $w'$, dados $P$ y $R$: la probabilidad de reparar multiplicada por la densidad de $w'$ dada cada decisión. Por eso $A$ depende de $P$ y de $R$, igual que la probabilidad de reparar. Los coches que llegan a la edad 1 eran nuevos y no se reparan, así que $C_{j1}$ tiene entradas $f(w'\mid j,0,w,r=0)$; de ella solo se usa la fila de $w=0$. Para la edad $\bar{a}-1$, la reparación se decidió en la edad $\bar{a}-2$, la última en que se puede reparar.
+
+Escribir la fase física como $QA$ (primero envejecer o descomponerse, luego mover $w$) es válido porque la probabilidad de descomponerse en el periodo depende del $w$ actual y no de la decisión de reparar. Si reparar redujera la probabilidad de descomponerse ese mismo periodo, $Q$ dependería de $r$ y la fase física tendría que escribirse como una sola matriz con bloques $\sum_r \Pi(r)\,(1-s_r(w))\,f(w'\mid r)$.
+
+El producto $q\,\Omega(P,R)QA(P,R)$ es la distribución con la que la economía inicia el siguiente periodo. $\Omega(P,R)QA(P,R)$ es la matriz de transición de un periodo entre estados de inicio de periodo, la misma cuyo producto por $\beta$ es el jacobiano del operador de Bellman.
 
 %=====================================================================
 \section{\corr{Contribuciones a la verosimilitud}}\label{ap:verosimilitud}

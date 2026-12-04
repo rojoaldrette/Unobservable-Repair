@@ -7,6 +7,7 @@
 \usepackage{graphicx}
 \usepackage{amssymb}
 \usepackage{amsmath}
+\usepackage{amsthm}
 \usepackage{tikz}
 \usetikzlibrary{trees, shapes.geometric, arrows.meta, shadows.blur}
 \usepackage{csquotes}
@@ -21,7 +22,12 @@
 ]{biblatex}
 \addbibresource{referencias.bib}
 
+\theoremstyle{plain}
 \newtheorem{proposicion}{Proposición}
+\theoremstyle{definition}
+\newtheorem{definicion}{Definición}
+\numberwithin{equation}{section}
+
 
 
 \title{¿Qué tanto importa la reparación? Identificación de decisiones de reparación no observadas en el mercado de coches en un modelo de elección discreta dinámico}
@@ -382,7 +388,30 @@ Para precios dados, $\Omega(P,R)QA(P,R)$ es una matriz estocástica de dimensió
 
 \section{Equilibrio}
 
+\begin{definicion}[Equilibrio estacionario en el mercado de coches]
+Dados los precios de reparación $R$, un equilibrio estacionario está formado por los precios de los usados $P$, las funciones de valor $\{EV_\tau\}$ y las distribuciones $\{q_\tau\}$ de cada tipo de hogar, tales que:
+\begin{enumerate}
+    \item cada tipo de hogar decide de forma óptima: $EV_\tau=\Gamma_\tau(EV_\tau;P,R)$ y sus probabilidades de elección se derivan de $EV_\tau$;
+    \item la distribución de cada tipo es invariante: $q_\tau\,\Omega_\tau(P,R)\,Q\,A_\tau(P,R)=q_\tau$ para todo $\tau$;
+    \item el mercado de cada coche usado se vacía: $ED(P,q)=\sum_{\tau}f_\tau\,ED_\tau(P,q_\tau)=0$;
+    \item los coches nuevos se ofrecen y la chatarra se compra a los precios fijos $\overline{P}_j$ y $\underline{P}_j$.
+\end{enumerate}
+\end{definicion}
+
+La matriz $Q$ es común a todos los tipos; la heterogeneidad en la transición del estado de los coches entra solo por $\Omega_\tau$ y $A_\tau$, porque las probabilidades de cambiar y de reparar dependen del tipo. Un mayor $\mu_\tau$ implica una mayor sensibilidad a los costos; en particular, para el mismo precio $R$, un tipo con mayor $\mu_\tau$ repara menos. El vector de precios $P$ es uno solo para toda la economía, por lo que todos los tipos participan en el vaciado del mercado.
+
+El equilibrio es un sistema de ecuaciones no lineales en $(\{EV_\tau\},P)$, con $q_\tau$ determinada por $(EV_\tau,P)$. No demostramos la existencia del equilibrio. Nuestro modelo se parece mucho al de \textcite{Gillingham2022}, que la demuestran con el teorema de punto fijo de Brouwer; en nuestro caso verificamos numéricamente que el sistema tiene solución en cada régimen.
+
 \section{Diferencias con \textcite{Gillingham2022}}
+
+
+\begin{itemize}
+    \item \textit{Igual que en Gillingham:} el concepto de equilibrio estacionario, la economía pequeña y abierta con precios fijos de coches nuevos y de chatarra, la estructura de decisiones (mantener, deshacerse o cambiar, y vender o chatarrizar), los costos de transacción, los choques GEV anidados, los tipos de hogar persistentes y la chatarrización exógena por accidentes.
+    \item \textit{Nuevo:} el desgaste $w$ como variable de estado de cada coche; la decisión de reparar $r$ y su precio $R_{ja}$; la probabilidad de avería, que depende de $w$; la utilidad del desgaste $u_w$, y la matriz de transición del desgaste $A(P,R)$. Con $w$ hay un precio de usado por cada $(j,a,w)$, no por cada $(j,a)$.
+    \item \textit{Diferencia de especificación:} en Gillingham el costo del vendedor es mayor en los años en que el coche debe pasar la inspección obligatoria (las edades pares a partir de la cuarta en Dinamarca), lo que genera el patrón de zig-zag en precios y chatarrización. Nosotros usamos un $T_s$ constante en la edad, pues el costo extra en años de inspección intenta capturar la reparación antes de la venta, que nuestro modelo captura endógenamente.
+    \item Si $u_w=0$, ${\gamma_j}=0$, $\sigma_\eta\to0$ y nadie repara, $w=0$ siempre y el modelo se reduce al de Gillingham.
+\end{itemize}
+
 
 
 
@@ -847,99 +876,100 @@ $$ED(P,q)=\sum_{\tau=1}^{N_\tau}ED_\tau(P,q_\tau)f_\tau=0$$
 
 
 
-\chapter{Modelo econométrico}
 
-Nuestro modelo teórico nos brinda una forma de introducir decisiones de reparación y/o mantenimiento a un mercado de coches donde los consumidores toman decisiones de forma dinámica. Sin embargo, las decisiones de reparación son comúnmente no observadas\footnote{En la realidad, estas decisiones son parcialmente observadas para las empresas automotrices pues las agencias realizan el servicio anual de coches, especialmente los nuevos, por la garantía que ofrecen} pues ocurren en el mercado informal de reparación con mecánicos no registrados.
+
+%=====================================================================
+\chapter{Modelo econométrico}
+%=====================================================================
+
+Nuestro modelo teórico nos brinda una forma de introducir decisiones de reparación y mantenimiento a un mercado de coches donde los consumidores toman decisiones de forma dinámica. Sin embargo, las decisiones de reparación son comúnmente no observadas\footnote{En la realidad, estas decisiones son parcialmente observadas para las empresas automotrices pues las agencias realizan el servicio anual de coches, especialmente los nuevos, por la garantía que ofrecen.} pues ocurren en el mercado informal de reparación con mecánicos no registrados. Para esto diseñamos una estrategia de identificación del modelo junto con la decisión de reparación no observada basándonos en \textcite{HuXin2024}.
 
 Para esto diseñamos una estrategía de identificación del modelo junto con la decisión de reparación no observada basandonos en Hu \& Xin (2024).
 
+\section{Datos}
+
+Suponemos que tenemos un panel de hogares que seguimos varios años, en varios mercados que difieren en su precio de reparación. La tabla~\ref{tab:observables} resume qué sabe el hogar y qué observa el econometrista. Lo que observa el econometrista es similar a los datos de registro que usan \textcite{Gillingham2022}, que ven las transiciones de los hogares entre coches de cada marca y edad y cuántos coches se chatarrizan, sin distinguir si el motivo es voluntario o una avería. Nosotros agregamos dos observables: una medida del desgaste $w$ de los coches y el régimen de precios de reparación del mercado.
+
+
+\begin{table}[htbp]
+\centering\small
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lcc}
+\toprule
+Variable & Hogar & Econometrista \\
+\midrule
+Tipo de hogar $\tau$ & sí & sí \\
+Régimen (mercado) $m$ y precios de reparación $R_m$ & sí & sí \\
+Coche que posee después de la etapa de cambio, $(j,a,w)$, $(j,0)$ o $\emptyset$ & sí & sí \\
+Qué hizo con su coche anterior: mantener, vender o chatarrizar & sí & sí \\
+Desgaste $w'$ del coche anterior al inicio del siguiente año, si sigue circulando & sí & sí \\
+Precios de coches nuevos y de chatarra & sí & sí \\
+Si reparó, $r$ & sí & no \\
+Si un coche chatarrizado se descompuso o lo chatarrizó su dueño & sí & no \\
+Precios de los usados $P$ & sí & no \\
+Choques idiosincráticos $\epsilon$ & sí & no \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Información del hogar y del econometrista.}
+\label{tab:observables}
+\end{table}
+
+
+\textit{Regímenes de precios de reparación.} Los hogares pueden enfrentar $M$ regímenes de precios de reparación $R_m=R\,e^{\zeta_m}$, $m=1,\dots,M$, que son economías idénticas salvo por el nivel del precio de reparar. Interpretamos los regímenes como mercados distintos (por ejemplo, regiones), cada uno en su propio equilibrio estacionario, en los que los hogares perciben su precio de reparación como permanente; no son años sucesivos para los mismos hogares. Esta variación es la que nos permite identificar la decisión de reparación no observada (sección~\ref{sec:identificacion}).
+
+
+\section{Parámetros a estimar}
+
+El vector de parámetros a estimar es
+\[
+\theta=\Big(\underbrace{\mu_\tau,\;u_{0,\tau j},\;u_{1,\tau j},\;u_w}_{\text{preferencias}},\;\underbrace{T_{b,\tau},\;T^{\emptyset}_{b,\tau},\;T_s,\;\sigma_D}_{\text{costos de transacción}},\;\underbrace{\alpha_{0j},\;\alpha_{1j}}_{\text{avería}},\;\underbrace{\gamma_j,\;\kappa,\;\sigma_\eta}_{\text{desgaste}},\;\underbrace{\sigma_r}_{\text{reparación}}\Big),
+\]
+para todos los tipos $\tau$ y marcas $j$. Están fijos el factor de descuento $\beta$, las escalas $\sigma$, $\sigma_y$ y $\sigma_w$, y son datos los precios de los coches nuevos $\overline{P}_j$, los de chatarra $\underline{P}_j$ y los de reparación $R_m$. Los precios de los usados no se observan ni se estiman como parámetros libres: se sustituyen por los precios de equilibrio que implica el modelo, $P_m(\theta)$.
+
+
 \section{Máxima verosilimitud}
 
-Siguiendo la base de datos de Gillingham et al. (2022), el econometrista puede observar las transiciones de consumidores/hogares entre coches de cada edad y marca, y cuantos son chatarrizados sin poder distinguir si el motivo es voluntario o exógeno. Nosotros agregamos dos variables observables: algún indicador del estado de los coches $w$ y régimen de costos de reparación $R$.
+Asumimos que el proceso generador de datos verdadero es estocásticamente estacionario, así los datos son una muestra de la distribución estacionaria. Asumimos también que los tipos de consumidores $\tau$ son observables. En cada régimen, la economía está en su propio equilibrio estacionario $(P_m(\theta), q_m(\theta))$ de la definición del equilibrio.
 
-A diferencia del método ``BLP'' de Berry, Levinsohn \& Pakes (1995), y apegándonos a Gillingham et al. (2022), nuestro modelo se estima sin la necesidad de variables instrumentales. En BLP los precios se observan y son endógenos porque están correlacionados con características de los coches que el econometrista no observa; por eso estiman el modelo invirtiendo el mapeo de la participación de mercado de cada coche a su utilidad media y usan instrumentos. En nuestro modelo no hay características no observadas de los coches, toda la heterogeneidad no observada está en los choques idiosincráticos $\epsilon$, que son independientes de los precios, y los precios de los usados no se observan: no se estiman como parámetros libres, sino que se sustituyen por los precios de equilibrio que implica el modelo, $P(\theta)$. Así, podemos estimar los parámetros del modelo con máxima verosimilitud.
+Sea $\delta_{\ell t}$ la posesión después de la etapa de cambio del hogar $\ell$ en el periodo $t$: un usado $(j,a,w)$, un nuevo $(j,0)$ o $\emptyset$. Si observáramos los estados al inicio del periodo podríamos distinguir quiénes chatarrizaron voluntariamente; para adherirnos a los datos de \textcite{Gillingham2022}, donde el motivo de la chatarrización no se observa, usamos las posesiones $\delta_{\ell t}$. Los hogares transitan de $\delta_{\ell t}$ a $\delta_{\ell,t+1}$ según un proceso de Markov con matriz $Q\,A(P,R)\,\Omega(P,R)$, y bajo estacionariedad los $\delta_{\ell t}$ observados son una muestra de $q\,\Omega$.
 
-Sea $\theta$ el vector de parámetros que caracterizan las preferencias de los consumidores, los costos de transacción, la utilidad del desgaste, la probabilidad de avería, la escala de la decisión de reparar y la regla de transición del coeficiente de avería $f(w'\mid j,a,w,r)$. Los precios de los coches nuevos $\overline{P}_j$, los de chatarra $\underline{P}_j$ y los precios de reparación $R$ son datos; los precios del mercado secundario no se observan. A partir de eso definimos la función de verosimilitud $L(\theta)$. Asumimos que el proceso generador de datos verdadero es estocásticamente estacionario, así los datos son una muestra de la distribución estacionaria. Asumimos también que los tipos de consumidores $\tau$ son observables. Los hogares pueden enfrentar $M$ distintos regímenes de precios de reparación $R_1,\dots,R_M$. En cada régimen, la economía está en su propio equilibrio estacionario $(P_m(\theta), q_m(\theta))$, que cumple
-$$q_{m\tau}\,\Omega_\tau(P_m,R_m)\,Q\,A_\tau(P_m,R_m)=q_{m\tau}\;\;\forall\tau,\qquad ED(P_m,q_m)=0 .$$
-Interpretamos los regímenes como mercados distintos (por ejemplo, regiones), cada uno en su propio equilibrio estacionario, en los que los hogares perciben su precio de reparación como permanente; no son años sucesivos para los mismos hogares.
 
-Sea $\delta_{gt}$ el estado de tenencia post-intercambio del hogar $g$ en el periodo $t$, es decir, una columna de $\Omega$: un usado $(j,a,w)$, un nuevo $(j,0)$ o $\emptyset$. En un modelo con información completa sería razonable pensar que observamos los estados pre-intercambio $x_{gt}$ del hogar $g$ en el tiempo $t$, pues así podemos distinguir quiénes hicieron chatarrización voluntaria; sin embargo, para adherirnos a Gillingham et al. (2022), usaremos sus datos observados, donde el motivo de la chatarrización no se observa y en su lugar vemos los coches que fueron chatarrizados como un total. Los estados que observamos son entonces los estados post-intercambio $\delta_{gt}$. Los hogares transitan de su $\delta_{gt}$ inicial al siguiente $\delta_{g,t+1}$ a través de un proceso de Markov, es decir, para la verosimilitud nos interesa el comportamiento de $\Pr(\delta_{t+1}\mid \delta_t)$. Como la distribución de la tenencia es $q\Omega$, se tiene que:
-$$\Pr(\delta_{t+1}\mid \delta_t)=[Q \,A(P,R)\, \Omega(P,R)]_{\delta_t, \delta_{t+1}}$$
-Si $q$ es la distribución estacionaria de inicio de periodo, la de tenencia $q\Omega$ es invariante para esta matriz: $q\Omega\,QA\Omega=q\,\Omega$. Bajo estacionariedad, los $\delta_{gt}$ observados son una muestra de $q\,\Omega$.
+Entre $t$ y $t+1$, el coche $\delta_{\ell t}=(j,a,w)$ primero se descompone con probabilidad $s=s(j,a,w)$ o sobrevive; si sobrevive, su desgaste pasa a $w'$ según la decisión de reparar, que no vemos, y al inicio de $t+1$ el hogar vuelve a decidir. Vemos si mantuvo el coche, si lo vendió o si lo chatarrizó, qué coche tiene en $t+1$ y, si el coche anterior sigue circulando, su $w'$. La probabilidad de llegar a $w'$ integrando la reparación no observada es la mezcla
+\begin{equation}\label{eq:Z}
+Z(w'\mid j,a,w)=\sum_{r\in\{0,1\}}\Pi(r\mid j,a,w,P,R)\,f(w'\mid j,a,w,r),
+\end{equation}
+que es la ecuación (6.4) de \textcite{HuXin2024} para observabilidad parcial. Cuando el coche se mantiene o se vende, la contribución a la verosimilitud es $(1-s)\,Z(w'\mid j,a,w)$ por la probabilidad de lo que hizo el hogar en $t+1$ con el coche $(j,a+1,w')$. Cuando se chatarriza no sabemos si se descompuso ni cuál era su $w'$, así que la contribución es otra mezcla, ahora sobre el motivo de salida:
+\begin{equation}\label{eq:l-chatarra}
+l_{\ell t}=\underbrace{s\,\Pi(\delta_{\ell,t+1}\mid j,\bar{a})}_{\text{avería}}+\big(1-s\big)\underbrace{\sum_{w'}Z(w'\mid j,a,w)\,\Pi(\delta_{\ell,t+1},D=1\mid j,a+1,w')}_{\text{chatarreo voluntario}}.
+\end{equation}
+Las contribuciones se ven a detalle en el apéndice.
 
-¿Qué se observa en cada transición? Un hogar en el estado $\delta_{gt}$ con algún coche $j$ pasa primero por la matriz de transición física $Q$, en la que puede llegar a la edad terminal $\bar{a}$ o sobrevivir y avanzar a la siguiente edad. Posteriormente pasa por la matriz de transición del coeficiente de avería $A(P,R)$, donde, dependiendo de su decisión de reparación, avanza a algún $w'$. Al llegar al siguiente periodo con esos cambios, vuelve a entrar a la decisión de intercambio, donde puede elegir entre mantener, vender o chatarrizar, o comprar y vender o chatarrizar, y así terminar en el nuevo $\delta_{g,t+1}$.
+Sea $m$ el régimen y $\tau_\ell$ el tipo (observado) del hogar $\ell$, que se sigue en $t=1,\dots,T$. Condicionando en la primera posesión observada, como Gillingham,
+\begin{equation}\label{eq:LL}
+LL(\theta)=\sum_{m=1}^{M}\sum_{\ell=1}^{N}\sum_{t=1}^{T-1}\log l_{\ell m t}\big(\theta,P_m(\theta)\big),
+\end{equation}
+donde $l_{\ell mt}$ es la contribución evaluada con las probabilidades de elección del tipo $\tau_\ell$ a los precios de equilibrio del régimen $m$. Todos los regímenes comparten los parámetros $\theta$.
 
-Mantener es la decisión que observamos con menor incertidumbre, pues ocurre cuando vemos un coche en $\delta_t$ y ese mismo coche envejecido en $\delta_{t+1}$. La decisión de comprar también es observada, pues en $\delta_t$ observamos la tenencia de algún coche o ningún coche, mientras que en $\delta_{t+1}$ el hogar aparece con un coche que no tenía. Además de $\delta_{t+1}$, observamos qué pasó con el coche $\delta_t$: si se mantuvo, se vendió ($D=0$) o se chatarrizó ($D=1$). El coeficiente $w'$ del coche $\delta_t$ al inicio de $t+1$ se observa si el coche sigue circulando (se mantiene o se vende), pero no si se chatarriza. La decisión de reparar nunca se observa. La incertidumbre surge entonces de qué sucede cuando un coche se chatarriza, pues este coche puede no haber sobrevivido la transición física, o haber sobrevivido y haber sido chatarrizado voluntariamente con algún $w'$ que no vemos.
+El estimador de máxima verosimilitud es $\hat\theta=\arg\max_\theta LL(\theta)$. Como en \textcite{Rust1987} y \textcite{Gillingham2022}, es un estimador de punto fijo anidado: cada vez que se evalúa $LL(\theta)$ se resuelven, para cada régimen, el punto fijo de Bellman de cada tipo y los precios de equilibrio.\footnote{A diferencia de \textcite{BLP1995}, no necesitamos variables instrumentales: en nuestro modelo no hay características de los coches no observadas correlacionadas con los precios, y los precios de los usados no se tratan como datos sino que se sustituyen por los de equilibrio.}
 
-%Como la transición de la matriz $A$ es resultado de la reparación no observada, usamos la especificación de Hu \& Xin (2024) de la regla de transición del coeficiente de avería para poder identificar la reparación. Nos basta con una mezcla de la reparación, pues estamos usando una regla de transición paramétrica; sin embargo, esto se puede relajar a una regla de transición no paramétrica con la verosimilitud propuesta en ese artículo. Dejamos la versión paramétrica para estimarlo en un solo paso y simplificar el desarrollo. Para poder identificar dicha decisión no observada es necesario observar distintos regímenes de precios de reparación. (ESTO PUEDE IR EN EL APÉNDICE)
+\subsection{Versión por celdas}
 
-La mezcla sobre reparación comprende los posibles caminos de $Q\,A$ por los que $\delta_{gt}$ pudo haber pasado para aun así llegar a $\delta_{g,t+1}$. Fijemos $\delta_t=(j,a,w)$. La reparación se decide con el coche que se tiene después del intercambio, así que se indexa con la edad $a$ de la tenencia (la misma que se usa en $C_{j,a+1}$ de $A$). Sea $x$ el estado intermedio tras aplicar $Q\,A$, pero antes de la fase de intercambio
-$$[QA]_{\delta_t,x}=\begin{cases}
-s(j,a,w) & x=(j,\bar{a}),\\[2pt]
-\big(1-s(j,a,w)\big)\,Z(w'\mid j,a,w) & x=(j,a+1,w'),\\[2pt]
-0 & \text{otro caso},
-\end{cases}$$
-con
-$$Z(w'\mid j,a,w)=\sum_{r\in\{0,1\}}\Pi(r\mid j,a,w,P,R)\,f(w'\mid j,a,w,r).$$
-$Z(\cdot\mid j,a,w)$ es una distribución sobre el grid de $w'$ ($\sum_{w'}Z(w'\mid j,a,w)=1$): la probabilidad de llegar a cada $w'$ integrando la reparación no observada. Es la ecuación (6.4) de Hu \& Xin (2024) para observabilidad parcial. Para $a=\bar{a}-1$ el coche llega a la terminal con certeza ($s=1$), y para el nuevo $(j,0)$ no hay reparación y $Z=f(\cdot\mid j,0,0,r=0)$.
+Como los estados son discretos y toda la heterogeneidad persistente es observada, la contribución de una transición depende solo del régimen, el tipo, la posesión inicial y lo observado en $t+1$. Todas las transiciones con esos mismos valores tienen la misma contribución, así que la log-verosimilitud \eqref{eq:LL} se puede escribir como $LL(\theta)=\sum_c N_c\log l_c(\theta)$, donde $N_c$ es el número de transiciones de la celda $c$. Esta forma se apega a los datos de Gillingham, que vienen colapsados en celdas, y es la que usamos para estimar.
 
-La verosimilitud $L(\theta)$ está construida a partir del producto de la probabilidad de cada observación. Sea $l_{gt}$ la contribución de la transición del hogar $g$ entre $t$ y $t+1$ y escribamos $s=s(j,a,w)$. Partiendo de $\delta_t=(j,a,w)$:
-\begin{itemize}
-    \item \textbf{Mantener} $\implies\delta_{t+1}=(j,a+1,w')$, y su contribución
-    $$l_{gt}=\big(1-s\big)\,Z(w'\mid j,a,w)\,\Pi(K\mid j,a+1,w')$$
-    \item \textbf{Comprar} $\implies\delta_{t+1}=(i,b,y)$ o $(i,0)$. Si el coche anterior se vendió ($D=0$), su $w'$ se observa:
-    $$l_{gt}=\big(1-s\big)\,Z(w'\mid j,a,w)\,\Pi(\delta_{t+1},D=0\mid j,a+1,w')$$
-    Si se chatarrizó ($D=1$), no se sabe si fue avería ni cuál era su $w'$:
-    $$l_{gt}=\underbrace{s\,\Pi(\delta_{t+1}\mid j,\bar{a})}_{\text{avería}}+\big(1-s\big)\underbrace{\sum_{w'}Z(w'\mid j,a,w)\,\Pi(\delta_{t+1},D=1\mid j,a+1,w')}_{\text{chatarreo voluntario}}$$
-    \item \textbf{Sin coche} $\implies\delta_{t+1}=\emptyset$. Si vendió ($D=0$):
-    $$l_{gt}=\big(1-s\big)\,Z(w'\mid j,a,w)\,\Pi(\emptyset,D=0\mid j,a+1,w')$$
-    Si chatarrizó ($D=1$):
-    $$l_{gt}=s\,\Pi(\emptyset\mid j,\bar{a})+\big(1-s\big)\sum_{w'}Z(w'\mid j,a,w)\,\Pi(\emptyset,D=1\mid j,a+1,w')$$
-\end{itemize}
-Un coche terminal no se puede vender ni mantener; por eso el término de avería solo aparece cuando se observa $D=1$. Si en su lugar partimos de un nuevo $\delta_t=(j,0)$, las contribuciones son las mismas con $a=0$, $w=0$ y $Z=f(\cdot\mid j,0,0,r=0)$. Si partimos de $\delta_t=\emptyset$:
-\begin{itemize}
-    \item \textbf{Comprar} $\implies\delta_{t+1}=(i,b,y)$ o $(i,0)$: $\;l_{gt}=\Pi(\delta_{t+1}\mid\emptyset)$
-    \item \textbf{Sin coche} $\implies\delta_{t+1}=\emptyset$: $\;l_{gt}=\Pi(\emptyset\mid\emptyset)$
-\end{itemize}
-
-Sea $m$ el régimen y $\tau_g$ el tipo (observado) del hogar $g$, que se sigue en $t=1,\dots,T$. Condicionando en la primera tenencia observada, como Gillingham,
-$$LL(\theta)=\sum_{m=1}^{M}\sum_{g=1}^{N_g}\sum_{t=1}^{T-1}\log l_{gmt}\big(\theta,P_m(\theta)\big),$$
-donde $l_{gmt}$ es la contribución anterior evaluada con las probabilidades de elección del tipo $\tau_g$ a los precios de equilibrio del régimen $m$. Recordemos que por cada régimen distinto observamos un equilibrio distinto; sin embargo, todos los regímenes comparten los parámetros $\theta$.
-
-El estimador de máxima verosimilitud es $\hat\theta=\arg\max_\theta LL(\theta)$. Como en Rust (1987) y Gillingham et al. (2022), es un estimador de punto fijo anidado: cada vez que se evalúa $LL(\theta)$ se resuelven, para cada régimen, el punto fijo de Bellman de cada tipo y los precios de equilibrio.
-
-\section{Versión por celdas}
-
-En los datos de Gillingham, el panel está colapsado en transiciones por celda; es decir, el número de hogares de un estado $\delta_t$ que tomaron la decisión $e_{t+1}$ y llegaron a $\delta_{t+1}$. Ahora presentamos la versión por celdas, que se apega a la especificación de Gillingham y es la que usamos para estimar.
-
-Como los estados son discretos y toda la heterogeneidad persistente es observada, $l_{gmt}$ depende solo del régimen $m$, el tipo $\tau$, $\delta_t$ y lo observado en $t+1$. Agrupando las observaciones idénticas, la log-verosimilitud se puede escribir por celdas.
-
-Lo observado en una transición es $(\delta_t,\,e_{t+1},\,w'_{t+1},\,\delta_{t+1})$, donde $e_{t+1}\in\{K,\,D=0,\,D=1\}$ es lo que pasó con el coche $\delta_t$ y $w'_{t+1}$ es su coeficiente de avería, que está vacío cuando $e_{t+1}=(D=1)$. Una celda es
-$$c=\big(m,\;\tau,\;\delta_t,\;e_{t+1},\;w'_{t+1},\;\delta_{t+1}\big).$$
-Sea $N_c$ el número de transiciones de la celda $c$ y $l_c$ la contribución $l_{gt}$ de cualquiera de ellas, dada por las fórmulas anteriores: para $\delta_t=(j,a,w)$,
-$$l_c=\begin{cases}
-\big(1-s\big)\,Z(w'\mid j,a,w)\,\Pi(K\mid j,a+1,w') & e=K,\\[4pt]
-\big(1-s\big)\,Z(w'\mid j,a,w)\,\Pi(\delta_{t+1},D=0\mid j,a+1,w') & e=(D=0),\\[4pt]
-s\,\Pi(\delta_{t+1}\mid j,\bar{a})+\big(1-s\big)\sum_{w'}Z(w'\mid j,a,w)\,\Pi(\delta_{t+1},D=1\mid j,a+1,w') & e=(D=1),
-\end{cases}$$
-con $\delta_{t+1}\in\{(i,b,y),(i,0),\emptyset\}$ en los dos últimos casos, y para $\delta_t=\emptyset$, $l_c=\Pi(\delta_{t+1}\mid\emptyset)$. La log-verosimilitud es
-$$LL(\theta)=\sum_{c}N_c\,\log l_c\big(\theta,P_{m_c}(\theta)\big),$$
-que es igual a la verosimilitud que obtuvimos anteriormente, pero agrupada por la frecuencia de su celda:
-$$\sum_{m}\sum_{g}\sum_{t}\log l_{gmt}=\sum_c N_c\log l_c .$$
-Agrupar es exacto, no una aproximación: todas las observaciones de una celda tienen la misma contribución, y solo cambia el costo de evaluar $LL(\theta)$, que pasa a depender del número de celdas distintas y no del número de hogares.
-
-Con la anterior verosimilitud podemos estimar nuestro modelo con reparación no observada y chatarrización indistinguible de accidentes.
+Agrupar las observaciones en celdas da exactamente la misma verosimilitud, lo único que cambia es el costo de evaluarla, que pasa a depender del número de celdas distintas y no del número de hogares. Los detalles están en el apéndice~\ref{ap:celdas}.
 
 \section{Identificación de la reparación no observada}
 
-Como la transición de la matriz $A$ es resultado de la reparación no observada, usamos la especificación de Hu \& Xin (2024) de la regla de transición del coeficiente de avería para poder identificar la reparación. Sus supuestos se corresponden con nuestro modelo de la siguiente manera:
+Como la transición de la matriz $A$ es resultado de la reparación no observada, usamos la especificación de \textcite{HuXin2024} de la regla de transición del desgaste para poder identificar la reparación. Sus supuestos se corresponden con nuestro modelo de la siguiente manera:
 \begin{itemize}
-    \item \textbf{Estado continuo con error aditivo} (Supuesto 2): $w'=m(j,r,w)+\eta$, con $\eta$ independiente de $r$ condicional en el estado. Por eso trabajamos con $w$ en log-momios.
+    \item \textbf{Estado continuo con error aditivo} (Supuesto 2): $w'=m(j,r,w)+\eta$, con $\eta$ independiente de $r$ condicional en el estado. Por eso medimos $w$ en log-momios: ahí el choque al desgaste es aditivo y de media cero, como pide el supuesto, y $s$ siempre queda en $(0,1)$.
     \item \textbf{Transición estable} (Supuesto 1): $f(w'\mid j,a,w,r)$ no depende del régimen ni del tiempo.
     \item \textbf{Variable excluida} (Supuesto 7): el precio de reparación $R_m$ mueve la probabilidad de reparar $\Pi(r=1\mid j,a,w,P_m,R_m)$, pero no la transición $f(w'\mid j,a,w,r)$. En horizonte infinito no hay variación en el tiempo de las probabilidades de elección, así que esta variable excluida es la que hace el papel que en horizonte finito hace el tiempo.
-    \item \textbf{Observabilidad parcial} (sección 6.3): se observa si el hogar mantiene o intercambia su coche, pero no si lo repara; como la decisión de reparar es la misma para quien mantuvo y para quien compró el coche, la transición observada es la mezcla $Z$ de la ecuación (6.4).
+    \item \textbf{Observabilidad parcial} (sección 6.3): se observa si el hogar mantiene o cambia su coche, pero no si lo repara; como la decisión de reparar es la misma para quien mantuvo y para quien compró el coche, la transición observada es la mezcla $Z$ de \eqref{eq:Z}.
 \end{itemize}
 
+Como $w$ se observa (solo $r$ no), $\alpha_{1j}$ se identifica de la variación en la edad con $w$ fijo, y ${\gamma_j}$ y $\kappa$ de la transición de $w$; la separación entre envejecimiento y desgaste la dan los datos de $w$ y no es una elección del modelo.
 
 Hu \& Xin (2024) identifican la transición de forma no paramétrica en un primer paso. Nosotros usamos una regla de transición paramétrica, por lo que nos basta con la mezcla dentro de la verosimilitud para estimar todo en un solo paso; esto se puede relajar a una regla de transición no paramétrica con la verosimilitud propuesta en ese artículo. Dejamos la versión paramétrica para simplificar el desarrollo.
 
@@ -1086,26 +1116,107 @@ punto marca el desgaste medio y la tasa promedio de los coches de esa marca y ed
 Para cada régimen resolvemos el equilibrio con heterogeneidad hasta que el residuo sea menor a $10^{-9}$. Con $J=2$, $\bar{a}=25$, dos tipos y $W=71$, el sistema tiene $2\times3{,}411+3{,}408=10{,}230$ incógnitas por régimen. Las celdas $(j,a,w)$ en las que casi no hay oferta tienen precios sombra con poco significado económico, así que reportamos solo estadísticas ponderadas por la masa de coches.
 
 
+%=====================================================================
 \chapter{Diseño de Monte Carlo}
+%=====================================================================
+Realizamos un experimento de Monte Carlo: simulamos muchas veces datos de una economía con reparación cuyos parámetros conocemos y, con cada muestra, estimamos nuestro modelo y el de \textcite{Gillingham2022}. El experimento responde tres preguntas:
 
-Realizamos un experimento de Monte Carlo para probar que nuestro modelo es estimable y para responder nuestras dos preguntas. El experimento tiene tres objetivos:
 \begin{enumerate}
-    \item Verificar que el estimador de máxima verosimilitud recupera los parámetros y la decisión de reparación, y que sus errores estándar son correctos, aun sin observar la reparación.
-    \item Medir cuánta información se pierde al no observar la reparación y el motivo de salida de los coches.
-    \item Medir el sesgo de estimar el modelo de Gillingham et al. (2022), que no tiene desgaste ni reparación, con datos generados por una economía donde los hogares reparan.
+    \item ¿El estimador de máxima verosimilitud recupera los parámetros y la decisión de reparación, y sus errores estándar son correctos, aun sin observar la reparación?
+    \item ¿Cuánta información se pierde al no observar la reparación y el motivo de salida de los coches?
+    \item ¿Qué tan sesgado es estimar el modelo de \textcite{Gillingham2022}, que no tiene desgaste ni reparación, con datos generados por una economía donde los hogares reparan?
 \end{enumerate}
+Hacemos $1{,}000$ réplicas. En cada una simulamos un panel nuevo y lo estimamos con los cuatro estimadores de la sección de estimadores.
+
+\section{La economía simulada}
+
+Los parámetros que nuestro modelo comparte con el de \textcite{Gillingham2022} los tomamos de sus estimaciones (su apéndice F), para que la economía simulada se parezca a un mercado de coches real. Como ellos estiman con datos de Dinamarca, todos los precios y costos están en miles de coronas danesas (DKK) de su muestra; las utilidades están en utils.
+
+Simulamos una economía con dos marcas, $J=2$: las marcas ``light brown'' (ligera y de alto consumo de combustible) y ``heavy brown'' (pesada y de alto consumo) de Gillingham. Elegimos dos marcas de las cuatro para que el modelo sea manejable, y estas dos porque difieren en precio (142 y 276 mil coronas) y en lo rápido que pierden valor con la edad, lo que da variación entre marcas en el valor de reparar. Usamos la edad máxima de Gillingham, $\bar{a}=25$, y $\beta=0.95$. Hay dos tipos de hogar, con la misma masa ($f_1=f_2=1/2$): ``Low WD, Couple, Poor'' y ``Low WD, Single, Poor'' (parejas y solteros pobres con poca distancia al trabajo). Elegimos hogares pobres porque son los que conservan los coches viejos, que es donde la reparación importa más, y dos tipos con distinta utilidad marginal del dinero ($\mu_1=0.113$, $\mu_2=0.094$) porque, como vimos en la sección de identificación, sin esa diferencia no se pueden separar los costos de transacción del comprador y del vendedor.
+
+
+\textit{Grid del desgaste.} Discretizamos $w$ en $W=71$ puntos equidistantes en $[-3,\,2.25]$, con paso $\Delta=0.075$, la mitad de la desviación estándar del choque, $\sigma_\eta$. El rango es lo bastante amplio para que casi ningún coche llegue a los extremos: en todos los equilibrios la masa de coches en los dos puntos extremos es menor a 0.5\%. Con estos valores, cada tipo de hogar puede estar en $3{,}411$ estados distintos al inicio del año (una combinación de marca, edad y desgaste por cada coche activo, más un estado terminal por marca y el estado sin coche), y en cada régimen hay $3{,}408$ precios de usados por determinar, uno por cada combinación de marca, edad y desgaste.
+
+\textit{Precios de reparación.} Hay $M=3$ regímenes, $R_m=R\,e^{\zeta_m}$ con $\zeta_m\in\{-0.3,\,0,\,0.3\}$: un mercado con reparación barata, el mercado base y uno con reparación cara. La estrategia de \textcite{HuXin2024} necesitan al menos dos; por tanto, nuestro modelo está sobreidentificado. En el régimen base,
+\begin{equation}\label{eq:R}
+R_{\text{LB},a}=4+0.1(a-1)+6\,e^{-(a-1)/4},\qquad R_{\text{HB},a}=16.6,
+\end{equation}
+en miles de coronas. En la marca ligera reparar es caro cuando el coche es joven (un término que decae con la edad) y casi constante después; con la poca vida restante de los coches viejos, esto hace que haya poca reparación al inicio y al final de la vida del coche. En la marca pesada el precio de reparar no cambia con la edad, así que la tasa de reparación solo cae conforme se acorta la vida restante del coche.
+
+\textit{Parámetros nuevos.} Los parámetros propios de nuestro modelo ($u_w$, $\kappa$, $\sigma_\eta$, ${\gamma_j}$, $\sigma_r$, $\sigma_w$), el precio de chatarra y los precios de reparación no tienen contraparte en Gillingham ni en otra estimación. Les asignamos valores nosotros, buscando que la economía resultante sea razonable. La tabla~\ref{tab:parametros} resume todos los valores y su origen.
+
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{llrrl}
+\toprule
+Parámetro & Descripción & Light brown & Heavy brown & Fuente \\
+\midrule
+\multicolumn{5}{l}{\textit{Coches}}\\
+$\overline{P}_j$ & Precio del nuevo (miles DKK) & 142.33 & 275.84 & Tabla 3 \\
+$\underline{P}_j$ & Precio de chatarra (miles DKK) & 2.0 & 2.0 & fijado \\
+$\alpha_{0j}$ & Accidentes: constante & $-5.6248$ & $-5.6728$ & Tabla 4 \\
+$\alpha_{1j}$ & Accidentes: edad (no reparable) & 0.1804 & 0.2020 & Tabla 4 \\
+\midrule
+\multicolumn{5}{l}{\textit{Hogares: pareja pobre / soltero pobre}}\\
+$\mu_\tau$ & Utilidad marginal del dinero & \multicolumn{2}{c}{0.1131 / 0.0941} & Tabla 7 \\
+$u_{0,\tau j}$ & Utilidad base & 3.6490 / 2.4042 & 5.1535 / 3.5823 & Tabla 8 \\
+$u_{1,\tau j}$ & Utilidad: edad & $-0.1459$ / $-0.0984$ & $-0.2196$ / $-0.1600$ & Tabla 9 \\
+$T_{b,\tau}$ & Costo del comprador & \multicolumn{2}{c}{6.5944 / 6.5457} & Tabla 10 \\
+$T^{\emptyset}_{b,\tau}$ & Costo del comprador sin coche & \multicolumn{2}{c}{1.7899 / 3.0816} & Tabla 10 \\
+\midrule
+\multicolumn{5}{l}{\textit{Comunes}}\\
+$T_s$ & Costo del vendedor & \multicolumn{2}{c}{0.9106} & Tabla 5 \\
+$\sigma_D$ & Escala de vender o chatarrizar & \multicolumn{2}{c}{0.3454} & Tabla 5 \\
+$\sigma,\ \sigma_y$ & Escalas de cambio (fijas) & \multicolumn{2}{c}{1} & normalización \\
+$\beta$ & Factor de descuento (fijo) & \multicolumn{2}{c}{0.95} & fijado \\
+\midrule
+\multicolumn{5}{l}{\textit{Desgaste y reparación (valores fijados por nosotros)}}\\
+$u_w$ & Utilidad del desgaste & \multicolumn{2}{c}{$-0.2$} & fijado \\
+$\kappa$ & Efecto de reparar & \multicolumn{2}{c}{0.25} & fijado \\
+$\sigma_\eta$ & Desviación estándar del choque al desgaste & \multicolumn{2}{c}{0.15} & fijado \\
+$\gamma_j$ & Desgaste reparable anual sin reparar & \multicolumn{2}{c}{$\kappa\bar{p}=0.075$} & ec.~\eqref{eq:pendiente} \\
+$\sigma_r$ & Escala de la decisión de reparar & \multicolumn{2}{c}{0.3} & fijado \\
+$\sigma_w$ & Escala del nido de $w$ al comprar (fija) & \multicolumn{2}{c}{0.1} & fijado \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Parámetros verdaderos del Monte Carlo. Las tablas se refieren al apéndice F de \textcite{Gillingham2022}.``Fijado'': valor elegido por nosotros, sin estimación detrás.}
+\label{tab:parametros}
+\end{table}
+
+
+Explicamos los valores fijados. El efecto de reparar $\kappa=0.25$ es casi el doble de la desviación estándar del choque $\sigma_\eta=0.15$, de modo que las dos densidades de la mezcla (reparó o no reparó) quedan separadas. La utilidad del desgaste $u_w=-0.2$. La escala del nido de $w$, $\sigma_w=0.1$, es pequeña para que los precios reflejen casi exactamente el valor del desgaste; no se estima. El precio de chatarra es igual para ambas marcas.
+
+\textit{El desgaste anual ${\gamma_j}$.} La pendiente por edad de la probabilidad de accidente que estiman Gillingham, $\alpha^G_{1j}$, viene de datos en los que los hogares reparan, así que en nuestro modelo mezcla dos fuentes de deterioro: el envejecimiento ($\alpha_{1j}$) y el desgaste neto de reparación. Para fijar $\gamma_j$ definimos $\bar{p}$, una tasa de reparación de referencia: la fracción de años en que se repara un coche típico, que fijamos en $\bar p=0.3$. Un coche que se repara a esa tasa acumula en promedio $\gamma_j-\kappa\bar p$ de desgaste por año, así que su log-momio de avería sube $\alpha_{1j}+\gamma_j-\kappa\bar{p}$ por año. Pedimos que esa pendiente sea la de Gillingham:
+\begin{equation}\label{eq:pendiente}
+\alpha_{1j}+\gamma_j-\kappa\bar{p}=\alpha^G_{1j}.
+\end{equation}
+Esta condición no dice cómo se reparte la pendiente entre envejecimiento y desgaste. En el caso base la atribuimos toda al envejecimiento: $\alpha_{1j}=\alpha^G_{1j}$ y $\gamma_j=\kappa\bar{p}=0.075$. Así, un coche reparado a la tasa $\bar{p}$ mantiene $E[w]=0$ a toda edad y su probabilidad de accidente sigue la curva de Gillingham; quien repara más tiene $w<0$ y quien repara menos, $w>0$.
+
+Dos aclaraciones. Primero, $\bar{p}$ solo sirve para fijar $\gamma_j$; la tasa de reparación de equilibrio sale del modelo, varía con la edad, el desgaste y el régimen, y no tiene por qué ser $\bar{p}$. Segundo, la condición \eqref{eq:pendiente} ignora la selección: los coches que sobreviven tienen un $w$ menor que el promedio, así que en el modelo la probabilidad de accidente observada sube con la edad algo menos que $\alpha^G_{1j}$. Como $\gamma_j<\kappa$, una reparación baja $w$ en términos absolutos, de modo que $w$ puede quedar por debajo del de un coche nuevo; lo que nunca baja es el envejecimiento $\alpha_{1j}a$.
+
+
+Con estos parámetros, el equilibrio del régimen base debe dar precios promedio por marca y edad que caigan de forma parecida a los de Gillingham et al. (2022), y una distribución de coches por marca y edad también parecida, promediando sobre $w$.
+
+
+\subsection{Cálculo del equilibrio}
+
+Para cada régimen resolvemos el equilibrio con heterogeneidad hasta que el residuo sea menor a $10^{-9}$. Con $J=2$, $\bar{a}=25$, dos tipos y $W=71$, el sistema tiene $2\times3{,}411+3{,}408=10{,}230$\footnote{2 tipos de consumidores, las incógnitas por tipo de consumidor (3,411) y los precios } incógnitas por régimen. Las celdas $(j,a,w)$ en las que casi no hay oferta tienen poco significado económico pues , así que reportamos solo estadísticas ponderadas por la masa de coches.
+
 
 
 \section{Generación de los datos}
 
-En cada régimen $m$ simulamos un panel de $N=10{,}000$ hogares distintos, la mitad de cada tipo, que seguimos durante $T=4$ años. El estado inicial de cada hogar se sortea de la distribución estacionaria de su tipo en ese régimen, de forma que la distribución agregada sigue siendo la estacionaria durante todo el panel y los precios $P_m$ están fijos. Cada año simulamos, con las probabilidades del equilibrio, la decisión de intercambio, la decisión de vender o chatarrizar, la decisión de reparar, el accidente y el nuevo coeficiente de avería. Como nos interesan las transiciones, un periodo solo marca la base, por tanto, cada réplica aporta $N(T-1)M=90{,}000$ transiciones hogar-año.
+En cada régimen $m$ simulamos un panel de $N=10{,}000$ hogares distintos, la mitad de cada tipo, que seguimos durante $T=4$ años. El estado inicial de cada hogar se sortea de la distribución estacionaria de su tipo en ese régimen, de forma que la distribución agregada sigue siendo la estacionaria durante todo el panel y los precios $P_m$ están fijos. Cada año simulamos, con las probabilidades del equilibrio, la decisión de cambio, la decisión de vender o chatarrizar, la decisión de reparar, el accidente y el nuevo desgaste. Como nos interesan las transiciones, un periodo solo marca la base, por tanto, cada réplica aporta $N(T-1)M=90{,}000$ transiciones hogar-año.
 
 Del panel completo guardamos todo lo que pasó, incluyendo las variables que en la realidad no se observan, y construimos los distintos diseños borrando columnas. Así, las diferencias entre diseños se deben solo a la información y no a la muestra.
 
 \section{Estimadores}
 
-Sobre el mismo panel
-estimamos cuatro modelos:
+Sobre el mismo panel estimamos cuatro modelos:
 \begin{center}
 \small
 \begin{adjustbox}{max width=\textwidth}
@@ -1113,30 +1224,33 @@ estimamos cuatro modelos:
 \toprule
 Estimador & Modelo & Observa $r$ & Observa el motivo de salida\\
 \midrule
-Diseño 1 & Aldrette (2026) (cota superior) & sí & sí\\
-Diseño 2 & Aldrette (2026) & no & sí\\
-Diseño 3 & Aldrette (2026) (como datos reales) & no & no\\
-Gillingham & Gillingham et al. (2022) & \multicolumn{2}{c}{ignora $w$ y $r$; observa el motivo}\\
+Diseño 1 & Con reparación, información completa (cota superior) & sí & sí\\
+Diseño 2 & Con reparación, $r$ no observada & no & sí\\
+Diseño 3 & Con reparación, como datos reales & no & no\\
+Gillingham & Sin reparación \parencite{Gillingham2022} & \multicolumn{2}{c}{ignora $w$ y $r$; observa el motivo}\\
 \bottomrule
 \end{tabular}
 \end{adjustbox}
 \end{center}
+
 En todos los diseños se observa, por hogar y año, el tipo, el régimen, el estado $(j,a,w)$, el resultado (mantener, vender o chatarrizar, comprar o no y qué coche con qué $w$) y el $w'$ del coche si sobrevive. Los precios de los usados nunca se observan. El diseño 1 es una verosimilitud sin mezclas: $\kappa$, $\delta_j$ y $\sigma_\eta$ salen de las transiciones de $w$ condicionales en $r$, $\sigma_r$ de cómo responde la tasa de reparación a $R_m$, y la curva de accidentes de los accidentes observados. El diseño 2 es la pregunta central: no se observa $r$ y la transición observada de $w$ es la mezcla $Z$. El diseño 3 es la verosimilitud de la sección anterior, que además mezcla accidentes y chatarrización voluntaria, como en el registro danés que usan Gillingham et al. (2022). Las comparaciones de interés son el diseño 1 contra el 2 (el costo de no observar la reparación) y el 2 contra el 3 (el costo adicional de no distinguir el motivo de salida).
 
-Para el estimador de Gillingham, transformamos el panel al espacio de estados de su modelo (marca y edad, sin $w$ ni $r$) y estimamos su modelo con una verosimilitud que observa el motivo de salida (accidente o chatarrización voluntaria), igual que el diseño 2. No usamos la verosimilitud del paper, que no observa el motivo, porque sin los años de inspección no existe variación suficiente que separe la mezcla de la chatarrización exógena y la probabilidad de accidentes, pues esta última tiene una forma funcional logit. Nuestros diseños logran separar esta mezcla sin necesidad de la variación traída de los años de inspección a cambio de la variación traida por las decisiones de reparación y el nivel de desgaste observado. Como su modelo está mal especificado para estos datos, su estimador converge a los valores pseudo-verdaderos; la diferencia entre esos valores y los verdaderos es el sesgo de ignorar la reparación. Gillingham estima 20 parámetros: los de la tabla \ref{tab:parametros} salvo los de desgaste y reparación.
+Para el estimador de Gillingham, transformamos el panel al espacio de estados de su modelo (marca y edad, sin $w$ ni $r$) y estimamos su modelo con una verosimilitud que observa el motivo de salida (accidente o chatarrización voluntaria), igual que el diseño 2. No usamos la verosimilitud del paper, que no observa el motivo, porque sin los años de inspección no existe variación suficiente que separe la mezcla de la chatarrización exógena y la probabilidad de accidentes, pues esta última tiene una forma funcional logit. Nuestros diseños logran separar esta mezcla sin necesidad de la variación traída de los años de inspección a cambio de la variación traida por las decisiones de reparación y el nivel de desgaste observado. Como su modelo está mal especificado para estos datos, su estimador converge a los valores sesgados; la diferencia entre esos valores y los verdaderos es el sesgo de ignorar la reparación. Gillingham estima 20 parámetros: los de la tabla \ref{tab:parametros} salvo los de desgaste y reparación.
 
 En los diseños 1 a 3 estimamos los parámetros de preferencias ($\mu_\tau$, $u_{0,\tau j}$, $u_{1,\tau j}$, $u_w$), de costos de transacción ($T_{b,\tau}$, $T^{\emptyset}_{b,\tau}$, $T_s$, $\sigma_D$), de accidentes ($\alpha_{0j}$, $\alpha_{1j}$) y de desgaste y reparación ($\delta_j$, $\kappa$, $\sigma_\eta$, $\sigma_r$), 26 parámetros en total. Están fijos $\beta$, las escalas $\sigma$, $\sigma_y$ y $\sigma_w$, los precios de los nuevos y de la chatarra y los precios de reparación, que son datos. Los parámetros que deben ser positivos ($\mu_\tau$, $\kappa$, $\sigma_\eta$, $\sigma_r$) se estiman en logaritmos.
 
+
+\subsection{Maximización}
+
+La maximización se hace en dos etapas: primero L-BFGS \parencite{LiuNocedal1989} y después BHHH \parencite{BHHH1974} desde el mejor punto encontrado, hasta que $\nabla LL'\,B^{-1}\nabla LL/N<10^{-9}$, donde $\nabla LL$ es el gradiente, $B$ la matriz de productos externos de las contribuciones por celda y $N$ las observaciones. Los gradientes se calculan con diferenciación automática de JAX. Los errores estándar son los de BHHH. Cada evaluación de la verosimilitud resuelve los tres equilibrios, partiendo de la solución de la evaluación anterior. En la réplica 0 arrancamos desde los valores verdaderos y desde dos puntos perturbados para revisar que no haya máximos locales; en las demás, desde los valores verdaderos.
+
 En la siguiente sección presentamos los resultados de nuestro Monte Carlo.
 
-%La maximización se hace en dos etapas: primero L-BFGS (Liu \& Nocedal, 1989) y después BHHH (Berndt, Hall, Hall \& Hausman, 1974) desde el mejor punto encontrado, hasta que $\nabla LL'\,B^{-1}\nabla LL/N<10^{-9}$, donde $\nabla LL$ es el gradiente y $B$ la matriz de productos externos de las contribuciones por celda. Los errores estándar son los de BHHH. Cada evaluación de la verosimilitud resuelve los tres equilibrios, partiendo de la solución de la evaluación anterior. En la réplica 0 arrancamos desde los valores verdaderos y desde dos puntos perturbados para revisar que no haya máximos locales; en las demás, desde los valores verdaderos.
 
 
 
 
 \chapter{Resultados}
-
-
 
 Los tres diseños de nuestro modelo y el modelo de \textcite{Gillingham2022} se estimaron en mil replicas. Convergieron 972 de la verosimilitud de \textcite{Gillingham2022}, 996 del diseño 1 (observa motivo de salida y decisión de reparación), 999 del diseño 2 (observa motivo de salida, pero no reparación) y 998 del diseño 3 (no observa ni motivo de salida ni reparación). A continuación los parámetros y equilibrios estimados.
 
@@ -1274,12 +1388,282 @@ Con este trabajo esperamos aportar a nuevas maneras de realizar política públi
 
 
 
+\appendix
+
+\chapter{Demostración de la proposición~\ref{prop:bellman}}
+
+
+\begin{proof}
+Sea $\|\cdot\|_\infty$ la norma del supremo. Un operador $\Gamma$ es una contracción de módulo $\beta\in(0,1)$ si $\|\Gamma(V)-\Gamma(V')\|_\infty\le\beta\|V-V'\|_\infty$ para todo $V,V'$. \textcite{Blackwell1965} da dos condiciones suficientes:
+\begin{enumerate}
+    \item \textit{Monotonía:} si $V\le V'$ elemento a elemento, entonces $\Gamma(V)\le\Gamma(V')$.
+    \item \textit{Descuento:} para toda constante $c\ge0$, $\Gamma(V+c)\le\Gamma(V)+\beta c$.
+\end{enumerate}
+Nuestro operador cumple ambas porque $EV$ es el valor esperado de un máximo: es creciente en el valor de cada decisión, y sumar una constante $c$ a todos los valores suma exactamente $c$ al máximo y, por tanto, a su esperanza. Esto sigue valiendo con la reparación anidada dentro del valor de continuación: en \eqref{eq:vr}, $EV$ entra a $v_0$ y a $v_1$ multiplicado por $\beta$ y ponderado por probabilidades de transición que suman uno, y el log-sum $I(\sigma_r,v_1,v_0)$ es creciente en sus argumentos y cumple $I(\sigma_r,v_1+c,v_0+c)=I(\sigma_r,v_1,v_0)+c$. Así, sumar una constante $c$ a $EV$ suma exactamente $\beta c$ a todos los valores por decisión y, por tanto, a $\Gamma(EV)$. Entonces $\Gamma$ es una contracción de módulo $\beta$. Por el teorema del punto fijo de Banach, en el espacio completo de funciones acotadas con la norma del supremo, $\Gamma$ tiene un único punto fijo $EV^*$, y la sucesión $EV_{k+1}=\Gamma(EV_k)$ converge a él desde cualquier valor inicial.
+\end{proof}
+
+
+
+
+%=====================================================================
+\chapter{Probabilidades de elección}\label{ap:probabilidades}
+%=====================================================================
+
+
+La función log-sum de \textcite{McFadden1981} equivale al valor esperado de la maximización de la decisión dentro de algún nido:
+$$I(\lambda, \chi_1, \dots, \chi_n)=\lambda \log \left(\exp\frac{\chi_1}{\lambda}+\dots+\exp\frac{\chi_n}{\lambda}\right)$$
+donde $\lambda$ es la escala del nido, que mide la correlación entre los choques de las decisiones del nido: mientras más pequeña es la escala respecto a la del nido superior, más correlacionados están los choques dentro del nido. Para que el modelo sea consistente con maximización de utilidad aleatoria se requiere que las escalas no crezcan al bajar en el árbol: $0<\sigma_w\le\sigma_y\le\sigma$, $0<\sigma_D\le\sigma$ y $0<\sigma_r\le\sigma$ \parencite{McFadden1978}.
+
+Como en \textcite{Gillingham2022}, las funciones de valor por decisión, que corresponden a las hojas del árbol, se combinan siguiendo la estructura de nidos con la función log-sum. Para un coche activo $x=(j,a,w)$,
+\[\adjustbox{max width=\textwidth}{$\displaystyle \begin{aligned}EV(x)=I\Big(\sigma,\; &\underbrace{I\big(\sigma_r,\{v(x;K,r)\}_{r}\big)}_{\text{Mantener}},\;
+\underbrace{I\big(\sigma_D,\{v(x;\emptyset,D)\}_{D}\big)}_{\text{Deshacerse}},\\
+&I\Big(\sigma_D,\Big\{I\Big(\sigma_y,\big\{I\big(\sigma_w,\{I(\sigma_r,\{v(x;T,D,(i,b,y),r)\}_{r})\}_{y}\big)\big\}_{i,b\ge1},\\
+&\qquad\qquad\{v(x;T,D,(i,0),0)\}_{i}\Big)\Big\}_{D}\Big)\Big)\qquad\text{(Cambiar)}\end{aligned}$}\]
+Para un coche terminal y para el estado sin coche,
+\[\adjustbox{max width=\textwidth}{$\displaystyle \begin{aligned}
+EV(j,\bar{a})=I\Big(\sigma,\;&v\big((j,\bar{a});\emptyset\big),\;
+I\Big(\sigma_y,\big\{I\big(\sigma_w,\{I(\sigma_r,\{v((j,\bar{a});T,(i,b,y),r)\}_{r})\}_{y}\big)\big\}_{i,b\ge1},\;\{v((j,\bar{a});T,(i,0),0)\}_{i}\Big)\Big)\\
+EV(\emptyset)=I\Big(\sigma,\;&v(\emptyset;\emptyset),\;
+I\Big(\sigma_y,\big\{I\big(\sigma_w,\{I(\sigma_r,\{v(\emptyset;T,(i,b,y),r)\}_{r})\}_{y}\big)\big\}_{i,b\ge1},\;\{v(\emptyset;T,(i,0),0)\}_{i}\Big)\Big)
+\end{aligned}$}\]
+Estas expresiones se simplifican porque las partes de cada decisión entran de forma aditiva y $I(\lambda,\chi_1+c,\dots,\chi_n+c)=I(\lambda,\chi_1,\dots,\chi_n)+c$. Al mantener, $I\big(\sigma_r,\{v(x;K,r)\}_r\big)=u_\tau(x)+I\big(\sigma_r,v_1(x),v_0(x)\big)$. Al cambiar, el nido es $I\big(\sigma_D,\nu_0(x),\nu_1(x)\big)$ más el log-sum de compra evaluado en $B_r(h)$.
+
+Bajo GEV, la probabilidad de cada rama es la exponencial de su valor entre la exponencial del log-sum de su nido, ambas divididas entre la escala del nido \parencite{McFadden1978}. Por ejemplo, mantener tiene probabilidad
+$$\Pi(K\mid j,a,w)=\frac{\exp\Big(I\big(\sigma_r,\{v(x;K,r)\}_{r}\big)/\sigma\Big)}{\exp\big(EV(x)/\sigma\big)}$$
+y la probabilidad de una decisión completa se descompone en el producto de probabilidades condicionales de cada nivel \parencite{McFadden1978,Gillingham2022}:
+$$\begin{aligned}\Pi(i,b,y,D,r\mid j,a,w)={}&\Pi(T\mid j,a,w)\, \Pi(i,b\mid T)\, \Pi(y\mid i,b)\\ &\times\Pi(D\mid j,a,w)\, \Pi(r\mid i,b,y)\end{aligned}$$
+con
+\[\adjustbox{max width=\textwidth}{$\displaystyle \Pi(i,b\mid T)=\frac{\exp\big(\mathcal{I}_{ib}/\sigma_y\big)}{\sum_{i',b'}\exp\big(\mathcal{I}_{i'b'}/\sigma_y\big)+\sum_{i'}\exp\big(B_0(i',0)/\sigma_y\big)},\qquad \mathcal{I}_{ib}\equiv I\big(\sigma_w,\{I(\sigma_r,B_1(i,b,y),B_0(i,b,y))\}_{y}\big)$}\]
+$$\Pi(y\mid i,b)=\frac{\exp\big(I(\sigma_r,B_1(i,b,y),B_0(i,b,y))/\sigma_w\big)}{\sum_{y'}\exp\big(I(\sigma_r,B_1(i,b,y'),B_0(i,b,y'))/\sigma_w\big)}$$
+$$\Pi(D=1\mid j,a,w)=\frac{\exp\big(\nu_1(x)/\sigma_D\big)}{\exp\big(\nu_0(x)/\sigma_D\big)+\exp\big(\nu_1(x)/\sigma_D\big)}$$
+y $\Pi(r=1\mid h)$ dada por \eqref{eq:pr}. La decisión de chatarrizar y la de reparar dependen únicamente del coche objetivo y son independientes del resto de las decisiones del nido. Esta última propiedad es justo la observabilidad parcial de \textcite{HuXin2024}: lo que se observa (mantener o cambiar) y lo que no (reparar) están anidados.
+
+
+
+%=====================================================================
+\chapter{Demanda, oferta y matrices de transición}\label{ap:matrices}
+%=====================================================================
+
+\paragraph{Precios y distribuciones.} Recordemos que los precios de los coches nuevos $\overline{P}_j$ y los de chatarra $\underline{P}_j$ son exógenos. Los precios del mercado secundario son endógenos y los coches de edad $\bar{a}$ no se pueden intercambiar. Como el desgaste $w$ es continuo, lo discretizamos en $W$ puntos. El $w$ de los coches nuevos es fijo ($w=0$) y los coches terminales no tienen $w$, así que tanto el coche nuevo $(j,0)$ como el terminal $(j,\bar{a})$ son un solo estado por marca. El vector de precios del mercado secundario incluye solo coches activos:
+\[
+\begin{aligned}
+P&=(P_1,\dots,P_J)\in\mathbb{R}^{J(\bar{a}-1)W},\\
+P_j&=(P_{j,1,w_1},\dots,P_{j,1,w_W},\dots,P_{j,\bar{a}-1,w_1},\dots,P_{j,\bar{a}-1,w_W}).
+\end{aligned}
+\]
+Sea $0\le q_{jaw}\le 1$ la fracción de hogares que inician el periodo con $(j,a,w)$, antes de la etapa de cambio. El vector $q$ resume la distribución de la masa unitaria de hogares sobre todos los estados:
+\[
+q=(q_1,\dots,q_J,q_{\emptyset}),\qquad q_j=(q_{j,1,w_1},\dots,q_{j,\bar{a}-1,w_W},\,q_{j\bar{a}})\in\mathbb{R}^{(\bar{a}-1)W+1},
+\]
+de modo que $q\in\mathbb{R}^{n}$, con $n=J(\bar{a}-1)W+J+1$. Sus entradas suman uno.
+
+La demanda del coche usado $(j,a,w)$ es la masa de hogares que lo compran, sumando sobre los estados de los que vienen:
+\[
+\begin{aligned}
+D_{jaw}(P,q)=\;&\Pi(j,a,w\mid\emptyset,P)\,q_{\emptyset}\\
+&+\sum_{i=1}^{J}\Big[\sum_{d=1}^{\bar{a}}\sum_{y=w_1}^{w_W}\Pi(j,a,w\mid i,d,y,P)\,q_{idy}\Big].
+\end{aligned}
+\]
+La oferta está compuesta por los dueños que no mantienen ni chatarrizan su coche:
+\[
+S_{jaw}(P,q)=\big(1-\Pi(K\mid j,a,w,P)\big)\big(1-\Pi(D=1\mid j,a,w,P)\big)\,q_{jaw}.
+\]
+Vectorizando, el exceso de demanda es $ED(P,q)=D(P,q)-S(P,q)$, y en equilibrio $ED(P,q)=0$.
+
+La distribución evoluciona en tres fases, cada una descrita por una matriz de transición: la etapa de cambio, $\Omega(P,R)$; la fase física, $Q$; y la fase de desgaste, $A(P,R)$. Usamos el ordenamiento de \textcite{Gillingham2022}: el hueco que deja el coche terminal en los estados de inicio de periodo lo ocupa el coche nuevo en los estados de posesión. Así, para cada marca $j$,
+\begin{itemize}
+    \item inicio de periodo (filas de $\Omega$): $(j,1,\cdot),\dots,(j,\bar{a}-1,\cdot),\;(j,\bar{a})$;
+    \item posesión (columnas de $\Omega$): $(j,1,\cdot),\dots,(j,\bar{a}-1,\cdot),\;(j,0)$,
+\end{itemize}
+donde $(j,a,\cdot)$ denota el bloque de $W$ niveles de desgaste. Con esto $\Omega$, $Q$ y $A$ son cuadradas de $n\times n$.
+
+\paragraph{Matriz de la etapa de cambio.} $\Omega(P,R)$, de $n\times n$, es
+\[
+\Omega(P,R)=\begin{pmatrix}
+    \Delta_{11}+\Lambda_{1} & \Delta_{12} & \dots & \Delta_{1J} & \Delta_{1\emptyset} \\
+    \Delta_{21} & \Delta_{22}+\Lambda_2 & \dots & \Delta_{2J} & \Delta_{2\emptyset} \\
+    \vdots & \vdots & \ddots & \vdots & \vdots \\
+    \Delta_{J1} & \Delta_{J2} & \dots & \Delta_{JJ}+\Lambda_{J} & \Delta_{J\emptyset} \\
+    \Delta_{\emptyset 1} & \Delta_{\emptyset 2} & \dots & \Delta_{\emptyset J} & \Pi(\emptyset \mid \emptyset)
+\end{pmatrix}
+\]
+(omitimos el argumento $(P,R)$ de los bloques). $\Omega$ depende de $R$ porque el valor de cada posesión incluye el de la etapa de reparación, $I\big(\sigma_r,v_1(h),v_0(h)\big)$.
+
+Un bloque de cambio $\Delta_{ji}$ es de $((\bar{a}-1)W+1)\times((\bar{a}-1)W+1)$:
+\[
+\Delta_{ji}=
+\begin{pmatrix}
+    \Psi(i,1\mid j,1) & \dots & \Psi(i,\bar{a}-1 \mid j, 1) & \psi(i, 0 \mid j, 1) \\
+    \vdots & \ddots & \vdots & \vdots \\
+    \Psi(i,1\mid j, \bar{a}-1) & \dots & \Psi(i,\bar{a}-1 \mid j, \bar{a} - 1) & \psi(i,0 \mid j, \bar{a} - 1) \\
+    \phi(i,1 \mid j, \bar{a}) & \dots & \phi(i,\bar{a}-1 \mid j, \bar{a}) & \Pi(i,0 \mid j, \bar{a})
+\end{pmatrix}.
+\]
+Los subbloques tienen tamaños distintos según el origen y el destino:
+\begin{itemize}
+    \item $\Psi(i,b\mid j,a)$, de $W\times W$: de un activo a un usado, con entradas $\Pi(i,b,y\mid j,a,w)$ (fila $w$, columna $y$),
+    \[
+    \Psi(i,b \mid j, a)=
+    \begin{pmatrix}
+        \Pi(i,b,w_1\mid j,a,w_1) & \dots & \Pi(i,b,w_W\mid j,a,w_1)\\
+        \vdots & \ddots & \vdots \\
+        \Pi(i,b,w_1\mid j,a,w_W) & \dots & \Pi(i,b,w_W\mid j,a,w_W)
+    \end{pmatrix};
+    \]
+    \item $\psi(i,0\mid j,a)$, de $W\times 1$: de un activo a un nuevo, con entradas $\Pi(i,0\mid j,a,w)$;
+    \item $\phi(i,b\mid j,\bar{a})$, de $1\times W$: de un terminal a un usado, con entradas $\Pi(i,b,y\mid j,\bar{a})$;
+    \item $\Pi(i,0\mid j,\bar{a})$: de un terminal a un nuevo.
+\end{itemize}
+
+El bloque de mantener es diagonal por bloques, y el coche terminal no se puede mantener:
+\[
+\Lambda_j=
+\begin{pmatrix}
+    \Xi(K\mid j, 1) & \dots & 0 & 0\\
+    \vdots & \ddots & \vdots & \vdots\\
+    0 & \dots & \Xi(K\mid j, \bar{a}-1) & 0\\
+    0 & \dots & 0 & 0
+\end{pmatrix},
+\]
+con cada subbloque de mantener, de $W\times W$, dado por
+\[
+\Xi(K\mid j, a) =
+\begin{pmatrix}
+    \Pi(K \mid j, a, w_1) & \dots & 0\\
+    \vdots & \ddots & \vdots \\
+    0 & \dots & \Pi(K \mid j, a, w_W)
+\end{pmatrix}.
+\]
+
+La última columna y la última fila son
+\[
+\Delta_{j \emptyset}=\begin{pmatrix}
+    \psi(\emptyset \mid j, 1)\\
+    \vdots \\
+    \psi(\emptyset \mid j, \bar{a}-1)\\
+    \Pi(\emptyset \mid j, \bar{a})
+\end{pmatrix},
+\qquad
+\Delta_{\emptyset i}=\begin{pmatrix}
+    \phi(i, 1 \mid \emptyset), \dots, \phi(i, \bar{a}-1 \mid \emptyset),\; \Pi(i, 0 \mid \emptyset)
+\end{pmatrix},
+\]
+con $\psi(\emptyset\mid j,a)$ de $W\times1$ (entradas $\Pi(\emptyset\mid j,a,w)$) y $\phi(i,b\mid\emptyset)$ de $1\times W$ (entradas $\Pi(i,b,y\mid\emptyset)$).
+
+Las probabilidades de elección son estrictamente positivas para distribuciones GEV no degeneradas; las de cambio aparecen en toda la matriz y las de mantener en la diagonal. La última fila tiene las probabilidades de comprar desde el estado sin coche, la última columna las de quedarse sin coche y la esquina inferior derecha la de permanecer sin coche. Las probabilidades de cambio ya suman sobre vender o chatarrizar el coche anterior, y las de mantener sobre reparar. El producto $q\,\Omega(P,R)$ es la distribución de posesiones.
+
+\paragraph{Matriz de transición física.} Después de la etapa de cambio, los hogares usan su coche, algunos coches se descomponen y todos envejecen. En esta fase $w$ no cambia; solo cambia la edad. La matriz $Q$ es diagonal por bloques de marca:
+\[
+Q=
+\begin{pmatrix}
+    Q_1 & \dots & 0 & 0 \\
+    \vdots & \ddots& \vdots & \vdots \\
+    0 & \dots & Q_J & 0 \\
+    0 & \dots & 0 & 1
+\end{pmatrix}.
+\]
+Cada $Q_j$ es de $((\bar{a}-1)W+1)\times((\bar{a}-1)W+1)$. Sus filas son las posesiones $(j,1,\cdot),\dots,(j,\bar{a}-1,\cdot),(j,0)$ y sus columnas los estados de inicio del siguiente periodo $(j,1,\cdot),\dots,(j,\bar{a}-1,\cdot),(j,\bar{a})$:
+\[
+Q_j=\begin{pmatrix}
+    0 & \bar{S}_{j1} & 0 & \dots & 0 & \mathbf{s}_{j1} \\
+    0 & 0 & \bar{S}_{j2} & \dots & 0 & \mathbf{s}_{j2} \\
+    \vdots & \vdots & \vdots & \ddots & \vdots & \vdots \\
+    0 & 0 & 0 & \dots & \bar{S}_{j,\bar{a}-2} & \mathbf{s}_{j,\bar{a}-2} \\
+    0 & 0 & 0 & \dots & 0 & \mathbf{1} \\
+    (1-s(j,0,0))\,e_{0}' & 0 & 0 & \dots & 0 & s(j,0,0)
+\end{pmatrix},
+\]
+donde
+\[
+\bar{S}_{ja}=\begin{pmatrix}
+   1-s(j,a,w_1) & \dots & 0 \\
+   \vdots & \ddots & \vdots \\
+   0 & \dots & 1-s(j,a,w_W)
+\end{pmatrix},
+\qquad
+\mathbf{s}_{ja}=\begin{pmatrix} s(j,a,w_1)\\ \vdots \\ s(j,a,w_W)\end{pmatrix},
+\]
+$\mathbf{1}$ es el vector columna de unos de $W\times1$ y $e_{0}'$ es el vector fila de $1\times W$ con un uno en la posición de $w=0$.
+
+Las primeras $\bar{a}-2$ filas de bloques describen un coche de edad $a$ que, con probabilidad $1-s(j,a,w)$, pasa a la edad $a+1$ con el mismo $w$ (por eso $\bar{S}_{ja}$ es diagonal) y, con probabilidad $s(j,a,w)$, llega a la edad terminal. Los coches de edad $\bar{a}-1$ llegan a la terminal con certeza. La última fila es el coche nuevo, que pasa a $(j,1,0)$ o se descompone. A diferencia de \textcite{Gillingham2022}, la probabilidad de avería no depende solo de la marca y la edad, sino también del desgaste. El producto $q\,\Omega(P,R)Q$ es la distribución después de que los coches se usaron en el periodo.
+
+\paragraph{Matriz de transición del desgaste.} Aquí nos distinguimos de \textcite{Gillingham2022} con la matriz $A(P,R)$, que mueve el desgaste de los coches que sobreviven. Es de $n\times n$:
+\[
+A=
+\begin{pmatrix}
+    B_1 & \dots & 0 & 0 \\
+    \vdots & \ddots& \vdots & \vdots \\
+    0 & \dots & B_J & 0 \\
+    0 & \dots & 0 & 1
+\end{pmatrix},
+\qquad
+B_j=
+\begin{pmatrix}
+    C_{j1} & \dots & 0 & 0 \\
+    \vdots & \ddots & \vdots & \vdots \\
+    0 & \dots & C_{j,\bar{a}-1} & 0\\
+    0 & \dots & 0 & 1
+\end{pmatrix}.
+\]
+$A$ actúa sobre los estados de inicio de periodo, ya envejecidos por $Q$. Cada $C_{ja}$ es de $W\times W$, y el $1$ final de $B_j$ es el estado terminal, que no tiene $w$. Para un coche que llega a la edad $a\ge 2$, la decisión de reparar se tomó cuando tenía edad $a-1$. Para $a=2,\dots,\bar{a}-1$,
+\[
+C_{ja}=\begin{pmatrix}
+   Z(w_1\mid j,a-1,w_1) & \dots & Z(w_W\mid j,a-1,w_1)\\
+   \vdots & \ddots & \vdots\\
+   Z(w_1\mid j,a-1,w_W) & \dots & Z(w_W\mid j,a-1,w_W)
+\end{pmatrix},
+\]
+donde $Z$ es la mezcla \eqref{eq:Z},
+\[
+\begin{aligned}
+Z(w'\mid j,a,w)=\;&\Pi(r=1\mid j,a,w,P,R)\,f(w'\mid j,a,w,r=1)\\
+&+\big(1-\Pi(r=1\mid j,a,w,P,R)\big)\,f(w'\mid j,a,w,r=0).
+\end{aligned}
+\]
+Es la probabilidad de que el coche $(j,a,w)$, comprado o mantenido en la etapa de cambio y envejecido en $Q$, pase al desgaste $w'$, dados $P$ y $R$: la probabilidad de reparar multiplicada por la densidad de $w'$ dada cada decisión. Por eso $A$ depende de $P$ y de $R$, igual que la probabilidad de reparar. Los coches que llegan a la edad 1 eran nuevos y no se reparan, así que $C_{j1}$ tiene entradas $f(w'\mid j,0,w,r=0)$; de ella solo se usa la fila de $w=0$. Para la edad $\bar{a}-1$, la reparación se decidió en la edad $\bar{a}-2$, la última en que se puede reparar.
+
+Escribir la fase física como $QA$ (primero envejecer o descomponerse, luego mover $w$) es válido porque la probabilidad de descomponerse en el periodo depende del $w$ actual y no de la decisión de reparar. Si reparar redujera la probabilidad de descomponerse ese mismo periodo, $Q$ dependería de $r$ y la fase física tendría que escribirse como una sola matriz con bloques $\sum_r \Pi(r)\,(1-s_r(w))\,f(w'\mid r)$.
+
+El producto $q\,\Omega(P,R)QA(P,R)$ es la distribución con la que la economía inicia el siguiente periodo. $\Omega(P,R)QA(P,R)$ es la matriz de transición de un periodo entre estados de inicio de periodo, la misma cuyo producto por $\beta$ es el jacobiano del operador de Bellman.
+
+
+
+
+%=====================================================================
+\chapter{Contribuciones a la verosimilitud}\label{ap:verosimilitud}
+%=====================================================================
+
+Fijemos $\delta_{\ell t}=(j,a,w)$ y escribamos $s=s(j,a,w)$. El estado intermedio $x$ tras aplicar $QA$ cumple $[QA]_{\delta_{\ell t},x}=s$ si $x=(j,\bar a)$, $(1-s)Z(w'\mid j,a,w)$ si $x=(j,a+1,w')$ y $0$ en otro caso. Las contribuciones son:
+\begin{itemize}
+    \item \textbf{Mantener}, de modo que $\delta_{\ell,t+1}=(j,a+1,w')$:
+    $\;l_{\ell t}=(1-s)\,Z(w'\mid j,a,w)\,\Pi(K\mid j,a+1,w')$.
+    \item \textbf{Comprar}, de modo que $\delta_{\ell,t+1}=(i,b,y)$ o $(i,0)$. Si el coche anterior se vendió ($D=0$):
+    $\;l_{\ell t}=(1-s)\,Z(w'\mid j,a,w)\,\Pi(\delta_{\ell,t+1},D=0\mid j,a+1,w')$. Si se chatarrizó ($D=1$), la contribución es \eqref{eq:l-chatarra}.
+    \item \textbf{Sin coche}, de modo que $\delta_{\ell,t+1}=\emptyset$. Si vendió: $\;l_{\ell t}=(1-s)\,Z(w'\mid j,a,w)\,\Pi(\emptyset,D=0\mid j,a+1,w')$. Si chatarrizó: $\;l_{\ell t}=s\,\Pi(\emptyset\mid j,\bar{a})+(1-s)\sum_{w'}Z(w'\mid j,a,w)\,\Pi(\emptyset,D=1\mid j,a+1,w')$.
+\end{itemize}
+Un coche terminal no se puede vender ni mantener; por eso el término de avería solo aparece cuando se observa $D=1$. Si partimos de un nuevo $\delta_{\ell t}=(j,0)$, las contribuciones son las mismas con $a=0$, $w=0$ y $Z=f(\cdot\mid j,0,0,r=0)$. Si partimos de $\delta_{\ell t}=\emptyset$: comprar da $l_{\ell t}=\Pi(\delta_{\ell,t+1}\mid\emptyset)$ y quedarse sin coche, $l_{\ell t}=\Pi(\emptyset\mid\emptyset)$.
+
+%=====================================================================
+\chapter{Verosimilitud por celdas}\label{ap:celdas}
+%=====================================================================
+
+Lo observado en una transición es $(\delta_{\ell t},\,e_{t+1},\,w'_{t+1},\,\delta_{\ell,t+1})$, donde $e_{t+1}\in\{K,\,D=0,\,D=1\}$ es lo que pasó con el coche $\delta_{\ell t}$ y $w'_{t+1}$ es su desgaste, que está vacío cuando $e_{t+1}=(D=1)$. Una celda es $c=\big(m,\tau,\delta_{\ell t},e_{t+1},w'_{t+1},\delta_{\ell,t+1}\big)$. Sea $N_c$ el número de transiciones de la celda $c$ y $l_c$ la contribución de cualquiera de ellas: para $\delta_{\ell t}=(j,a,w)$,
+\[\adjustbox{max width=\textwidth}{$\displaystyle l_c=\begin{cases}
+(1-s)\,Z(w'\mid j,a,w)\,\Pi(K\mid j,a+1,w') & e=K,\\[4pt]
+(1-s)\,Z(w'\mid j,a,w)\,\Pi(\delta_{\ell,t+1},D=0\mid j,a+1,w') & e=(D=0),\\[4pt]
+s\,\Pi(\delta_{\ell,t+1}\mid j,\bar{a}) & e=(D=1),\\
+\quad+(1-s)\sum_{w'}Z(w'\mid j,a,w)\,\Pi(\delta_{\ell,t+1},D=1\mid j,a+1,w') &
+\end{cases}$}\]
+y para $\delta_{\ell t}=\emptyset$, $l_c=\Pi(\delta_{\ell,t+1}\mid\emptyset)$. Entonces $LL(\theta)=\sum_{c}N_c\,\log l_c\big(\theta,P_{m_c}(\theta)\big)$, que es igual a \eqref{eq:LL} porque $\sum_{m}\sum_{\ell}\sum_{t}\log l_{\ell mt}=\sum_c N_c\log l_c$.
+
+
 
 
 \printbibliography[title={Referencias},heading=bibintoc]
 
-\chapter{Anexos}
-
-Hola 
 
 \end{document}
+
+
+
+

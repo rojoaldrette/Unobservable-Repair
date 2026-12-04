@@ -2374,122 +2374,151 @@
     <bcf:datasource type="file" datatype="bibtex" glob="false">referencias.bib</bcf:datasource>
   </bcf:bibdata>
   <bcf:section number="0">
-    <bcf:citekey order="2" intorder="1">economist_refaccion</bcf:citekey>
-    <bcf:citekey order="3" intorder="1">perzanowski</bcf:citekey>
-    <bcf:citekey order="4" intorder="1">ManskiGoldin1983</bcf:citekey>
+    <bcf:citekey order="1" intorder="1">economist_refaccion</bcf:citekey>
+    <bcf:citekey order="2" intorder="1">perzanowski</bcf:citekey>
+    <bcf:citekey order="3" intorder="1">ManskiGoldin1983</bcf:citekey>
+    <bcf:citekey order="4" intorder="1">Gillingham2022</bcf:citekey>
     <bcf:citekey order="5" intorder="1">Gillingham2022</bcf:citekey>
-    <bcf:citekey order="6" intorder="1">Gillingham2022</bcf:citekey>
-    <bcf:citekey order="7" intorder="1">HuXin2024</bcf:citekey>
+    <bcf:citekey order="6" intorder="1">HuXin2024</bcf:citekey>
+    <bcf:citekey order="7" intorder="1">Gillingham2022</bcf:citekey>
     <bcf:citekey order="8" intorder="1">Gillingham2022</bcf:citekey>
-    <bcf:citekey order="9" intorder="1">Gillingham2022</bcf:citekey>
-    <bcf:citekey order="10" intorder="1">HuXin2024</bcf:citekey>
-    <bcf:citekey order="11" intorder="1">Gillingham2022</bcf:citekey>
-    <bcf:citekey order="12" intorder="1">LethPetersenLowMeghir2026</bcf:citekey>
-    <bcf:citekey order="13" intorder="1">Manski1983</bcf:citekey>
-    <bcf:citekey order="14" intorder="1">Berkovec1985</bcf:citekey>
-    <bcf:citekey order="15" intorder="1">EstebanShum2007</bcf:citekey>
-    <bcf:citekey order="16" intorder="1">Schiraldi2011</bcf:citekey>
-    <bcf:citekey order="17" intorder="1">GavazzaLizzeriRoketskiy2014</bcf:citekey>
-    <bcf:citekey order="18" intorder="1">Rust1985</bcf:citekey>
-    <bcf:citekey order="19" intorder="1">KonishiSandfort2002</bcf:citekey>
-    <bcf:citekey order="20" intorder="1">Stolyarov2002</bcf:citekey>
-    <bcf:citekey order="21" intorder="1">HuXin2024</bcf:citekey>
-    <bcf:citekey order="22" intorder="1">Rust1987</bcf:citekey>
-    <bcf:citekey order="23" intorder="1">MisraNair2011</bcf:citekey>
-    <bcf:citekey order="24" intorder="1">GayleMiller2015</bcf:citekey>
-    <bcf:citekey order="25" intorder="1">Gillingham2022</bcf:citekey>
-    <bcf:citekey order="26" intorder="1">Rust1987</bcf:citekey>
-    <bcf:citekey order="27" intorder="1">HotzMiller1993</bcf:citekey>
-    <bcf:citekey order="28" intorder="1">AguirregabiriaMira2002</bcf:citekey>
-    <bcf:citekey order="29" intorder="1">SuJudd2012</bcf:citekey>
-    <bcf:citekey order="30" intorder="1">Iskhakov2016</bcf:citekey>
-    <bcf:citekey order="31" intorder="1">Rust1994</bcf:citekey>
-    <bcf:citekey order="31" intorder="2">MagnacThesmar2002</bcf:citekey>
-    <bcf:citekey order="31" intorder="3">ArcidiaconoMiller2020</bcf:citekey>
-    <bcf:citekey order="32" intorder="1">HuXin2024</bcf:citekey>
-    <bcf:citekey order="33" intorder="1">Gillingham2022</bcf:citekey>
-    <bcf:citekey order="34" intorder="1">Schmalensee1974</bcf:citekey>
-    <bcf:citekey order="35" intorder="1">Su1975</bcf:citekey>
-    <bcf:citekey order="36" intorder="1">Swan1970</bcf:citekey>
-    <bcf:citekey order="37" intorder="1">Morita Waldman 2004</bcf:citekey>
-    <bcf:citekey order="38" intorder="1">Bulow1982</bcf:citekey>
-    <bcf:citekey order="39" intorder="1">Morita Waldman 2010</bcf:citekey>
-    <bcf:citekey order="40" intorder="1">ManskiGoldin1983</bcf:citekey>
-    <bcf:citekey order="41" intorder="1">HamiltonMacauley1999</bcf:citekey>
-    <bcf:citekey order="42" intorder="1">Bento2018</bcf:citekey>
-    <bcf:citekey order="43" intorder="1">McGrattanSchmitz1999</bcf:citekey>
-    <bcf:citekey order="44" intorder="1">Bakker2014</bcf:citekey>
-    <bcf:citekey order="44" intorder="2">Parajuly2024</bcf:citekey>
-    <bcf:citekey order="45" intorder="1">JinYangZhu2023</bcf:citekey>
-    <bcf:citekey order="46" intorder="1">Gillingham2022</bcf:citekey>
-    <bcf:citekey order="47" intorder="1">Rust1987</bcf:citekey>
-    <bcf:citekey order="48" intorder="1">Kennet1994</bcf:citekey>
-    <bcf:citekey order="49" intorder="1">AguirregabiriaMira2010</bcf:citekey>
-    <bcf:citekey order="50" intorder="1">Rust1987</bcf:citekey>
-    <bcf:citekey order="51" intorder="1">Kennet1994</bcf:citekey>
-    <bcf:citekey order="52" intorder="1">Berry1994</bcf:citekey>
-    <bcf:citekey order="53" intorder="1">BLP1995</bcf:citekey>
-    <bcf:citekey order="54" intorder="1">ManneringWinston1985</bcf:citekey>
-    <bcf:citekey order="55" intorder="1">AddaCooper2000</bcf:citekey>
-    <bcf:citekey order="56" intorder="1">GowrisankaranRysman2012</bcf:citekey>
-    <bcf:citekey order="57" intorder="1">IshiharaChing2019</bcf:citekey>
-    <bcf:citekey order="58" intorder="1">Coase1972</bcf:citekey>
-    <bcf:citekey order="59" intorder="1">Bulow1982</bcf:citekey>
-    <bcf:citekey order="60" intorder="1">Bulow1986</bcf:citekey>
-    <bcf:citekey order="61" intorder="1">Waldman1993</bcf:citekey>
-    <bcf:citekey order="61" intorder="2">Waldman1996</bcf:citekey>
-    <bcf:citekey order="62" intorder="1">Fishman1993</bcf:citekey>
-    <bcf:citekey order="63" intorder="1">LeeLee1998</bcf:citekey>
-    <bcf:citekey order="64" intorder="1">GroutPark2005</bcf:citekey>
-    <bcf:citekey order="65" intorder="1">Strausz2009</bcf:citekey>
-    <bcf:citekey order="66" intorder="1">Waldman2003</bcf:citekey>
-    <bcf:citekey order="67" intorder="1">FisherGrilichesKaysen1962</bcf:citekey>
-    <bcf:citekey order="68" intorder="1">Fukasawa2025</bcf:citekey>
-    <bcf:citekey order="69" intorder="1">Swan1970</bcf:citekey>
-    <bcf:citekey order="69" intorder="2">Swan1972</bcf:citekey>
-    <bcf:citekey order="70" intorder="1">Rust1986</bcf:citekey>
-    <bcf:citekey order="71" intorder="1">HendelLizzeri1999a</bcf:citekey>
-    <bcf:citekey order="72" intorder="1">Akerlof1970</bcf:citekey>
-    <bcf:citekey order="73" intorder="1">HendelLizzeri1999b</bcf:citekey>
-    <bcf:citekey order="74" intorder="1">Biglaiser2020</bcf:citekey>
-    <bcf:citekey order="75" intorder="1">HuXin2024</bcf:citekey>
+    <bcf:citekey order="9" intorder="1">HuXin2024</bcf:citekey>
+    <bcf:citekey order="10" intorder="1">Gillingham2022</bcf:citekey>
+    <bcf:citekey order="11" intorder="1">LethPetersenLowMeghir2026</bcf:citekey>
+    <bcf:citekey order="12" intorder="1">Manski1983</bcf:citekey>
+    <bcf:citekey order="13" intorder="1">Berkovec1985</bcf:citekey>
+    <bcf:citekey order="14" intorder="1">EstebanShum2007</bcf:citekey>
+    <bcf:citekey order="15" intorder="1">Schiraldi2011</bcf:citekey>
+    <bcf:citekey order="16" intorder="1">GavazzaLizzeriRoketskiy2014</bcf:citekey>
+    <bcf:citekey order="17" intorder="1">Rust1985</bcf:citekey>
+    <bcf:citekey order="18" intorder="1">KonishiSandfort2002</bcf:citekey>
+    <bcf:citekey order="19" intorder="1">Stolyarov2002</bcf:citekey>
+    <bcf:citekey order="20" intorder="1">HuXin2024</bcf:citekey>
+    <bcf:citekey order="21" intorder="1">Rust1987</bcf:citekey>
+    <bcf:citekey order="22" intorder="1">MisraNair2011</bcf:citekey>
+    <bcf:citekey order="23" intorder="1">GayleMiller2015</bcf:citekey>
+    <bcf:citekey order="24" intorder="1">Gillingham2022</bcf:citekey>
+    <bcf:citekey order="25" intorder="1">Rust1987</bcf:citekey>
+    <bcf:citekey order="26" intorder="1">HotzMiller1993</bcf:citekey>
+    <bcf:citekey order="27" intorder="1">AguirregabiriaMira2002</bcf:citekey>
+    <bcf:citekey order="28" intorder="1">SuJudd2012</bcf:citekey>
+    <bcf:citekey order="29" intorder="1">Iskhakov2016</bcf:citekey>
+    <bcf:citekey order="30" intorder="1">Rust1994</bcf:citekey>
+    <bcf:citekey order="30" intorder="2">MagnacThesmar2002</bcf:citekey>
+    <bcf:citekey order="30" intorder="3">ArcidiaconoMiller2020</bcf:citekey>
+    <bcf:citekey order="31" intorder="1">HuXin2024</bcf:citekey>
+    <bcf:citekey order="32" intorder="1">Gillingham2022</bcf:citekey>
+    <bcf:citekey order="33" intorder="1">Schmalensee1974</bcf:citekey>
+    <bcf:citekey order="34" intorder="1">Su1975</bcf:citekey>
+    <bcf:citekey order="35" intorder="1">Swan1970</bcf:citekey>
+    <bcf:citekey order="36" intorder="1">Morita Waldman 2004</bcf:citekey>
+    <bcf:citekey order="37" intorder="1">Bulow1982</bcf:citekey>
+    <bcf:citekey order="38" intorder="1">Morita Waldman 2010</bcf:citekey>
+    <bcf:citekey order="39" intorder="1">ManskiGoldin1983</bcf:citekey>
+    <bcf:citekey order="40" intorder="1">HamiltonMacauley1999</bcf:citekey>
+    <bcf:citekey order="41" intorder="1">Bento2018</bcf:citekey>
+    <bcf:citekey order="42" intorder="1">McGrattanSchmitz1999</bcf:citekey>
+    <bcf:citekey order="43" intorder="1">Bakker2014</bcf:citekey>
+    <bcf:citekey order="43" intorder="2">Parajuly2024</bcf:citekey>
+    <bcf:citekey order="44" intorder="1">JinYangZhu2023</bcf:citekey>
+    <bcf:citekey order="45" intorder="1">Gillingham2022</bcf:citekey>
+    <bcf:citekey order="46" intorder="1">Rust1987</bcf:citekey>
+    <bcf:citekey order="47" intorder="1">Kennet1994</bcf:citekey>
+    <bcf:citekey order="48" intorder="1">AguirregabiriaMira2010</bcf:citekey>
+    <bcf:citekey order="49" intorder="1">Rust1987</bcf:citekey>
+    <bcf:citekey order="50" intorder="1">Kennet1994</bcf:citekey>
+    <bcf:citekey order="51" intorder="1">Berry1994</bcf:citekey>
+    <bcf:citekey order="52" intorder="1">BLP1995</bcf:citekey>
+    <bcf:citekey order="53" intorder="1">ManneringWinston1985</bcf:citekey>
+    <bcf:citekey order="54" intorder="1">AddaCooper2000</bcf:citekey>
+    <bcf:citekey order="55" intorder="1">GowrisankaranRysman2012</bcf:citekey>
+    <bcf:citekey order="56" intorder="1">IshiharaChing2019</bcf:citekey>
+    <bcf:citekey order="57" intorder="1">Coase1972</bcf:citekey>
+    <bcf:citekey order="58" intorder="1">Bulow1982</bcf:citekey>
+    <bcf:citekey order="59" intorder="1">Bulow1986</bcf:citekey>
+    <bcf:citekey order="60" intorder="1">Waldman1993</bcf:citekey>
+    <bcf:citekey order="60" intorder="2">Waldman1996</bcf:citekey>
+    <bcf:citekey order="61" intorder="1">Fishman1993</bcf:citekey>
+    <bcf:citekey order="62" intorder="1">LeeLee1998</bcf:citekey>
+    <bcf:citekey order="63" intorder="1">GroutPark2005</bcf:citekey>
+    <bcf:citekey order="64" intorder="1">Strausz2009</bcf:citekey>
+    <bcf:citekey order="65" intorder="1">Waldman2003</bcf:citekey>
+    <bcf:citekey order="66" intorder="1">FisherGrilichesKaysen1962</bcf:citekey>
+    <bcf:citekey order="67" intorder="1">Fukasawa2025</bcf:citekey>
+    <bcf:citekey order="68" intorder="1">Swan1970</bcf:citekey>
+    <bcf:citekey order="68" intorder="2">Swan1972</bcf:citekey>
+    <bcf:citekey order="69" intorder="1">Rust1986</bcf:citekey>
+    <bcf:citekey order="70" intorder="1">HendelLizzeri1999a</bcf:citekey>
+    <bcf:citekey order="71" intorder="1">Akerlof1970</bcf:citekey>
+    <bcf:citekey order="72" intorder="1">HendelLizzeri1999b</bcf:citekey>
+    <bcf:citekey order="73" intorder="1">Biglaiser2020</bcf:citekey>
+    <bcf:citekey order="74" intorder="1">HuXin2024</bcf:citekey>
+    <bcf:citekey order="75" intorder="1">Gillingham2022</bcf:citekey>
     <bcf:citekey order="76" intorder="1">Gillingham2022</bcf:citekey>
     <bcf:citekey order="77" intorder="1">Gillingham2022</bcf:citekey>
-    <bcf:citekey order="78" intorder="1">Gillingham2022</bcf:citekey>
+    <bcf:citekey order="78" intorder="1">HuXin2024</bcf:citekey>
     <bcf:citekey order="79" intorder="1">HuXin2024</bcf:citekey>
     <bcf:citekey order="80" intorder="1">HuXin2024</bcf:citekey>
     <bcf:citekey order="81" intorder="1">HuXin2024</bcf:citekey>
-    <bcf:citekey order="82" intorder="1">HuXin2024</bcf:citekey>
-    <bcf:citekey order="83" intorder="1">Gillingham2022</bcf:citekey>
-    <bcf:citekey order="84" intorder="1">Bellman1957</bcf:citekey>
-    <bcf:citekey order="84" intorder="2">Rust1987</bcf:citekey>
-    <bcf:citekey order="85" intorder="1">Rust1987</bcf:citekey>
-    <bcf:citekey order="85" intorder="2">Rust1994</bcf:citekey>
-    <bcf:citekey order="86" intorder="1">Blackwell1965</bcf:citekey>
-    <bcf:citekey order="87" intorder="1">McFadden1978</bcf:citekey>
-    <bcf:citekey order="87" intorder="2">McFadden1981</bcf:citekey>
+    <bcf:citekey order="82" intorder="1">Gillingham2022</bcf:citekey>
+    <bcf:citekey order="83" intorder="1">Bellman1957</bcf:citekey>
+    <bcf:citekey order="83" intorder="2">Rust1987</bcf:citekey>
+    <bcf:citekey order="84" intorder="1">Rust1987</bcf:citekey>
+    <bcf:citekey order="84" intorder="2">Rust1994</bcf:citekey>
+    <bcf:citekey order="85" intorder="1">Blackwell1965</bcf:citekey>
+    <bcf:citekey order="86" intorder="1">McFadden1978</bcf:citekey>
+    <bcf:citekey order="86" intorder="2">McFadden1981</bcf:citekey>
+    <bcf:citekey order="87" intorder="1">Gillingham2022</bcf:citekey>
     <bcf:citekey order="88" intorder="1">Gillingham2022</bcf:citekey>
-    <bcf:citekey order="89" intorder="1">Gillingham2022</bcf:citekey>
-    <bcf:citekey order="90" intorder="1">LS2004</bcf:citekey>
+    <bcf:citekey order="89" intorder="1">LS2004</bcf:citekey>
+    <bcf:citekey order="90" intorder="1">Gillingham2022</bcf:citekey>
     <bcf:citekey order="91" intorder="1">Gillingham2022</bcf:citekey>
-    <bcf:citekey order="92" intorder="1">Gillingham2022</bcf:citekey>
+    <bcf:citekey order="92" intorder="1">HuXin2024</bcf:citekey>
     <bcf:citekey order="93" intorder="1">Gillingham2022</bcf:citekey>
     <bcf:citekey order="94" intorder="1">Gillingham2022</bcf:citekey>
-    <bcf:citekey order="95" intorder="1">Gillingham2022</bcf:citekey>
-    <bcf:citekey order="96" intorder="1">Gillingham2022</bcf:citekey>
+    <bcf:citekey order="95" intorder="1">HuXin2024</bcf:citekey>
+    <bcf:citekey order="96" intorder="1">Rust1987</bcf:citekey>
     <bcf:citekey order="97" intorder="1">Gillingham2022</bcf:citekey>
-    <bcf:citekey order="98" intorder="1">Gillingham2022</bcf:citekey>
-    <bcf:citekey order="99" intorder="1">Gillingham2022</bcf:citekey>
+    <bcf:citekey order="98" intorder="1">BLP1995</bcf:citekey>
+    <bcf:citekey order="99" intorder="1">HuXin2024</bcf:citekey>
     <bcf:citekey order="100" intorder="1">Gillingham2022</bcf:citekey>
     <bcf:citekey order="101" intorder="1">Gillingham2022</bcf:citekey>
-    <bcf:citekey order="102" intorder="1">HuXin2024</bcf:citekey>
+    <bcf:citekey order="102" intorder="1">Gillingham2022</bcf:citekey>
     <bcf:citekey order="103" intorder="1">Gillingham2022</bcf:citekey>
-    <bcf:citekey order="103" intorder="2">BLP1995</bcf:citekey>
     <bcf:citekey order="104" intorder="1">HuXin2024</bcf:citekey>
     <bcf:citekey order="105" intorder="1">Gillingham2022</bcf:citekey>
     <bcf:citekey order="106" intorder="1">Gillingham2022</bcf:citekey>
     <bcf:citekey order="107" intorder="1">Gillingham2022</bcf:citekey>
-    <bcf:citekey order="108" intorder="1">HuXin2024</bcf:citekey>
+    <bcf:citekey order="108" intorder="1">LiuNocedal1989</bcf:citekey>
+    <bcf:citekey order="109" intorder="1">BHHH1974</bcf:citekey>
+    <bcf:citekey order="110" intorder="1">Gillingham2022</bcf:citekey>
+    <bcf:citekey order="111" intorder="1">Gillingham2022</bcf:citekey>
+    <bcf:citekey order="112" intorder="1">Gillingham2022</bcf:citekey>
+    <bcf:citekey order="113" intorder="1">Gillingham2022</bcf:citekey>
+    <bcf:citekey order="114" intorder="1">Gillingham2022</bcf:citekey>
+    <bcf:citekey order="115" intorder="1">Gillingham2022</bcf:citekey>
+    <bcf:citekey order="116" intorder="1">Gillingham2022</bcf:citekey>
+    <bcf:citekey order="117" intorder="1">Gillingham2022</bcf:citekey>
+    <bcf:citekey order="118" intorder="1">Gillingham2022</bcf:citekey>
+    <bcf:citekey order="119" intorder="1">HuXin2024</bcf:citekey>
+    <bcf:citekey order="120" intorder="1">Gillingham2022</bcf:citekey>
+    <bcf:citekey order="120" intorder="2">BLP1995</bcf:citekey>
+    <bcf:citekey order="121" intorder="1">HuXin2024</bcf:citekey>
+    <bcf:citekey order="122" intorder="1">Gillingham2022</bcf:citekey>
+    <bcf:citekey order="123" intorder="1">Gillingham2022</bcf:citekey>
+    <bcf:citekey order="124" intorder="1">Gillingham2022</bcf:citekey>
+    <bcf:citekey order="125" intorder="1">HuXin2024</bcf:citekey>
+    <bcf:citekey order="126" intorder="1">Blackwell1965</bcf:citekey>
+    <bcf:citekey order="127" intorder="1">McFadden1981</bcf:citekey>
+    <bcf:citekey order="128" intorder="1">McFadden1978</bcf:citekey>
+    <bcf:citekey order="129" intorder="1">Gillingham2022</bcf:citekey>
+    <bcf:citekey order="130" intorder="1">McFadden1978</bcf:citekey>
+    <bcf:citekey order="131" intorder="1">McFadden1978</bcf:citekey>
+    <bcf:citekey order="131" intorder="2">Gillingham2022</bcf:citekey>
+    <bcf:citekey order="132" intorder="1">HuXin2024</bcf:citekey>
+    <bcf:citekey order="133" intorder="1">Gillingham2022</bcf:citekey>
+    <bcf:citekey order="134" intorder="1">Gillingham2022</bcf:citekey>
+    <bcf:citekey order="135" intorder="1">Gillingham2022</bcf:citekey>
   </bcf:section>
   <!-- SORTING TEMPLATES -->
   <bcf:sortingtemplate name="nyt">
